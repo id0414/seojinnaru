@@ -1,0 +1,92 @@
+{
+  "_설명": "콘서트 예매 정보. status: 예매 중|오픈 안내됨|오픈 예정|매진. 공연이 끝나면 화면에서 자동으로 '종료'로 바뀐다. 가격·시간을 모르면 빈 값으로 두면 '확인 중'으로 보인다.",
+  "tour": "2026-27 전국투어 〈MY NAME IS SEOJIN:갓〉",
+  "items": [
+    {
+      "id": "seoul",
+      "city": "서울",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "time": "오후 5시",
+      "venue": "코엑스 D홀",
+      "status": "예매 중",
+      "prices": [
+        { "seat": "VIP석", "price": "165,000원" },
+        { "seat": "R석", "price": "154,000원" },
+        { "seat": "S석", "price": "132,000원" },
+        { "seat": "A석", "price": "121,000원" }
+      ],
+      "limit": "1인 회차별 4매",
+      "links": [{ "label": "티켓링크 예매", "url": "https://www.ticketlink.co.kr/product/66697" }],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "jeonju",
+      "city": "전주",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "",
+      "venue": "한국소리문화의전당 모악당",
+      "status": "예매 중",
+      "prices": [],
+      "limit": "",
+      "links": [
+        { "label": "티켓링크 예매", "url": "https://www.ticketlink.co.kr/product/66877" },
+        { "label": "네이버 예약", "url": "https://booking.naver.com/booking/12/bizes/1777546" }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "daegu",
+      "city": "대구",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "time": "",
+      "venue": "",
+      "status": "오픈 안내됨",
+      "prices": [],
+      "limit": "",
+      "links": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "daejeon",
+      "city": "대전",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "time": "",
+      "venue": "",
+      "status": "오픈 예정",
+      "prices": [],
+      "limit": "",
+      "links": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "busan",
+      "city": "부산",
+      "start": "2027-03-06",
+      "end": "2027-03-07",
+      "time": "",
+      "venue": "",
+      "status": "오픈 예정",
+      "prices": [],
+      "limit": "",
+      "links": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "incheon",
+      "city": "인천",
+      "start": "2027-03-27",
+      "end": "2027-03-28",
+      "time": "",
+      "venue": "",
+      "status": "오픈 예정",
+      "prices": [],
+      "limit": "",
+      "links": [],
+      "checked": "2026-12-01"
+    }
+  ]
+}

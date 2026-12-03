@@ -1,0 +1,10 @@
+{
+  "_설명": "새 영상을 모아 올 유튜브 채널. handle은 @ 뒤 이름, channelId는 UC로 시작하는 고유 번호. 채널을 더하거나 빼려면 이 목록만 고치면 된다.",
+  "channels": [
+    { "name": "박서진", "handle": "parkseojin_official", "channelId": "UCInYIznyqojL4rJc83pSJQA", "official": true },
+    { "name": "레드정 영상", "handle": "RedJeong", "channelId": "UCvh2-hxYlMqNq2pg4pHqU8A", "official": false },
+    { "name": "유니큐YooniQ", "handle": "유니큐yooniQ", "channelId": "UC1m_aVWCW23ceO8ykvvq_Iw", "official": false },
+    { "name": "서진의순간들", "handle": "서진의순간들", "channelId": "UCruEAtB3BdWX9GGowF2mgpg", "official": false },
+    { "name": "야치참채", "handle": "야치참채-f6y", "channelId": "UCDMwh_N-_GWBsQl1j17rc_g", "official": false }
+  ]
+}

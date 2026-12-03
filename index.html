@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>서진나루 · 박서진 소식을 한곳에</title>
+<meta name="description" content="박서진 활동 일정, 콘서트 예매, 최신 기사, 새 영상을 한곳에 모은 비공식 팬 사이트">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" aria-label="서진나루 처음으로">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#14335C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="9" r="3.5"/><path d="M20 12.5V34"/><path d="M12 18h16"/><path d="M7 25c1.5 6 7 9 13 9s11.5-3 13-9"/></svg>
+      <span>
+        <span class="brand-name">서진나루</span>
+        <span class="brand-sub">박서진 소식을 한곳에 · 비공식 팬 사이트</span>
+      </span>
+    </a>
+    <nav aria-label="바로가기" class="nav">
+      <a href="#schedule">일정</a>
+      <a href="#concert">콘서트 예매</a>
+      <a href="#news">소식</a>
+      <a href="#video">영상</a>
+      <a href="#links">바로가기</a>
+    </nav>
+  </div>
+</header>
+
+<div class="updated"><div class="wrap" id="updated">자료를 불러오는 중입니다…</div></div>
+
+<main id="main" class="wrap main">
+  <div class="row">
+    <section class="next" aria-labelledby="next-h">
+      <div class="next-card" id="next">
+        <div class="next-head"><span class="dday" id="next-dday">D-?</span><h2 id="next-h">다음 일정</h2></div>
+        <p class="muted-on-yellow">불러오는 중…</p>
+      </div>
+    </section>
+
+    <section id="schedule" class="schedule" aria-labelledby="sch-h">
+      <div class="sec-head">
+        <div>
+          <h2 id="sch-h">활동 일정</h2>
+          <p class="sec-desc">출처를 확인한 일정만 올립니다. 비공개 행사는 싣지 않습니다.</p>
+        </div>
+        <div role="group" aria-label="일정 종류" class="chips" id="sch-filter"></div>
+      </div>
+      <div id="sch-list" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <section id="concert" aria-labelledby="con-h">
+    <div class="sec-head">
+      <div>
+        <h2 id="con-h">콘서트 예매</h2>
+        <p class="sec-desc" id="con-tour">예매는 반드시 공식 예매처에서 하세요.</p>
+      </div>
+    </div>
+    <div class="concert-grid" id="con-list"></div>
+  </section>
+
+  <div class="row">
+    <section id="news" class="half" aria-labelledby="news-h">
+      <div class="sec-head">
+        <div>
+          <h2 id="news-h">최신 소식</h2>
+          <p class="sec-desc">매일 자동 정리 · 같은 소식을 다룬 기사는 하나로 묶었습니다.</p>
+        </div>
+      </div>
+      <div class="list" id="news-list"></div>
+      <button type="button" class="more" id="news-more" hidden>기사 더 보기</button>
+    </section>
+
+    <section id="video" class="half" aria-labelledby="vid-h">
+      <div class="sec-head">
+        <div>
+          <h2 id="vid-h">새 영상</h2>
+          <p class="sec-desc" id="vid-desc">누르면 유튜브에서 재생됩니다.</p>
+        </div>
+        <div role="group" aria-label="영상 종류" class="chips" id="vid-filter"></div>
+      </div>
+      <div class="video-grid" id="vid-list"></div>
+      <button type="button" class="more" id="vid-more" hidden>영상 더 보기</button>
+    </section>
+  </div>
+
+  <section id="links" aria-labelledby="links-h">
+    <h2 id="links-h">바로가기</h2>
+    <div class="link-grid">
+      <a class="btn-line" href="https://cafe.daum.net/school1951" target="_blank" rel="noopener">공식 팬카페 닻별</a>
+      <a class="btn-line" href="https://www.youtube.com/@parkseojin_official" target="_blank" rel="noopener">박서진 공식 유튜브</a>
+      <a class="btn-line" href="https://www.jggodent.com/" target="_blank" rel="noopener">장구의신 엔터테인먼트</a>
+      <a class="btn-line" href="https://www.ticketlink.co.kr/" target="_blank" rel="noopener">티켓링크</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    서진나루는 팬이 운영하는 비공식 사이트이며 박서진 님·소속사·공식 팬카페와 관계가 없습니다.<br>
+    기사는 제목과 원문 링크만, 영상은 유튜브 링크로만 소개합니다. 일정은 주최 측 사정으로 바뀔 수 있으니 출처를 함께 확인해 주세요.
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-head">
+    <div>
+      <p class="dlg-kicker" id="dlg-kicker"></p>
+      <h2 id="dlg-title"></h2>
+    </div>
+    <button type="button" class="dlg-close" id="dlg-close" aria-label="닫기">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div id="dlg-body"></div>
+</dialog>
+
+<noscript><p class="wrap">이 사이트는 자바스크립트가 켜져 있어야 내용을 보여줍니다.</p></noscript>
+</body>
+</html>

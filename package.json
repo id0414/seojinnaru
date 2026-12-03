@@ -1,0 +1,14 @@
+{
+  "name": "seojinnaru",
+  "version": "1.0.0",
+  "private": true,
+  "description": "서진나루 · 박서진 소식을 한곳에 모은 비공식 팬 사이트",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "rebuild": "node scripts/update.mjs --rebuild",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test"
+  }
+}

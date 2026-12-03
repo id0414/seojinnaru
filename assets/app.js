@@ -1,0 +1,330 @@
+// 서진나루 화면. data/*.json을 읽어 그린다.
+// 기사·영상 제목은 외부에서 온 글이므로 innerHTML을 쓰지 않고 글자로만 넣는다.
+'use strict';
+
+const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
+const NEWS_STEP = 8;
+const VIDEO_STEP = 8;
+
+const state = {
+  schedule: [], concerts: [], tour: '', news: [], videos: [], meta: {},
+  schFilter: 'all', vidFilter: 'all', newsShown: NEWS_STEP, vidShown: VIDEO_STEP,
+};
+
+// ---------- 작은 도구 ----------
+function el(tag, attrs, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === 'class') node.className = v;
+    else if (k.startsWith('on')) node.addEventListener(k.slice(2), v);
+    else node.setAttribute(k, v === true ? '' : v);
+  }
+  for (const c of children.flat()) {
+    if (c == null || c === false) continue;
+    node.append(c instanceof Node ? c : String(c));
+  }
+  return node;
+}
+
+function safeUrl(u) {
+  try {
+    const url = new URL(u, location.href);
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : '#';
+  } catch { return '#'; }
+}
+
+function extLink(href, cls, ...children) {
+  return el('a', { href: safeUrl(href), class: cls, target: '_blank', rel: 'noopener' }, ...children);
+}
+
+// 한국 시간 기준 오늘 (YYYY-MM-DD)
+function todayKST() {
+  return new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+}
+function parseDay(s) { return new Date(s + 'T00:00:00+09:00'); }
+function daysBetween(a, b) { return Math.round((parseDay(b) - parseDay(a)) / 86400000); }
+// 한국 시간 정오는 UTC로도 같은 날이라 요일이 어긋나지 않는다.
+function wd(s) { return WEEKDAYS[new Date(s + 'T12:00:00+09:00').getUTCDay()]; }
+function md(s) { const [, m, d] = s.split('-'); return `${+m}월 ${+d}일`; }
+function ymdDots(s) { const [y, m, d] = s.split('-'); return `${y}. ${+m}. ${+d}`; }
+function dayRange(start, end) {
+  if (!end || end === start) return `${md(start)} (${wd(start)})`;
+  return `${md(start)} (${wd(start)}) – ${+end.split('-')[2]}일 (${wd(end)})`;
+}
+function shortDate(iso) {
+  if (!iso) return '';
+  const d = new Date(new Date(iso).getTime() + 9 * 3600000);
+  return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일`;
+}
+function statusClass(s) { return 's-' + String(s).replace(/\s+/g, '-'); }
+
+async function load(path, fallback) {
+  try {
+    const res = await fetch(path, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(res.status);
+    return await res.json();
+  } catch (err) {
+    console.warn('불러오기 실패', path, err);
+    return fallback;
+  }
+}
+
+// ---------- 상세 팝업 ----------
+const dlg = document.getElementById('dlg');
+function openDialog({ kicker, title, body }) {
+  document.getElementById('dlg-kicker').textContent = kicker || '';
+  document.getElementById('dlg-title').textContent = title || '';
+  document.getElementById('dlg-body').replaceChildren(...body.filter(Boolean));
+  if (typeof dlg.showModal === 'function') dlg.showModal();
+  else dlg.setAttribute('open', '');
+}
+document.getElementById('dlg-close').addEventListener('click', () => dlg.close());
+dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+function facts(rows) {
+  return el('dl', { class: 'facts' }, rows.filter((r) => r[1]).flatMap(([k, v]) => [el('dt', {}, k), el('dd', {}, v)]));
+}
+
+// ---------- 다음 일정 ----------
+function upcoming(items, today) {
+  return items.filter((s) => (s.end || s.start) >= today).sort((a, b) => a.start.localeCompare(b.start));
+}
+
+function renderNext() {
+  const today = todayKST();
+  const next = upcoming(state.schedule, today).find((s) => s.status !== '취소');
+  const box = document.getElementById('next');
+  const head = box.querySelector('.next-head');
+  const dday = document.getElementById('next-dday');
+  if (!next) {
+    dday.textContent = '—';
+    box.replaceChildren(head, el('p', { class: 'muted-on-yellow' }, '예정된 일정이 아직 없습니다. 새 소식이 들어오면 바로 올리겠습니다.'));
+    return;
+  }
+  const diff = daysBetween(today, next.start);
+  dday.textContent = diff > 0 ? `D-${diff}` : (next.end && today <= next.end && diff < 0 ? '진행 중' : 'D-DAY');
+
+  const children = [
+    head,
+    el('div', { class: 'next-title' }, next.title),
+    el('div', { class: 'next-when' }, `${dayRange(next.start, next.end)}${next.time ? ' ' + next.time : ''}`, el('br'), next.place),
+  ];
+  if (next.note) children.push(el('p', { class: 'muted-on-yellow' }, next.note));
+  children.push(el('div', { class: 'btns' }, el('button', { type: 'button', class: 'btn', onclick: () => openSchedule(next) }, '자세히 보기')));
+
+  const concert = upcoming(state.concerts, today).find((c) => c.status === '예매 중' && c.id !== next.concertId);
+  if (concert) {
+    const d = daysBetween(today, concert.start);
+    children.push(el('div', { class: 'next-foot' }, el('a', { href: '#concert' }, `${concert.city} 콘서트 ${d > 0 ? 'D-' + d : 'D-DAY'} · 예매 정보 보기`)));
+  }
+  box.replaceChildren(...children);
+}
+
+// ---------- 활동 일정 ----------
+function openSchedule(s) {
+  const concert = s.concertId && state.concerts.find((c) => c.id === s.concertId);
+  const links = (s.sources || []).map((src) => extLink(src.url, 'btn-line', src.label));
+  if (concert) links.unshift(el('button', { type: 'button', class: 'btn', onclick: () => openConcert(concert) }, '예매 정보 보기'));
+  openDialog({
+    kicker: `${s.type} 일정`,
+    title: s.title,
+    body: [
+      facts([
+        ['날짜', dayRange(s.start, s.end)],
+        ['시간', s.time],
+        ['장소', s.place],
+        ['참고', s.note],
+        ['상태', s.status],
+      ]),
+      el('p', { class: 'note' }, `${s.checked ? `마지막 확인 ${md(s.checked)} · ` : ''}일정은 주최 측 사정으로 바뀔 수 있습니다.`),
+      links.length ? el('div', { class: 'btns' }, links) : null,
+    ],
+  });
+}
+
+function renderScheduleFilter() {
+  const box = document.getElementById('sch-filter');
+  box.replaceChildren(...[['all', '전체'], ['행사', '행사'], ['방송', '방송'], ['콘서트', '콘서트']].map(([key, label]) =>
+    el('button', {
+      type: 'button', class: 'chip', 'aria-pressed': String(state.schFilter === key),
+      onclick: () => { state.schFilter = key; renderScheduleFilter(); renderSchedule(); },
+    }, label)));
+}
+
+function renderSchedule() {
+  const today = todayKST();
+  const list = upcoming(state.schedule, today).filter((s) => state.schFilter === 'all' || s.type === state.schFilter);
+  const box = document.getElementById('sch-list');
+  if (!list.length) {
+    box.replaceChildren(el('p', { class: 'empty' }, '해당하는 일정이 아직 없습니다.'));
+    return;
+  }
+  const groups = new Map();
+  for (const s of list) {
+    const [y, m] = s.start.split('-');
+    const key = `${y}년 ${+m}월`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(s);
+  }
+  const out = [];
+  for (const [label, items] of groups) {
+    out.push(el('h3', { class: 'month' }, label));
+    out.push(el('div', { class: 'list' }, items.map((s) => {
+      const [, m, d] = s.start.split('-');
+      const multi = s.end && s.end !== s.start;
+      return el('button', {
+        type: 'button', class: `row-btn sch-row${s.status === '취소' ? ' cancelled' : ''}`, onclick: () => openSchedule(s),
+      },
+      el('span', { class: 'sch-date' },
+        el('span', { class: 'sch-day' }, `${+m}.${+d}`),
+        el('span', { class: 'sch-wd' }, multi ? `${wd(s.start)}·${wd(s.end)} 이틀` : `${wd(s.start)}요일`)),
+      el('span', { class: 'sch-main' },
+        el('span', { class: `sch-type t-${s.type}` }, s.type),
+        el('span', { class: 'sch-title' }, s.title),
+        el('span', { class: 'sch-place' }, [s.place, s.time].filter(Boolean).join(' · '))),
+      el('span', { class: `badge ${statusClass(s.status)}` }, s.status));
+    })));
+  }
+  box.replaceChildren(...out);
+}
+
+// ---------- 콘서트 ----------
+function concertStatus(c, today) {
+  return (c.end || c.start) < today ? '종료' : c.status;
+}
+
+function openConcert(c) {
+  const today = todayKST();
+  const body = [
+    facts([
+      ['날짜', `${ymdDots(c.start)}(${wd(c.start)})${c.end && c.end !== c.start ? ` – ${+c.end.split('-')[2]}(${wd(c.end)})` : ''}`],
+      ['시간', c.time || '확인 중'],
+      ['장소', c.venue || '확인 중'],
+      ['예매', [concertStatus(c, today), c.limit].filter(Boolean).join(' · ')],
+    ]),
+  ];
+  if (c.prices && c.prices.length) {
+    body.push(el('table', { class: 'price-table' },
+      el('caption', { class: 'note', style: 'text-align:left;padding-bottom:6px' }, '좌석별 가격'),
+      el('tbody', {}, c.prices.map((p) => el('tr', {}, el('th', { scope: 'row' }, p.seat), el('td', {}, p.price))))));
+  }
+  body.push(el('p', { class: 'note' }, '가격·좌석은 예매처 공지가 기준입니다. 비공식 재판매 티켓에 주의하세요.'));
+  if (c.links && c.links.length) body.push(el('div', { class: 'btns' }, c.links.map((l, i) => extLink(l.url, i === 0 ? 'btn' : 'btn-line', l.label))));
+  openDialog({ kicker: '콘서트 예매 정보', title: `${state.tour ? state.tour.replace(/^\S+\s+/, '') + ' ' : ''}${c.city}`, body });
+}
+
+function renderConcerts() {
+  const today = todayKST();
+  if (state.tour) document.getElementById('con-tour').textContent = `${state.tour} · 예매는 반드시 공식 예매처에서 하세요.`;
+  const box = document.getElementById('con-list');
+  const items = [...state.concerts].sort((a, b) => a.start.localeCompare(b.start));
+  if (!items.length) { box.replaceChildren(el('p', { class: 'empty' }, '예매 중인 콘서트가 아직 없습니다.')); return; }
+  box.replaceChildren(...items.map((c) => {
+    const st = concertStatus(c, today);
+    const main = c.links && c.links[0];
+    return el('div', { class: `con-card${st === '종료' ? ' over' : ''}` },
+      el('div', { class: 'con-top' },
+        el('span', { class: 'con-city' }, c.city),
+        el('span', { class: `badge ${statusClass(st)}` }, st)),
+      el('div', { class: 'con-date' }, `${ymdDots(c.start)}(${wd(c.start)})${c.end && c.end !== c.start ? ` – ${+c.end.split('-')[2]}(${wd(c.end)})` : ''}`),
+      el('div', { class: 'con-venue' }, [c.venue || '공연장 확인 중', c.time].filter(Boolean).join(' · ')),
+      el('div', { class: 'btns' },
+        main && st !== '종료' ? extLink(main.url, 'btn', main.label) : null,
+        el('button', { type: 'button', class: 'btn-line', onclick: () => openConcert(c) }, '상세 정보')));
+  }));
+}
+
+// ---------- 기사 ----------
+function openNews(c) {
+  openDialog({
+    kicker: c.articles.length > 1 ? `같은 소식 ${c.articles.length}건` : '기사',
+    title: c.title,
+    body: [
+      ...c.articles.map((a) => extLink(a.url, 'art-link',
+        el('span', { class: 'art-title' }, a.title),
+        el('span', { class: 'art-meta' }, `${a.outlet || '언론사'} · ${shortDate(a.published)} · 원문 보기`))),
+      el('p', { class: 'note' }, '기사 본문은 각 언론사 사이트에서 읽을 수 있습니다.'),
+    ],
+  });
+}
+
+function renderNews() {
+  const box = document.getElementById('news-list');
+  const list = state.news.filter((c) => !c.needsReview);
+  if (!list.length) { box.replaceChildren(el('p', { class: 'empty' }, '새 기사를 모으는 중입니다.')); return; }
+  box.replaceChildren(...list.slice(0, state.newsShown).map((c) =>
+    el('button', { type: 'button', class: 'row-btn news-btn', onclick: () => openNews(c) },
+      el('span', { class: 'news-title' }, c.title),
+      el('span', { class: 'news-meta' },
+        el('span', {}, c.customTitle
+          ? `여러 언론사 · 최근 ${shortDate(c.latest || c.published)}`
+          : `${c.outlet || '언론사'} · ${shortDate(c.latest || c.published)}`),
+        c.articles.length > 1 ? el('span', { class: 'pill' }, `같은 소식 ${c.articles.length}건`) : null))));
+  const more = document.getElementById('news-more');
+  more.hidden = list.length <= state.newsShown;
+}
+document.getElementById('news-more').addEventListener('click', () => { state.newsShown += NEWS_STEP; renderNews(); });
+
+// ---------- 영상 ----------
+function renderVideoFilter() {
+  const box = document.getElementById('vid-filter');
+  box.replaceChildren(...[['all', '전체'], ['video', '일반 영상'], ['short', '쇼츠']].map(([key, label]) =>
+    el('button', {
+      type: 'button', class: 'chip', 'aria-pressed': String(state.vidFilter === key),
+      onclick: () => { state.vidFilter = key; state.vidShown = VIDEO_STEP; renderVideoFilter(); renderVideos(); },
+    }, label)));
+}
+
+function renderVideos() {
+  const list = state.videos.filter((v) => state.vidFilter === 'all' || (state.vidFilter === 'short') === !!v.isShort);
+  const channels = [...new Set(state.videos.map((v) => v.channel))];
+  if (channels.length) document.getElementById('vid-desc').textContent = `${channels.join(' · ')} · 누르면 유튜브에서 재생됩니다.`;
+  const box = document.getElementById('vid-list');
+  if (!list.length) { box.replaceChildren(el('p', { class: 'empty' }, '새 영상을 모으는 중입니다.')); return; }
+  box.replaceChildren(...list.slice(0, state.vidShown).map((v) =>
+    extLink(v.url, 'vid',
+      el('span', { class: 'vid-thumb' },
+        el('img', { src: `https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg`, alt: '', loading: 'lazy', width: '320', height: '180' }),
+        el('span', { class: 'vid-kind' }, v.isShort ? '쇼츠' : '영상')),
+      el('span', { class: 'vid-body' },
+        el('span', { class: 'vid-title' }, v.title),
+        el('span', { class: 'vid-meta' }, `${v.channel}${v.official ? ' (공식)' : ''} · ${shortDate(v.published)}`)))));
+  document.getElementById('vid-more').hidden = list.length <= state.vidShown;
+}
+document.getElementById('vid-more').addEventListener('click', () => { state.vidShown += VIDEO_STEP; renderVideos(); });
+
+// ---------- 시작 ----------
+async function start() {
+  const [schedule, concerts, news, videos, meta] = await Promise.all([
+    load('data/schedule.json', { items: [] }),
+    load('data/concerts.json', { items: [] }),
+    load('data/news.json', { clusters: [] }),
+    load('data/videos.json', { videos: [] }),
+    load('data/meta.json', {}),
+  ]);
+  state.schedule = (schedule.items || []).filter((s) => s.start);
+  state.concerts = (concerts.items || []).filter((c) => c.start);
+  state.tour = concerts.tour || '';
+  state.news = news.clusters || [];
+  state.videos = videos.videos || [];
+  state.meta = meta || {};
+
+  const up = document.getElementById('updated');
+  if (state.meta.updatedAt) {
+    const d = new Date(new Date(state.meta.updatedAt).getTime() + 9 * 3600000);
+    up.textContent = `기사·영상 마지막 업데이트: ${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일 ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`;
+  } else {
+    up.textContent = '기사·영상은 매일 자동으로 업데이트됩니다.';
+  }
+
+  renderNext();
+  renderScheduleFilter();
+  renderSchedule();
+  renderConcerts();
+  renderNews();
+  renderVideoFilter();
+  renderVideos();
+}
+
+start();

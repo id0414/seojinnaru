@@ -1,0 +1,141 @@
+{
+  "_설명": "사이트에 보이는 활동 일정. 확인을 마친 일정만 넣는다(비공개 행사, 회원 참석 안내는 넣지 않음). type: 행사|방송|콘서트, status: 확정|확인 중|변경|취소. end는 여러 날 일정일 때만. checked는 마지막으로 출처를 확인한 날. sources(출처 버튼)에는 누구나 열어 볼 수 있는 곳(기사, 예매처, 주최 측 공지)만 넣는다. 팬카페처럼 가입해야 보이는 곳은 넣지 않는다. 마땅한 출처가 없으면 빈 목록으로 둔다.",
+  "items": [
+    {
+      "id": "2026-12-05-ulsan",
+      "start": "2026-12-05",
+      "time": "오후 7:30",
+      "type": "행사",
+      "title": "JCN 우리동네 가수왕 왕중왕전",
+      "place": "울산 KBS 울산홀",
+      "note": "오후 6시부터 선착순 입장",
+      "status": "확정",
+      "sources": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2026-12-05-salimnam2-485",
+      "start": "2026-12-05",
+      "time": "밤 10:35",
+      "type": "방송",
+      "title": "KBS2 〈살림하는 남자들 시즌2〉 485회",
+      "place": "KBS2",
+      "note": "12월 월간 살림남 · 스튜디오 출연",
+      "status": "확정",
+      "sources": [
+        { "label": "스포티비뉴스 방송 예고", "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023224" }
+      ],
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "2026-12-09-inje",
+      "start": "2026-12-09",
+      "time": "오후 6:30",
+      "type": "행사",
+      "title": "대한불교조계종 제3교구 연합합창단 정기음악회",
+      "place": "인제 하늘내린센터 대공연장",
+      "note": "",
+      "status": "확정",
+      "sources": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2026-12-10-goesan",
+      "start": "2026-12-10",
+      "time": "오후 7:00",
+      "type": "행사",
+      "title": "괴산군민과 함께하는 송년음악회",
+      "place": "괴산문화예술회관",
+      "note": "진성·성민 함께 출연",
+      "status": "확정",
+      "sources": [
+        { "label": "국제뉴스 보도", "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LZ1lSR0Z1Z3VXQUJOZW9rTGZXSG54aGV0NkUwb3FtUkFrQW1iOGNhSGl3b0ZCRmpyX1lxc3gyOV95UjV3aWdlMTFURlpYQnJwMTRzc0w4c05xaVh5Rk1JckVWeFhOdFFYOFlUUVJR?oc=5" }
+      ],
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "2026-12-25-seoul-concert",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "time": "오후 5:00",
+      "type": "콘서트",
+      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 서울",
+      "place": "코엑스 D홀",
+      "note": "",
+      "status": "확정",
+      "concertId": "seoul",
+      "sources": [{ "label": "티켓링크", "url": "https://www.ticketlink.co.kr/product/66697" }],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2027-01-09-jeonju-concert",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "",
+      "type": "콘서트",
+      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 전주",
+      "place": "한국소리문화의전당 모악당",
+      "note": "",
+      "status": "확정",
+      "concertId": "jeonju",
+      "sources": [{ "label": "티켓링크", "url": "https://www.ticketlink.co.kr/product/66877" }],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2027-01-23-daegu-concert",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "time": "",
+      "type": "콘서트",
+      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 대구",
+      "place": "공연장 확인 중",
+      "note": "",
+      "status": "확인 중",
+      "concertId": "daegu",
+      "sources": [{ "label": "뉴스클레임 보도", "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082610" }],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2027-02-20-daejeon-concert",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "time": "",
+      "type": "콘서트",
+      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 대전",
+      "place": "공연장 발표 전",
+      "note": "",
+      "status": "확인 중",
+      "concertId": "daejeon",
+      "sources": [{ "label": "뉴스클레임 보도", "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082610" }],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2027-03-06-busan-concert",
+      "start": "2027-03-06",
+      "end": "2027-03-07",
+      "time": "",
+      "type": "콘서트",
+      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 부산",
+      "place": "공연장 발표 전",
+      "note": "",
+      "status": "확인 중",
+      "concertId": "busan",
+      "sources": [{ "label": "뉴스클레임 보도", "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082610" }],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "2027-03-27-incheon-concert",
+      "start": "2027-03-27",
+      "end": "2027-03-28",
+      "time": "",
+      "type": "콘서트",
+      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 인천",
+      "place": "공연장 발표 전",
+      "note": "",
+      "status": "확인 중",
+      "concertId": "incheon",
+      "sources": [{ "label": "뉴스클레임 보도", "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082610" }],
+      "checked": "2026-12-01"
+    }
+  ]
+}
