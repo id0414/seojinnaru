@@ -2,7 +2,9 @@
   "_설명": "규칙으로 거른 결과를 사람(또는 매일 작업의 Claude)이 고치는 곳. hide: 숨길 기사 주소. approve: 확인을 마친 기사 주소(동명이인 아님). groups: 같은 소식으로 묶을 기사 주소 묶음. split: 다른 기사와 묶지 말고 따로 둘 기사 주소. 주소는 data/news-articles.json의 url 값을 그대로 쓴다.",
   "hide": [
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxZW1CWXlkZE1RR2ZvdG5TOFhWWG04cVhZenZOMHhiUExIRkdfNVBFdm9GMWp1NnFyTUJlcV9lb2d1THhnQ3dzcEllbnZkUDZXNWZKNzJfeDh2QU1Nb3kzcUkwNnBqYWlSX1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxVm1Ca09RNlBva05VS1R6UlVOODAteDJFVFUtY29CUWJWRlA5Q3lPbjRWbkpXSVV0V2d1Y2JsVUpGcTFETV95ZG8xQkw5VHRoZTZr?oc=5"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxVm1Ca09RNlBva05VS1R6UlVOODAteDJFVFUtY29CUWJWRlA5Q3lPbjRWbkpXSVV0V2d1Y2JsVUpGcTFETV95ZG8xQkw5VHRoZTZr?oc=5",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZUI0U280OFNEN2VsdEgxNm50Tm40aHdOeE9oN2pITXdyRlMwX0tvNWJqOU0xLUdXRzQ1NDV4em8yYlBrajQ1T1U1N2NFOEU?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBCN1MyWUVHXzBpSHg2TnJfLXVZVE9pdWtFYWV5bkt5SzNkbFdKMXdVYmRCemhnelJJOE52TUkzWV9RTEJBbV91RFpB?oc=5"
   ],
   "approve": [
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1VMW5fYlRfZmNBY1hlbEpCbTlRbGI5T3Zjc2dEazZuMkZBYlpSbzhfN2JqZTdTb21iOXl0cTJiRTFoWXQ5YXp2S3hPa0hCd1FsQXlSeHIxVlBfTFR0YUFwYmNqWEZ3MnBRclc4OTRXWm55dw?oc=5",
@@ -56,10 +58,20 @@
       ]
     },
     {
-      "title": "〈살림남2〉 다음 회 예고: 박서진, 국제 무대 공연 직전 돌발 상황",
+      "title": "〈살림남2〉 12월 5일 방송 예고: 박서진, 스리랑카 도착 후 리허설 위기·공연 직전 돌발 상황",
       "urls": [
         "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMU5TTmFPb3ZFR3NSeVloRksxajlNVkRSR3J2QWRiekd2akdzSF9TRmZZTkg2clNvd3B5UEdnSXlra0ZmdTRwUFpEYjFaVEV4V1g2akJoZUxYT2NPTU12OS1FSUFOVXR5R09sVjh1SUpGUF9JN0FkblkxT3ZwYzQyRFgzYm7SAZgBQVVfeXFMT2pJREw5dGphVHNTWVNTQUhRVnBZUGhic2VfekZwVmpQZFNvMEVMdFNucFRDWTBiZGUzX0ZnR3czSTU0R3lXQkVZOGRSSm51NVZzMklnVWw1STAtNVl4MXdyNnpOVzl2WVRYeDBrN1ZBQlREWnpBZzFUcVBfNmJQbG5oUmFkZkVFLTNWZUVIdEE0LUQzTUhHQno?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVY2WFIwWXFfUTJnenFmWms2X2NNUFpFVTlpOWNQbFNxUWVCX1ZUa1lpbmRoY0FLd1BwaEw5WW1nTW1wNzFaaWFDR0Y1MHYxbTBsMkJnX0hkQl9ibEI3ZjlMd1JZaVhDUlRaY2tTc0FIQjVSZlNtYzhkRzNGU0xrVg?oc=5"
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVY2WFIwWXFfUTJnenFmWms2X2NNUFpFVTlpOWNQbFNxUWVCX1ZUa1lpbmRoY0FLd1BwaEw5WW1nTW1wNzFaaWFDR0Y1MHYxbTBsMkJnX0hkQl9ibEI3ZjlMd1JZaVhDUlRaY2tTc0FIQjVSZlNtYzhkRzNGU0xrVg?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzZBLXBrX3plY09TZmZFU2ZyZm9uSHdqaXpudk1ROURVRGRTc1RtdEVON3FuTDF1enhkaUJaVUFXOW5GZ2ZIUy0yTDEzQzcwX0U3czB1QjNRUGFLQUJWWkE0V1BDNlRITVhzSTQ2MW4tWFdST2ZuRzl0Z01hWXl5V1VTdVpOYy1LQm91MHppYWEzMUxlZi1jT9IBmAFBVV95cUxOdzZBLXBrX3plY09TZmZFU2ZyZm9uSHdqaXpudk1ROURVRGRTc1RtdEVON3FuTDF1enhkaUJaVUFXOW5GZ2ZIUy0yTDEzQzcwX0U3czB1QjNRUGFLQUJWWkE0V1BDNlRITVhzSTQ2MW4tWFdST2ZuRzl0Z01hWXl5V1VTdVpOYy1LQm91MHppYWEzMUxlZi1jTw?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BRkkxckJMcUEzV0RVTWpKNEg2ZUlQSnFNb0dLTl9LRlYyZGt4RzFHcEJmQi02ZmxFaHlFUG9ESmpUWFh6UG16eDNTS1ByQ0F4alBfc0VYNmllNDRYY0RrVHMwYTU0YUR1V19qbjktdkduUkJienNPb1l3?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9HOVJCWEllRjJMN2xvYkdKeUlWeWNwSGI0Mms0UzZaSXlXX2xvbFRfUG85VFd5Zk52bFMyQzRQckdXWHc5TzFwbFFUR0d4b0ViOTJkQkttODhYNmF4dElTZmRGNnpOWGg1MzcyWGFsOTNyUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtRXVfY2NubEoxd2NzNXp6aElfam42SFd5M1RTYm1Ca01nR3AtWEV0Q2h1R3ZJbFJKYnBXWVNfbzAwWXgwMWMwNGNPZDJUbF9YaTRiNS1jV1ppLVJvd1dGX0hremo?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE11cGVjMl9uOVhiWDduRUwxV3YtM244MTQwa3NrR0pLUC1RcGhNWndIZGpNV3ZJWklBTXNtdDFSOUc2Y1YxQzlPUTVQdzJiT2tFNHJKcDVfc2ZqUTA4aDNaLXhDZzU1SHlHUWZV0gFrQVVfeXFMTXVwZWMyX245WGJYN25FTDFXdi0zbjgxNDBrc2tHSktQLVFwaE1ad0hkak1XdklaSUFNc210MVI5RzZjVjFDOU9RNVB3MmJPa0U0ckpwNV9zZmpRMDhoM1oteENnNTVIeUdRZlU?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqWUhkZ3lsajhtaHZLNlVfd3FuRG9EWWhxLTZ6UFJVMGxEMF8wZEFsT1JUOFlQeXNLa1FJSnZaZXBEdWpPQU51UGZtWWNmU3BjZ0VCS3hGQ1VZMURBaTdxY1lidnhtZUdsMVA0SEdQSkxTbHpJdnFsRVZQQdIBf0FVX3lxTFA3aVJhbElaSUp5MDdTdk4yc1hfaHctSUxaaV9oOVA2NWY3WWo0ZE1HOVQ5UE1WUDRxRTNJNXdhVHY1NG9YUGlJaUlESHJXWEtZdTFtRWFTelNBcFgyZHgzRE9MNXZPWkpEdTV2aEpVLXVNTTFkcTByV2IycWQ5YU0?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yMUtlV2l2TTlaRkc4dmIybGlOWjFELVpiTWc3dHp3WEhXdGdrUkxaSUNQeXdvOWJwZUFnVHFhTmQtd0F5ZTFTMmxFYUpFMGZmZS14b01pb3d3bkxaS1RxdWpwZm5UZWRuOG1USA?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GeDIzYjRCOXdna3RuVk83cHBxMTBINWJvRWtUbWlyVzExdHlLaUZCY2hyaXp5ckx3cVY4X2x1cmV2eFJHU3FfZ20yQnV6TVVBUFJTd3hjSTRkb2kyRU1oaHNqVDZGcndZczV6bNIBbEFVX3lxTE5GeDIzYjRCOXdna3RuVk83cHBxMTBINWJvRWtUbWlyVzExdHlLaUZCY2hyaXp5ckx3cVY4X2x1cmV2eFJHU3FfZ20yQnV6TVVBUFJTd3hjSTRkb2kyRU1oaHNqVDZGcndZczV6bA?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yV3FKcFFXeVRUWjVqbWN5dFNCTGpXWk1tWGFqWE9yQVk4b25RX2l1ZUZmVGJxYlpDN1UxUUtvNnBQRGVzcFlxenlTczctbkJsalg4aHhiQkc0Y3RWckZMaDFWMDQxVWkxZDV4RmJn?oc=5",
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12c1h6TUlWQy13WXRiRVJxUWFPbDloRFhfSzVNbnF4N2FfbDVqamFZWUNGdU9aM05GZm1Wb1R1VE9fR0Q0MDhJUUdORnZkeWs4dFNyZzV1Q2RaMWVVbnd0bjR0eVFfdw?oc=5"
       ]
     },
     {
@@ -73,6 +85,14 @@
       "urls": [
         "https://news.google.com/rss/articles/CBMickFVX3lxTE5pV25EaGRXZ1VMYXdHWTNFY2RCd3BoYmwta2lJSGhaS2ZqUFZSeEptNVhaS2F0Y3ZUaDVUT2xyMXJlSFRscTg1QVR5eXNXd0xXUURaaXdTbjZXMUlqZFpKcFBORVYxcGxsdmZBMWEyTDdUdw?oc=5",
         "https://news.google.com/rss/articles/CBMickFVX3lxTFB4UG5kLU9CalNQbHozbzlLYnpUQzh6X2NLdmVpMF9RYWNtQWJpNTV6U1ZweHZTMUlmeUFOUHpwMUFMb1loTUV5SlNYYTlpR1EtRTJUel9LbUNaRFRiOGxrOE51ODNlWUluYVBfVm1iYmltUQ?oc=5"
+      ]
+    },
+    {
+      "title": "손태진·박서진·김용빈·손빈아 여행 예능 〈꽃미남 트롯 여행〉 10일 횡성 편 방송",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Oeng5YkdjSnh1bnhMX1k1MDdDZ2lfellHZlVWSm9PaHg3eGNNbVIyb0tFYnJKQmNSeTNrRWNpdVd1eW5Yalg4bWNlRDg1MzRkNHUw?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9pZzBTVWh4ZG9OWmN6S19KeklIa3FDS0QxZkhSdXdmb3FKenU2ZWRac0dobkVPODFTTndMdl9FTGhEbThnOVhJQ1N1S3FMV0VOclM0YmQ2dVVDWEFNTmZfcktCMHY5ckU5UkNOenVyM25zdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRYV96dy1aRzBWQlFiRDRwRi0xeDVHSzNIRy10ejZIOWkwY2kwTmdxempEYW04M3V3b3p5YkF3ZUhoTHBaczk2Z2ZNYVh4b0RVU2FvUzVKQWc?oc=5"
       ]
     }
   ],
