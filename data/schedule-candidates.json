@@ -38,6 +38,23 @@
         }
       ],
       "confidence": "보통"
+    },
+    {
+      "found": "2026-12-05",
+      "start": "2026-12-06",
+      "end": "",
+      "time": "",
+      "type": "방송",
+      "title": "KBS1 〈열린음악회〉 출연",
+      "place": "KBS1",
+      "evidence": "열린음악회 오늘(6일) 출연진·곡명…리베란테, 홍지윤, 허각, 임한별, tripleS, SF9, 박서진, 김현정",
+      "sources": [
+        {
+          "label": "더페어",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91cHlNOWhNVVZQSHp4a19ycXczWnBjand5MmhVX1dBbHhHTkdMR0prVlBpQmZEYWo2WUNYbkFhQjBTT29fXzZzUmd3TmNLWm4wVWRHN3dxM29CbS1UV2ZEQVRid1ZwekZ6ZkxaUkZ2S2HSAXRBVV95cUxOQW9XaFg4SXYzQ0JVMDdVVzZZaFB4UzEtTllDUERJVGNVaGhBRzVIMk1mUk5hSVRZc2Jvb1ktZV9oNXpFNnRmenFGb1JhazB5NFAwblEwRGtVNVdWMmRxbkI2OHJDMllTdHBiSTlncjNBRTZLYQ?oc=5"
+        }
+      ],
+      "confidence": "높음"
     }
   ]
 }
