@@ -55,6 +55,23 @@
         }
       ],
       "confidence": "높음"
+    },
+    {
+      "found": "2026-12-06",
+      "start": "",
+      "end": "",
+      "time": "",
+      "type": "방송",
+      "title": "KBS1 〈전국노래자랑〉 연말결선 출연 (방송일 미정)",
+      "place": "KBS1",
+      "evidence": "[스타 영상] 영탁-이찬원-박서진, 트롯 3대장의 특급 팬사랑! (KBS 전국노래자랑 - 연말결선 퇴근길) (뉴스인스타) 외 영상 다수 — 녹화 완료, 방송일은 기사에 없음",
+      "sources": [
+        {
+          "label": "뉴스인스타",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5STWRXN2xkMVVKMjV2Wk5sMnB3SV9YOVNFalNZR2JTY1ZLNVItNXNfXzBBR0FaU2VVNTRpcjlhV0ZOMzdyeTBIekMxYVBUMXNmalRPUUZUdG9STU1hZEVQNHpONA?oc=5"
+        }
+      ],
+      "confidence": "낮음"
     }
   ]
 }
