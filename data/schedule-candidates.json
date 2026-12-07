@@ -2,61 +2,6 @@
   "_설명": "매일 작업에서 Claude가 기사·영상 제목에서 찾은 일정 후보. 사이트에는 보이지 않는다. 운영자가 확인하고 승인하면 schedule.json으로 옮긴다.",
   "candidates": [
     {
-      "found": "2026-12-04",
-      "start": "2026-12-06",
-      "end": "",
-      "time": "",
-      "type": "방송",
-      "title": "KBS1 〈전국노래자랑〉 인천 영종구 편 축하공연",
-      "place": "KBS1",
-      "evidence": "박서진부터 박현빈까지…‘전국노래자랑’ 영종구 편 6일 방송 (스타데일리뉴스) 외 8건",
-      "sources": [
-        {
-          "label": "스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02M1BfQ3lZN0VjZjktcUZCeUxBd05LM1ZNSXlZOVhYUVVEZENjY2hOUG5YN1NMVHRJSTB1TDNfbmxtRlAxeHVieFNVazV4MmFJcnFMMl80ME9pRC1ySUZZTG9WdnY5eDVMZU1ZbUI4Q0lEUWp0?oc=5"
-        },
-        {
-          "label": "싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Gd3FaUTZjYlk1OWtXa2ZSbEluZTVTc1JiNmFoVkpPV2JRX2l5X1RaRVN6TFFod0x0RjZiTXltd2I0amx3Z1VkNmxuR2xfNkdNWFNXaEd3T0hyRkxhdm9nakZVMURtZw?oc=5"
-        }
-      ],
-      "confidence": "높음"
-    },
-    {
-      "found": "2026-12-04",
-      "start": "2026-12-10",
-      "end": "",
-      "time": "",
-      "type": "방송",
-      "title": "〈꽃미남 트롯 여행〉 횡성 편 (손태진·박서진·김용빈·손빈아)",
-      "place": "",
-      "evidence": "손태진, 10일 꽃미남 트롯 여행 횡성편…박서진과 왕 게임 신경전 (유스연합)",
-      "sources": [
-        {
-          "label": "유스연합",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Oeng5YkdjSnh1bnhMX1k1MDdDZ2lfellHZlVWSm9PaHg3eGNNbVIyb0tFYnJKQmNSeTNrRWNpdVd1eW5Yalg4bWNlRDg1MzRkNHUw?oc=5"
-        }
-      ],
-      "confidence": "보통"
-    },
-    {
-      "found": "2026-12-05",
-      "start": "2026-12-06",
-      "end": "",
-      "time": "",
-      "type": "방송",
-      "title": "KBS1 〈열린음악회〉 출연",
-      "place": "KBS1",
-      "evidence": "열린음악회 오늘(6일) 출연진·곡명…리베란테, 홍지윤, 허각, 임한별, tripleS, SF9, 박서진, 김현정",
-      "sources": [
-        {
-          "label": "더페어",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91cHlNOWhNVVZQSHp4a19ycXczWnBjand5MmhVX1dBbHhHTkdMR0prVlBpQmZEYWo2WUNYbkFhQjBTT29fXzZzUmd3TmNLWm4wVWRHN3dxM29CbS1UV2ZEQVRid1ZwekZ6ZkxaUkZ2S2HSAXRBVV95cUxOQW9XaFg4SXYzQ0JVMDdVVzZZaFB4UzEtTllDUERJVGNVaGhBRzVIMk1mUk5hSVRZc2Jvb1ktZV9oNXpFNnRmenFGb1JhazB5NFAwblEwRGtVNVdWMmRxbkI2OHJDMllTdHBiSTlncjNBRTZLYQ?oc=5"
-        }
-      ],
-      "confidence": "높음"
-    },
-    {
       "found": "2026-12-06",
       "start": "",
       "end": "",

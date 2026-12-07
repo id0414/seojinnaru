@@ -54,6 +54,20 @@
       "checked": "2026-12-03"
     },
     {
+      "id": "2026-12-10-kkotminam-trot-travel",
+      "start": "2026-12-10",
+      "time": "",
+      "type": "방송",
+      "title": "〈꽃미남 트롯 여행〉 횡성 편",
+      "place": "",
+      "note": "손태진·김용빈·손빈아 함께 출연 · 채널·시간 미정",
+      "status": "확정",
+      "sources": [
+        { "label": "유스연합 보도", "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Oeng5YkdjSnh1bnhMX1k1MDdDZ2lfellHZlVWSm9PaHg3eGNNbVIyb0tFYnJKQmNSeTNrRWNpdVd1eW5Yalg4bWNlRDg1MzRkNHUw?oc=5" }
+      ],
+      "checked": "2026-12-07"
+    },
+    {
       "id": "2026-12-25-seoul-concert",
       "start": "2026-12-25",
       "end": "2026-12-26",
