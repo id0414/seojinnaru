@@ -177,8 +177,20 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
   section[id] { scroll-margin-top: 104px; }
   .main { gap: 44px; padding-top: 20px; }
   .sec-head h2, #links-h { font-size: 26px; }
-  .next-card { padding: 22px; }
-  .next-title { font-size: 26px; }
+  /* 휴대폰: 다음 일정 카드를 작게 (아래 일정 목록이 첫 화면에 보이도록) */
+  .next-card { padding: 14px 16px; gap: 6px; border-radius: 16px; }
+  .next-head { gap: 8px; }
+  .next-head h2 { font-size: 15px; }
+  .dday { font-size: 16px; padding: 3px 10px; border-radius: 8px; }
+  .next-title { font-size: 19px; line-height: 1.35; }
+  .next-when { font-size: 15px; line-height: 1.5; }
+  .next-card .muted-on-yellow { display: none; }
+  .next-card { flex-flow: row wrap; align-items: center; column-gap: 12px; }
+  .next-card > * { flex: 1 0 100%; }
+  .next-card .btns { flex: none; margin-top: 2px; }
+  .next-card .btn { min-height: 40px; padding: 0 14px; font-size: 15px; border-radius: 10px; }
+  .next-foot { flex: 1 1 0; margin-top: 2px; padding-top: 0; border-top: 0; }
+  .next-foot a { font-size: 14px; }
   .sch-row { grid-template-columns: 64px minmax(0, 1fr); }
   .sch-row .badge { grid-column: 2; justify-self: start; }
   .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
