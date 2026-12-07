@@ -281,19 +281,50 @@ function renderVideoFilter() {
 function renderVideos() {
   const list = state.videos.filter((v) => state.vidFilter === 'all' || (state.vidFilter === 'short') === !!v.isShort);
   const channels = [...new Set(state.videos.map((v) => v.channel))];
-  if (channels.length) document.getElementById('vid-desc').textContent = `${channels.join(' · ')} · 누르면 유튜브에서 재생됩니다.`;
+  if (channels.length) document.getElementById('vid-desc').textContent = `${channels.join(' · ')} · 누르면 이 화면에서 바로 재생됩니다.`;
   const box = document.getElementById('vid-list');
   if (!list.length) { box.replaceChildren(el('p', { class: 'empty' }, '새 영상을 모으는 중입니다.')); return; }
-  box.replaceChildren(...list.slice(0, state.vidShown).map((v) =>
-    extLink(v.url, 'vid',
+  box.replaceChildren(...list.slice(0, state.vidShown).map((v) => {
+    const card = extLink(v.url, 'vid',
       el('span', { class: 'vid-thumb' },
         el('img', { src: `https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg`, alt: '', loading: 'lazy', width: '320', height: '180' }),
         el('span', { class: 'vid-kind' }, v.isShort ? '쇼츠' : '영상')),
       el('span', { class: 'vid-body' },
         el('span', { class: 'vid-title' }, v.title),
-        el('span', { class: 'vid-meta' }, `${v.channel}${v.official ? ' (공식)' : ''} · ${shortDate(v.published)}`)))));
+        el('span', { class: 'vid-meta' }, `${v.channel}${v.official ? ' (공식)' : ''} · ${shortDate(v.published)}`)));
+    // 그냥 누르면 사이트 안에서 재생. Ctrl·가운데 클릭 등은 원래대로 새 탭.
+    card.addEventListener('click', (e) => {
+      if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      if (!/^[\w-]{11}$/.test(v.id || '')) return;
+      e.preventDefault();
+      openVideo(v);
+    });
+    return card;
+  }));
   document.getElementById('vid-more').hidden = list.length <= state.vidShown;
 }
+function openVideo(v) {
+  dlg.classList.add('is-video');
+  const src = `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1`;
+  openDialog({
+    kicker: `${v.channel}${v.official ? ' (공식)' : ''} · ${shortDate(v.published)}`,
+    title: v.title,
+    body: [
+      el('div', { class: `vid-player${v.isShort ? ' short' : ''}` },
+        el('iframe', {
+          src, title: v.title, loading: 'eager', allowfullscreen: true,
+          allow: 'autoplay; encrypted-media; picture-in-picture; fullscreen',
+          referrerpolicy: 'strict-origin-when-cross-origin',
+        })),
+      el('p', { class: 'note' }, '재생이 안 되면 ', extLink(v.url, '', '유튜브에서 보기 ↗'), ' (게시자가 다른 사이트 재생을 막아 둔 영상일 수 있습니다)'),
+    ],
+  });
+}
+// 창을 닫으면 영상을 멈춘다 (iframe 제거)
+dlg.addEventListener('close', () => {
+  document.querySelectorAll('#dlg-body iframe').forEach((f) => f.remove());
+  dlg.classList.remove('is-video');
+});
 document.getElementById('vid-more').addEventListener('click', () => { state.vidShown += VIDEO_STEP; renderVideos(); });
 
 // ---------- 시작 ----------
