@@ -243,7 +243,9 @@ function openNews(c) {
     body: [
       ...c.articles.map((a) => extLink(a.url, 'art-link',
         el('span', { class: 'art-title' }, a.title),
-        el('span', { class: 'art-meta' }, `${a.outlet || '언론사'} · ${shortDate(a.published)} · 원문 보기`))),
+        el('span', { class: 'art-foot' },
+          el('span', { class: 'art-meta' }, `${a.outlet || '언론사'} · ${shortDate(a.published)}`),
+          el('span', { class: 'art-go' }, '원문 보기 ↗')))),
       el('p', { class: 'note' }, '기사 본문은 각 언론사 사이트에서 읽을 수 있습니다.'),
     ],
   });

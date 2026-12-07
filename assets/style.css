@@ -163,6 +163,9 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
 .art-link:hover { border-color: var(--navy); color: var(--ink); }
 .art-title { font-size: 17px; font-weight: 700; line-height: 1.45; }
 .art-meta { font-size: 15px; color: var(--muted); }
+.art-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin-top: 2px; }
+.art-go { flex: none; margin-left: auto; display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; background: var(--navy); color: #fff; font-size: 15px; font-weight: 700; }
+.art-link:hover .art-go, .art-link:focus-visible .art-go { background: var(--navy-dark); text-decoration: underline; }
 .note { font-size: 15px; color: var(--muted); }
 
 @media (max-width: 640px) {
