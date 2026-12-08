@@ -143,14 +143,16 @@ function downloadIcs(s) {
 function calendarButtons(s) {
   if (typeof SJCal === 'undefined') return null;
   const google = SJCal.googleUrl(s, PAGE_URL);
-  const main = IS_ANDROID
-    ? extLink(google, 'btn btn-cal', '📅 내 달력에 추가')
-    : el('button', { type: 'button', class: 'btn btn-cal', onclick: () => downloadIcs(s) }, '📅 내 달력에 추가');
-  const other = IS_ANDROID
-    ? el('button', { type: 'button', class: 'linklike', onclick: () => downloadIcs(s) }, '삼성·기타 달력(파일)')
-    : extLink(google, 'linklike', '구글 캘린더');
-  return el('div', { class: 'cal-box' }, main,
-    el('p', { class: 'note' }, '다른 달력 앱을 쓰면: ', other));
+  const fileBtn = (label) => el('button', { type: 'button', class: 'linklike', onclick: () => downloadIcs(s) }, label);
+  if (IS_ANDROID) {
+    // 삼성 캘린더·구글 캘린더 등 휴대폰 기본 달력 앱이 바로 열린다 (새 탭이 아니라 같은 창에서 열어야 동작)
+    return el('div', { class: 'cal-box' },
+      el('a', { href: SJCal.androidIntentUrl(s, PAGE_URL), class: 'btn btn-cal' }, '📅 내 달력에 추가'),
+      el('p', { class: 'note' }, '안 열리면: ', extLink(google, 'linklike', '구글 캘린더'), ' · ', fileBtn('파일로 받기')));
+  }
+  return el('div', { class: 'cal-box' },
+    el('button', { type: 'button', class: 'btn btn-cal', onclick: () => downloadIcs(s) }, '📅 내 달력에 추가'),
+    el('p', { class: 'note' }, '다른 달력 앱을 쓰면: ', extLink(google, 'linklike', '구글 캘린더')));
 }
 
 function openSchedule(s) {

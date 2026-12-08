@@ -81,5 +81,25 @@
     return 'https://calendar.google.com/calendar/render?' + q.toString();
   }
 
-  root.SJCal = { parseKoTime, eventTimes, toIcs, googleUrl };
+  // 안드로이드: 휴대폰에 깔린 기본 달력 앱(삼성 캘린더, 구글 캘린더 등)의 '일정 추가' 화면을 바로 연다.
+  // 달력 앱이 이 방식을 못 받으면 구글 캘린더 웹으로 넘어간다.
+  function androidIntentUrl(s, pageUrl) {
+    const t = eventTimes(s);
+    const ms = (ymdStr) => Date.UTC(+ymdStr.slice(0, 4), +ymdStr.slice(4, 6) - 1, +ymdStr.slice(6, 8));
+    const enc = encodeURIComponent;
+    const parts = [
+      'action=android.intent.action.INSERT',
+      'type=vnd.android.cursor.dir/event',
+      `S.title=${enc('박서진 · ' + s.title)}`,
+      `S.description=${enc(describe(s, pageUrl))}`,
+      s.place ? `S.eventLocation=${enc(s.place)}` : null,
+      ...(t.allDay
+        ? [`l.beginTime=${ms(t.startDate)}`, `l.endTime=${ms(t.endDate)}`, 'B.allDay=true']
+        : [`l.beginTime=${t.start.getTime()}`, `l.endTime=${t.end.getTime()}`]),
+      `S.browser_fallback_url=${enc(googleUrl(s, pageUrl))}`,
+    ].filter(Boolean);
+    return `intent://#Intent;${parts.join(';')};end`;
+  }
+
+  root.SJCal = { parseKoTime, eventTimes, toIcs, googleUrl, androidIntentUrl };
 })(globalThis);

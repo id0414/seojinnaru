@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 
 // 브라우저용 스크립트라 불러오면 globalThis.SJCal 에 붙는다.
 await import('../assets/calendar.js');
-const { parseKoTime, eventTimes, toIcs, googleUrl } = globalThis.SJCal;
+const { parseKoTime, eventTimes, toIcs, googleUrl, androidIntentUrl } = globalThis.SJCal;
 
 test('한국어 시간 읽기', () => {
   assert.deepEqual(parseKoTime('오후 7:30'), { h: 19, m: 30 });
@@ -44,4 +44,16 @@ test('구글 캘린더 링크', () => {
   assert.equal(u.hostname, 'calendar.google.com');
   assert.equal(u.searchParams.get('dates'), '20261210/20261211');
   assert.equal(u.searchParams.get('text'), '박서진 · 방송');
+});
+
+test('안드로이드 달력 앱 열기 링크', () => {
+  const u = androidIntentUrl({ start: '2026-12-10', time: '오후 7:00', title: '송년음악회; 괴산', place: '괴산문화예술회관' }, 'https://jinnaru.com/');
+  assert.match(u, /^intent:\/\/#Intent;action=android\.intent\.action\.INSERT;type=vnd\.android\.cursor\.dir\/event;/);
+  assert.match(u, /;l\.beginTime=1796896800000;l\.endTime=1796904000000;/); // 2026-12-10 19:00~21:00 KST
+  assert.match(u, /S\.title=%EB%B0%95%EC%84%9C%EC%A7%84%20%C2%B7%20%EC%86%A1%EB%85%84%EC%9D%8C%EC%95%85%ED%9A%8C%3B/); // ';' 는 %3B 로
+  assert.match(u, /;S\.browser_fallback_url=https%3A%2F%2Fcalendar\.google\.com/);
+  assert.match(u, /;end$/);
+  const allDay = androidIntentUrl({ start: '2026-12-10', time: '', title: '방송', place: '' }, 'https://jinnaru.com/');
+  assert.match(allDay, /;l\.beginTime=1796860800000;l\.endTime=1796947200000;B\.allDay=true;/);
+  assert.doesNotMatch(allDay, /eventLocation/);
 });
