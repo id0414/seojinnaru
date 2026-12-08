@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/calendar.js" defer></script>
 <script src="assets/app.js" defer></script>
 </head>
 <body>
@@ -30,6 +31,7 @@
       <a href="#concert">콘서트 예매</a>
       <a href="#news">소식</a>
       <a href="#video">영상</a>
+      <a href="#karaoke" id="nav-karaoke" hidden>노래방</a>
       <a href="#links">바로가기</a>
     </nav>
   </div>
@@ -92,6 +94,16 @@
       <button type="button" class="more" id="vid-more" hidden>영상 더 보기</button>
     </section>
   </div>
+
+  <section id="karaoke" aria-labelledby="kara-h" hidden>
+    <div class="sec-head">
+      <div>
+        <h2 id="kara-h">노래방 번호</h2>
+        <p class="sec-desc" id="kara-desc">태진(TJ)·금영(KY) 번호</p>
+      </div>
+    </div>
+    <div id="kara-list"></div>
+  </section>
 
   <section id="links" aria-labelledby="links-h">
     <h2 id="links-h">바로가기</h2>

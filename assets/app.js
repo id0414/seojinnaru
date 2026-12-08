@@ -122,6 +122,37 @@ function renderNext() {
 }
 
 // ---------- 활동 일정 ----------
+// ---------- 휴대폰 달력에 추가 ----------
+const PAGE_URL = 'https://jinnaru.com/';
+const UA = navigator.userAgent || '';
+const IS_IOS = /iPhone|iPad|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const IS_ANDROID = /Android/.test(UA);
+
+function downloadIcs(s) {
+  const ics = SJCal.toIcs(s, PAGE_URL);
+  if (IS_IOS) { // 아이폰은 이 방식이어야 '캘린더에 추가' 화면이 바로 뜬다
+    location.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+    return;
+  }
+  const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+  const a = el('a', { href: url, download: `seojin-${s.id || s.start}.ics` });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
+
+function calendarButtons(s) {
+  if (typeof SJCal === 'undefined') return null;
+  const google = SJCal.googleUrl(s, PAGE_URL);
+  const main = IS_ANDROID
+    ? extLink(google, 'btn btn-cal', '📅 내 달력에 추가')
+    : el('button', { type: 'button', class: 'btn btn-cal', onclick: () => downloadIcs(s) }, '📅 내 달력에 추가');
+  const other = IS_ANDROID
+    ? el('button', { type: 'button', class: 'linklike', onclick: () => downloadIcs(s) }, '삼성·기타 달력(파일)')
+    : extLink(google, 'linklike', '구글 캘린더');
+  return el('div', { class: 'cal-box' }, main,
+    el('p', { class: 'note' }, '다른 달력 앱을 쓰면: ', other));
+}
+
 function openSchedule(s) {
   const concert = s.concertId && state.concerts.find((c) => c.id === s.concertId);
   const links = (s.sources || []).map((src) => extLink(src.url, 'btn-line', src.label));
@@ -137,6 +168,7 @@ function openSchedule(s) {
         ['참고', s.note],
         ['상태', s.status],
       ]),
+      s.status !== '취소' && (s.end || s.start) >= todayKST() ? calendarButtons(s) : null,
       el('p', { class: 'note' }, `${s.checked ? `마지막 확인 ${md(s.checked)} · ` : ''}일정은 주최 측 사정으로 바뀔 수 있습니다.`),
       links.length ? el('div', { class: 'btns' }, links) : null,
     ],
@@ -211,7 +243,25 @@ function openConcert(c) {
   }
   body.push(el('p', { class: 'note' }, '가격·좌석은 예매처 공지가 기준입니다. 비공식 재판매 티켓에 주의하세요.'));
   if (c.links && c.links.length) body.push(el('div', { class: 'btns' }, c.links.map((l, i) => extLink(l.url, i === 0 ? 'btn' : 'btn-line', l.label))));
+  if (c.guide) body.push(venueGuide(c));
   openDialog({ kicker: '콘서트 예매 정보', title: `${state.tour ? state.tour.replace(/^\S+\s+/, '') + ' ' : ''}${c.city}`, body });
+}
+
+// 공연장 가는 길·주차 (concerts.json 의 guide)
+function venueGuide(c) {
+  const g = c.guide;
+  const list = (items) => el('ul', { class: 'guide-list' }, items.map((x) => el('li', {}, x)));
+  const map = `https://map.naver.com/p/search/${encodeURIComponent(g.mapQuery || c.venue)}`;
+  return el('div', { class: 'guide' },
+    el('h3', { class: 'guide-h' }, '공연장 가는 길'),
+    g.address ? el('p', { class: 'guide-addr' }, g.address) : null,
+    g.transit && g.transit.length ? [el('h4', {}, '대중교통'), list(g.transit)] : null,
+    g.parking && g.parking.length ? [el('h4', {}, '주차'), list(g.parking)] : null,
+    g.tip ? el('p', { class: 'guide-tip' }, g.tip) : null,
+    el('div', { class: 'btns' },
+      extLink(map, 'btn-line', '네이버 지도'),
+      (g.sources || []).map((src) => extLink(src.url, 'btn-line', src.label))),
+    el('p', { class: 'note' }, `공연장 공식 안내 기준${g.checked ? ` · 마지막 확인 ${md(g.checked)}` : ''}. 공연 당일 운영은 바뀔 수 있습니다.`));
 }
 
 function renderConcerts() {
@@ -231,7 +281,7 @@ function renderConcerts() {
       el('div', { class: 'con-venue' }, [c.venue || '공연장 확인 중', c.time].filter(Boolean).join(' · ')),
       el('div', { class: 'btns' },
         main && st !== '종료' ? extLink(main.url, 'btn', main.label) : null,
-        el('button', { type: 'button', class: 'btn-line', onclick: () => openConcert(c) }, '상세 정보')));
+        el('button', { type: 'button', class: 'btn-line', onclick: () => openConcert(c) }, c.guide && st !== '종료' ? '상세·가는 길' : '상세 정보')));
   }));
 }
 
@@ -327,6 +377,22 @@ dlg.addEventListener('close', () => {
 });
 document.getElementById('vid-more').addEventListener('click', () => { state.vidShown += VIDEO_STEP; renderVideos(); });
 
+// ---------- 노래방 번호 ----------
+function renderKaraoke(data) {
+  const songs = (data.songs || []).filter((s) => s.title && (s.tj || s.ky));
+  const sec = document.getElementById('karaoke');
+  const nav = document.getElementById('nav-karaoke');
+  if (!songs.length) { sec.hidden = true; if (nav) nav.hidden = true; return; }
+  sec.hidden = false; if (nav) nav.hidden = false;
+  if (data.checked) document.getElementById('kara-desc').textContent = `태진(TJ)·금영(KY) 번호 · ${md(data.checked)} 확인`;
+  document.getElementById('kara-list').replaceChildren(
+    el('table', { class: 'kara-table' },
+      el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, '곡'), el('th', { scope: 'col' }, '태진'), el('th', { scope: 'col' }, '금영'))),
+      el('tbody', {}, songs.map((s) => el('tr', {},
+        el('th', { scope: 'row' }, s.title, s.note ? el('span', { class: 'kara-note' }, s.note) : null),
+        el('td', {}, s.tj || '—'), el('td', {}, s.ky || '—'))))));
+}
+
 // ---------- 시작 ----------
 async function start() {
   const [schedule, concerts, news, videos, meta] = await Promise.all([
@@ -336,6 +402,7 @@ async function start() {
     load('data/videos.json', { videos: [] }),
     load('data/meta.json', {}),
   ]);
+  load('data/karaoke.json', { songs: [] }).then(renderKaraoke);
   state.schedule = (schedule.items || []).filter((s) => s.start);
   state.concerts = (concerts.items || []).filter((c) => c.start);
   state.tour = concerts.tour || '';

@@ -173,6 +173,31 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
 .art-link:hover .art-go, .art-link:focus-visible .art-go { background: var(--navy-dark); text-decoration: underline; }
 .note { font-size: 15px; color: var(--muted); }
 
+[hidden] { display: none !important; }
+
+/* 달력 추가 */
+.cal-box { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 14px; background: #FFF8DB; }
+.btn-cal { align-self: flex-start; }
+.linklike { background: none; border: 0; padding: 0; font: inherit; color: var(--link); text-decoration: underline; cursor: pointer; }
+
+/* 공연장 가는 길 */
+.guide { display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+.guide-h { font-size: 19px; font-weight: 900; }
+.guide h4 { font-size: 16px; font-weight: 700; margin: 6px 0 0; }
+.guide-addr { font-size: 16px; font-weight: 700; }
+.guide-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; font-size: 16px; line-height: 1.5; }
+.guide-tip { font-size: 15px; background: #FFF8DB; border-radius: 10px; padding: 10px 12px; }
+
+/* 노래방 번호 */
+#karaoke { display: flex; flex-direction: column; gap: 14px; }
+.kara-table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; font-size: 17px; }
+.kara-table th, .kara-table td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+.kara-table thead th { font-size: 15px; color: var(--muted); font-weight: 700; background: #F6F8FB; }
+.kara-table tbody th { font-weight: 700; }
+.kara-table td { width: 76px; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--navy); }
+.kara-table tr:last-child > * { border-bottom: 0; }
+.kara-note { display: block; font-size: 14px; font-weight: 400; color: var(--muted); }
+
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .wrap { padding-left: 16px; padding-right: 16px; }
