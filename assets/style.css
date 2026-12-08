@@ -197,6 +197,9 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
 .kara-table td { width: 76px; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--navy); }
 .kara-table tr:last-child > * { border-bottom: 0; }
 .kara-note { display: block; font-size: 14px; font-weight: 400; color: var(--muted); }
+#kara-list { display: flex; flex-direction: column; gap: 12px; }
+.kara-search { width: 100%; min-height: 48px; padding: 0 16px; border: 1px solid #C5CEDA; border-radius: 12px; font: inherit; font-size: 17px; background: #fff; }
+.kara-search:focus { outline: 3px solid var(--yellow); border-color: var(--navy); }
 
 @media (max-width: 640px) {
   body { font-size: 17px; }

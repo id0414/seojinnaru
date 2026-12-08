@@ -384,13 +384,32 @@ function renderKaraoke(data) {
   const nav = document.getElementById('nav-karaoke');
   if (!songs.length) { sec.hidden = true; if (nav) nav.hidden = true; return; }
   sec.hidden = false; if (nav) nav.hidden = false;
-  if (data.checked) document.getElementById('kara-desc').textContent = `태진(TJ)·금영(KY) 번호 · ${md(data.checked)} 확인`;
-  document.getElementById('kara-list').replaceChildren(
-    el('table', { class: 'kara-table' },
-      el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, '곡'), el('th', { scope: 'col' }, '태진'), el('th', { scope: 'col' }, '금영'))),
-      el('tbody', {}, songs.map((s) => el('tr', {},
-        el('th', { scope: 'row' }, s.title, s.note ? el('span', { class: 'kara-note' }, s.note) : null),
-        el('td', {}, s.tj || '—'), el('td', {}, s.ky || '—'))))));
+  document.getElementById('kara-desc').textContent =
+    `${songs.length}곡 · 태진(TJ)·금영(KY) 공식 검색 기준${data.checked ? ` · ${md(data.checked)} 확인` : ''}`;
+  const STEP = 15;
+  let shown = STEP;
+  const input = el('input', { type: 'search', class: 'kara-search', placeholder: '곡 이름으로 찾기 (예: 꿀팁)', 'aria-label': '노래방 곡 찾기' });
+  const table = el('div', {});
+  const more = el('button', { type: 'button', class: 'more' }, '곡 더 보기');
+  const key = (t) => String(t).replace(/[^\p{L}\p{N}]+/gu, '').toLowerCase();
+  const draw = () => {
+    const q = key(input.value);
+    const list = q ? songs.filter((s) => key(s.title).includes(q)) : songs;
+    const rows = q ? list : list.slice(0, shown);
+    table.replaceChildren(list.length
+      ? el('table', { class: 'kara-table' },
+        el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, '곡'), el('th', { scope: 'col' }, '태진'), el('th', { scope: 'col' }, '금영'))),
+        el('tbody', {}, rows.map((s) => el('tr', {},
+          el('th', { scope: 'row' }, s.title, s.note ? el('span', { class: 'kara-note' }, s.note) : null),
+          el('td', {}, s.tj || '—'), el('td', {}, s.ky || '—')))))
+      : el('p', { class: 'empty' }, '찾는 곡이 없습니다.'));
+    more.hidden = !!q || list.length <= shown;
+  };
+  input.addEventListener('input', draw);
+  more.addEventListener('click', () => { shown += STEP * 2; draw(); });
+  document.getElementById('kara-list').replaceChildren(input, table, more,
+    el('p', { class: 'note' }, '번호는 노래방 기계 종류에 따라 없을 수 있습니다. ‘—’는 그 회사에 아직 없는 곡입니다.'));
+  draw();
 }
 
 // ---------- 시작 ----------
