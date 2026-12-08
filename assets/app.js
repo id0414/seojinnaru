@@ -178,12 +178,13 @@ function renderSchedule() {
       },
       el('span', { class: 'sch-date' },
         el('span', { class: 'sch-day' }, `${+m}.${+d}`),
-        el('span', { class: 'sch-wd' }, multi ? `${wd(s.start)}·${wd(s.end)} 이틀` : `${wd(s.start)}요일`)),
+        el('span', { class: 'sch-wd' }, multi ? `${wd(s.start)}·${wd(s.end)}` : `${wd(s.start)}요일`)),
       el('span', { class: 'sch-main' },
         el('span', { class: `sch-type t-${s.type}` }, s.type),
         el('span', { class: 'sch-title' }, s.title),
         el('span', { class: 'sch-place' }, [s.place, s.time].filter(Boolean).join(' · '))),
-      el('span', { class: `badge ${statusClass(s.status)}` }, s.status));
+      // '확정'·'확인 중'은 카드에 표시하지 않음(팝업에서 확인). 바뀐 일정만 눈에 띄게.
+      s.status === '변경' || s.status === '취소' ? el('span', { class: `badge ${statusClass(s.status)}` }, s.status) : null);
     })));
   }
   box.replaceChildren(...out);
@@ -240,16 +241,17 @@ function renderConcerts() {
   if (!items.length) { box.replaceChildren(el('p', { class: 'empty' }, '예매 중인 콘서트가 아직 없습니다.')); return; }
   box.replaceChildren(...items.map((c) => {
     const st = concertStatus(c, today);
-    const main = c.links && c.links[0];
-    return el('div', { class: `con-card${st === '종료' ? ' over' : ''}` },
-      el('div', { class: 'con-top' },
+    return el('button', {
+      type: 'button', class: `con-card${st === '종료' ? ' over' : ''}`, onclick: () => openConcert(c),
+      'aria-label': `${c.city} 콘서트 ${st} · 자세히 보기`,
+    },
+      el('span', { class: 'con-top' },
         el('span', { class: 'con-city' }, c.city),
         el('span', { class: `badge ${statusClass(st)}` }, st)),
-      el('div', { class: 'con-date' }, `${ymdDots(c.start)}(${wd(c.start)})${c.end && c.end !== c.start ? ` – ${+c.end.split('-')[2]}(${wd(c.end)})` : ''}`),
-      el('div', { class: 'con-venue' }, [c.venue || '공연장 확인 중', c.time].filter(Boolean).join(' · ')),
-      el('div', { class: 'btns' },
-        main && st !== '종료' ? extLink(main.url, 'btn', main.label) : null,
-        el('button', { type: 'button', class: 'btn-line', onclick: () => openConcert(c) }, c.guide && st !== '종료' ? '상세·가는 길' : '상세 정보')));
+      el('span', { class: 'con-date' },
+        el('span', { class: 'd-long' }, `${ymdDots(c.start)}(${wd(c.start)})${c.end && c.end !== c.start ? ` – ${+c.end.split('-')[2]}(${wd(c.end)})` : ''}`),
+        el('span', { class: 'd-short' }, `${+c.start.split('-')[1]}.${+c.start.split('-')[2]}(${wd(c.start)})${c.end && c.end !== c.start ? `–${+c.end.split('-')[2]}(${wd(c.end)})` : ''}`)),
+      el('span', { class: 'con-venue' }, [c.venue || '공연장 확인 중', c.time].filter(Boolean).join(' · ')));
   }));
 }
 
