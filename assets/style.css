@@ -275,3 +275,14 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
   .vid-title { font-size: 15px; }
   dialog { padding: 20px; }
 }
+
+/* 앱 투표 팝업 */
+.vote-step-h { font-size: 19px; font-weight: 900; margin: 4px 0 8px; }
+.vote-apps-note { font-size: 16px; color: var(--muted); margin-bottom: 10px; }
+.vote-apps { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+.vote-app { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; background: var(--yellow-soft); border-radius: 14px; padding: 12px 14px; }
+.vote-app-name { font-size: 20px; font-weight: 900; }
+.vote-app-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.vote-app .btn { min-height: 44px; font-size: 16px; }
+.vote-steps { margin: 0 0 18px; padding-left: 24px; font-size: 17px; line-height: 1.6; }
+.vote-steps li + li { margin-top: 4px; }

@@ -348,23 +348,41 @@ dlg.addEventListener('close', () => {
 document.getElementById('vid-more').addEventListener('click', () => { state.vidShown += VIDEO_STEP; renderVideos(); });
 
 // ---------- 투표 ----------
+// 앱에서 하는 투표: 휴대폰 종류에 맞는 앱 설치·열기 링크
+const PHONE = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+  ? 'ios' : /Android/i.test(navigator.userAgent) ? 'android' : 'pc';
+
+function appButtons(apps) {
+  return el('div', { class: 'vote-apps' }, apps.map((a) => {
+    const links = PHONE === 'ios' ? [[a.ios, '']] : PHONE === 'android' ? [[a.android, '']] : [[a.android, ' · 안드로이드'], [a.ios, ' · 아이폰']];
+    return el('div', { class: 'vote-app' },
+      el('span', { class: 'vote-app-name' }, a.name),
+      el('span', { class: 'vote-app-btns' }, links.filter(([u]) => u).map(([u, l]) => extLink(u, 'btn', `앱 받기·열기${l} ↗`))));
+  }));
+}
+
 function openVote(v, dl) {
-  openDialog({
-    kicker: `투표 · ${v.host || ''}`,
-    title: v.title,
-    body: [
-      facts([
-        ['마감', dl ? SJVote.deadlineLabel(dl) + (v.weekly ? ' (매주)' : '') : ''],
-        ['횟수', v.perDay],
-        ['방법', v.howto],
-        ['혜택', v.reward],
-        ['지난 결과', v.result],
-      ]),
-      el('div', { class: 'btns' }, extLink(v.url, 'btn', '투표하러 가기 ↗'),
-        (v.sources || []).filter((s) => s.url !== v.url).map((s) => extLink(s.url, 'btn-line', s.label))),
-      el('p', { class: 'note' }, `${v.checked ? `마지막 확인 ${md(v.checked)} · ` : ''}투표 방법과 기간은 주최 측 공지가 기준입니다.`),
-    ],
-  });
+  const body = [];
+  if (v.apps && v.apps.length) {
+    body.push(el('h3', { class: 'vote-step-h' }, '어디서 투표하나요?'));
+    if (v.appsNote) body.push(el('p', { class: 'vote-apps-note' }, v.appsNote));
+    body.push(appButtons(v.apps));
+  }
+  if (v.steps && v.steps.length) {
+    body.push(el('h3', { class: 'vote-step-h' }, '투표 순서'));
+    body.push(el('ol', { class: 'vote-steps' }, v.steps.map((x) => el('li', {}, x))));
+  }
+  body.push(facts([
+    ['마감', dl ? SJVote.deadlineLabel(dl) + (v.weekly ? ' (매주)' : '') : ''],
+    ['횟수', v.perDay],
+    ['방법', v.apps ? '' : v.howto],
+    ['혜택', v.reward],
+    ['지난 결과', v.result],
+  ]));
+  const links = (v.sources || []).filter((s) => s.url !== v.url).map((s) => extLink(s.url, 'btn-line', s.label));
+  body.push(el('div', { class: 'btns' }, v.url ? extLink(v.url, 'btn', '투표하러 가기 ↗') : null, links));
+  body.push(el('p', { class: 'note' }, `${v.checked ? `마지막 확인 ${md(v.checked)} · ` : ''}투표 방법과 기간은 주최 측 공지가 기준입니다. 앱마다 가입·투표 횟수 규칙이 다릅니다.`));
+  openDialog({ kicker: `투표 · ${v.host || ''}`, title: v.title, body });
 }
 
 function renderVotes() {
@@ -374,7 +392,7 @@ function renderVotes() {
   const now = new Date();
   const list = state.votes
     .map((v) => ({ v, dl: SJVote.nextDeadline(v, now) }))
-    .filter((x) => x.dl && x.v.url)
+    .filter((x) => x.dl && (x.v.url || (x.v.apps && x.v.apps.length)))
     .sort((a, b) => a.dl - b.dl);
   sec.hidden = !list.length;
   if (nav) nav.hidden = !list.length;
@@ -387,10 +405,14 @@ function renderVotes() {
         v.host ? el('span', { class: 'vote-host' }, v.host) : null),
       el('div', { class: 'vote-title' }, v.title),
       el('div', { class: 'vote-meta' }, [SJVote.deadlineLabel(dl) + ' 마감', v.perDay].filter(Boolean).join(' · ')),
-      v.result ? el('div', { class: 'vote-result' }, `지난 결과: ${v.result}`) : null,
-      el('div', { class: 'btns' },
-        extLink(v.url, 'btn btn-vote', '투표하러 가기 ↗'),
-        el('button', { type: 'button', class: 'btn-line btn-vote-more', onclick: () => openVote(v, dl) }, '방법·혜택')));
+      v.apps ? el('div', { class: 'vote-result' }, `${v.apps.map((a) => a.name).join(' · ')} 앱에서 투표`) : null,
+      v.result ? el('div', { class: 'vote-result' }, `${v.resultLabel || '지난 결과'}: ${v.result}`) : null,
+      v.apps
+        ? el('div', { class: 'btns' },
+          el('button', { type: 'button', class: 'btn btn-vote', onclick: () => openVote(v, dl) }, '투표하는 방법 보기'))
+        : el('div', { class: 'btns' },
+          extLink(v.url, 'btn btn-vote', '투표하러 가기 ↗'),
+          el('button', { type: 'button', class: 'btn-line btn-vote-more', onclick: () => openVote(v, dl) }, '방법·혜택')));
   }));
 }
 setInterval(() => { if (state.votes.length) renderVotes(); }, 60000);

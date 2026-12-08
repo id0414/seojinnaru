@@ -7,9 +7,21 @@
       "host": "뉴시스",
       "end": "2026-12-09T23:59",
       "howto": "스타덤 · 더팬 · 마이원픽 앱에서 ‘트로트 4대천왕’ → 박서진 투표 (세 앱 표 합산)",
+      "appsNote": "세 앱의 표를 모두 더해서 순위를 정해요. 한 곳만 해도 되고, 세 곳 모두 하면 더 큰 힘이 돼요.",
+      "apps": [
+        { "name": "스타덤", "android": "https://play.google.com/store/search?q=%EC%8A%A4%ED%83%80%EB%8D%A4%20%ED%8C%AC%ED%88%AC%ED%91%9C&c=apps", "ios": "https://apps.apple.com/kr/app/id6479585038" },
+        { "name": "더팬", "android": "https://play.google.com/store/search?q=%EB%8D%94%ED%8C%AC%20%ED%8C%AC%ED%88%AC%ED%91%9C&c=apps", "ios": "https://apps.apple.com/kr/search?term=%EB%8D%94%ED%8C%AC" },
+        { "name": "마이원픽", "android": "https://play.google.com/store/search?q=%EB%A7%88%EC%9D%B4%EC%9B%90%ED%94%BD&c=apps", "ios": "https://apps.apple.com/kr/app/id1496135213" }
+      ],
+      "steps": [
+        "위 버튼으로 앱을 설치하고 회원가입해요.",
+        "앱에서 ‘트로트 4대천왕’ 투표를 찾아 들어가요.",
+        "박서진을 골라 투표해요.",
+        "하루 투표 횟수와 투표권 받는 방법은 앱마다 달라요. 앱 안내를 확인해 주세요."
+      ],
       "reward": "상위 8명이 3차 결정전(12월 10~16일) 진출 · 왕중왕전 후 12월 24일 최종 발표",
-      "result": "12월 7일 중간 집계 6위 · 3,668표 (상위 8명 진출)",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16284195",
+      "resultLabel": "중간 순위",
+      "result": "12월 7일 6위 · 3,668표 (상위 8명 진출)",
       "sources": [
         { "label": "투표 방법 기사", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16284195" },
         { "label": "준결선 16인 확정 기사", "url": "https://www.newstong.co.kr/view3.aspx?seq=14858365" },
