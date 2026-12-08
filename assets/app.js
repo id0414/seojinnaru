@@ -122,39 +122,6 @@ function renderNext() {
 }
 
 // ---------- 활동 일정 ----------
-// ---------- 휴대폰 달력에 추가 ----------
-const PAGE_URL = 'https://jinnaru.com/';
-const UA = navigator.userAgent || '';
-const IS_IOS = /iPhone|iPad|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-const IS_ANDROID = /Android/.test(UA);
-
-function downloadIcs(s) {
-  const ics = SJCal.toIcs(s, PAGE_URL);
-  if (IS_IOS) { // 아이폰은 이 방식이어야 '캘린더에 추가' 화면이 바로 뜬다
-    location.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
-    return;
-  }
-  const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
-  const a = el('a', { href: url, download: `seojin-${s.id || s.start}.ics` });
-  document.body.append(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 10000);
-}
-
-function calendarButtons(s) {
-  if (typeof SJCal === 'undefined') return null;
-  const google = SJCal.googleUrl(s, PAGE_URL);
-  const fileBtn = (label) => el('button', { type: 'button', class: 'linklike', onclick: () => downloadIcs(s) }, label);
-  if (IS_ANDROID) {
-    // 삼성 캘린더·구글 캘린더 등 휴대폰 기본 달력 앱이 바로 열린다 (새 탭이 아니라 같은 창에서 열어야 동작)
-    return el('div', { class: 'cal-box' },
-      el('a', { href: SJCal.androidIntentUrl(s, PAGE_URL), class: 'btn btn-cal' }, '📅 내 달력에 추가'),
-      el('p', { class: 'note' }, '안 열리면: ', extLink(google, 'linklike', '구글 캘린더'), ' · ', fileBtn('파일로 받기')));
-  }
-  return el('div', { class: 'cal-box' },
-    el('button', { type: 'button', class: 'btn btn-cal', onclick: () => downloadIcs(s) }, '📅 내 달력에 추가'),
-    el('p', { class: 'note' }, '다른 달력 앱을 쓰면: ', extLink(google, 'linklike', '구글 캘린더')));
-}
-
 function openSchedule(s) {
   const concert = s.concertId && state.concerts.find((c) => c.id === s.concertId);
   const links = (s.sources || []).map((src) => extLink(src.url, 'btn-line', src.label));
@@ -170,7 +137,6 @@ function openSchedule(s) {
         ['참고', s.note],
         ['상태', s.status],
       ]),
-      s.status !== '취소' && (s.end || s.start) >= todayKST() ? calendarButtons(s) : null,
       el('p', { class: 'note' }, `${s.checked ? `마지막 확인 ${md(s.checked)} · ` : ''}일정은 주최 측 사정으로 바뀔 수 있습니다.`),
       links.length ? el('div', { class: 'btns' }, links) : null,
     ],
