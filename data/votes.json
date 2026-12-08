@@ -2,6 +2,22 @@
   "_설명": "사이트 맨 위 '진행 중인 투표'. 운영자가 확인한 투표만 넣는다(매일 작업이 찾은 것은 vote-candidates.json). weekly: 매주 마감 요일(0=일…6=토)·시각, end: 한 번 마감(YYYY-MM-DD 또는 YYYY-MM-DDTHH:MM, 한국 시간). 마감이 지나면 화면에서 자동으로 사라진다. result: 최근 결과 한 줄(기사에 나온 것만).",
   "items": [
     {
+      "id": "trot-4kings-2nd-semi2",
+      "title": "제2대 트로트 4대천왕 · 2차 준결선",
+      "host": "뉴시스",
+      "end": "2026-12-09T23:59",
+      "howto": "스타덤 · 더팬 · 마이원픽 앱에서 ‘트로트 4대천왕’ → 박서진 투표 (세 앱 표 합산)",
+      "reward": "상위 8명이 3차 결정전(12월 10~16일) 진출 · 왕중왕전 후 12월 24일 최종 발표",
+      "result": "12월 7일 중간 집계 6위 · 3,668표 (상위 8명 진출)",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16284195",
+      "sources": [
+        { "label": "투표 방법 기사", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16284195" },
+        { "label": "준결선 16인 확정 기사", "url": "https://www.newstong.co.kr/view3.aspx?seq=14858365" },
+        { "label": "중간 순위 기사", "url": "https://www.jemin.com/news/articleView.html?idxno=850588" }
+      ],
+      "checked": "2026-12-08"
+    },
+    {
       "id": "starranking-male-trot",
       "title": "스타랭킹 스타트롯(남자)",
       "host": "스타뉴스",
