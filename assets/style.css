@@ -67,6 +67,27 @@ section[id] { scroll-margin-top: 120px; }
 .chip { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #C5CEDA; background: #fff; font-size: 16px; font-weight: 500; cursor: pointer; }
 .chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 700; }
 
+/* 투표 (맨 위) */
+.vote { display: flex; flex-direction: column; gap: 12px; }
+.vote + .row { margin-top: -24px; }
+.vote-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.vote-head h2 { font-size: 26px; font-weight: 900; }
+.vote-desc { font-size: 16px; color: var(--muted); }
+.vote-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.vote-card { background: var(--navy); color: #fff; border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+.vote-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.vote-left { font-size: 15px; font-weight: 700; color: var(--yellow); }
+.vote-left.urgent { background: #E5484D; color: #fff; padding: 3px 10px; border-radius: 999px; }
+.vote-host { font-size: 14px; color: rgba(255, 255, 255, 0.7); }
+.vote-title { font-size: 21px; font-weight: 900; line-height: 1.35; }
+.vote-meta { font-size: 15px; color: rgba(255, 255, 255, 0.85); }
+.vote-result { font-size: 15px; color: rgba(255, 255, 255, 0.85); }
+.vote-card .btns { margin-top: 6px; }
+.vote-card .btn-vote { background: var(--yellow); color: var(--ink); }
+.vote-card .btn-vote:hover { background: #FFD43B; color: var(--ink); }
+.vote-card .btn-vote-more { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.5); }
+.vote-card .btn-vote-more:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+
 /* 다음 일정 */
 .next-card { background: var(--yellow); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px; }
 .next-head { display: flex; align-items: center; gap: 12px; }
@@ -209,6 +230,14 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
   section[id] { scroll-margin-top: 104px; }
   .main { gap: 44px; padding-top: 20px; }
   .sec-head h2, #links-h { font-size: 26px; }
+  .vote-head h2 { font-size: 22px; }
+  .vote-desc { font-size: 14px; }
+  .vote-list { grid-template-columns: 1fr; }
+  .vote-card { padding: 14px 16px; gap: 4px; border-radius: 16px; }
+  .vote-title { font-size: 18px; }
+  .vote-meta, .vote-result { font-size: 14px; }
+  .vote-card .btn { min-height: 42px; font-size: 15px; padding: 0 14px; }
+  .vote-card .btn-line { min-height: 42px; font-size: 15px; padding: 0 14px; }
   /* 휴대폰: 다음 일정 카드를 작게 (아래 일정 목록이 첫 화면에 보이도록) */
   .next-card { padding: 14px 16px; gap: 6px; border-radius: 16px; }
   .next-head { gap: 8px; }

@@ -1,0 +1,21 @@
+{
+  "_설명": "사이트 맨 위 '진행 중인 투표'. 운영자가 확인한 투표만 넣는다(매일 작업이 찾은 것은 vote-candidates.json). weekly: 매주 마감 요일(0=일…6=토)·시각, end: 한 번 마감(YYYY-MM-DD 또는 YYYY-MM-DDTHH:MM, 한국 시간). 마감이 지나면 화면에서 자동으로 사라진다. result: 최근 결과 한 줄(기사에 나온 것만).",
+  "items": [
+    {
+      "id": "starranking-male-trot",
+      "title": "스타랭킹 스타트롯(남자)",
+      "host": "스타뉴스",
+      "weekly": { "weekday": 4, "time": "15:00" },
+      "perDay": "하루 6표",
+      "howto": "스타랭킹 페이지에서 ‘스타트롯(남자)’ → 박서진 투표",
+      "reward": "4주 연속 1위 시 옥외 전광판 광고 · AAA 스타랭킹 부문 반영",
+      "result": "277차(11월 26일~12월 3일) 1위 · 18만 6,205표",
+      "url": "https://www.starnewskorea.com/star-ranking",
+      "sources": [
+        { "label": "스타랭킹 투표 안내", "url": "https://www.starnewskorea.com/star-ranking" },
+        { "label": "277차 결과 기사", "url": "https://www.starnewskorea.com/music/2026/12/03/2026120317144221929" }
+      ],
+      "checked": "2026-12-08"
+    }
+  ]
+}

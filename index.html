@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/votes.js" defer></script>
 <script src="assets/app.js" defer></script>
 </head>
 <body>
@@ -26,6 +27,7 @@
       </span>
     </a>
     <nav aria-label="바로가기" class="nav">
+      <a href="#vote" id="nav-vote" hidden>투표</a>
       <a href="#schedule">일정</a>
       <a href="#concert">콘서트 예매</a>
       <a href="#news">소식</a>
@@ -39,6 +41,14 @@
 <div class="updated"><div class="wrap" id="updated">자료를 불러오는 중입니다…</div></div>
 
 <main id="main" class="wrap main">
+  <section id="vote" class="vote" aria-labelledby="vote-h" hidden>
+    <div class="vote-head">
+      <h2 id="vote-h">🗳️ 진행 중인 투표</h2>
+      <p class="vote-desc">매일 투표로 박서진을 응원해요</p>
+    </div>
+    <div class="vote-list" id="vote-list"></div>
+  </section>
+
   <div class="row">
     <section class="next" aria-labelledby="next-h">
       <div class="next-card" id="next">

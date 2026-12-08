@@ -7,7 +7,7 @@ const NEWS_STEP = 8;
 const VIDEO_STEP = 8;
 
 const state = {
-  schedule: [], concerts: [], tour: '', news: [], videos: [], meta: {},
+  schedule: [], concerts: [], tour: '', news: [], videos: [], meta: {}, votes: [],
   schFilter: 'all', vidFilter: 'all', newsShown: NEWS_STEP, vidShown: VIDEO_STEP,
 };
 
@@ -345,6 +345,54 @@ dlg.addEventListener('close', () => {
 });
 document.getElementById('vid-more').addEventListener('click', () => { state.vidShown += VIDEO_STEP; renderVideos(); });
 
+// ---------- 투표 ----------
+function openVote(v, dl) {
+  openDialog({
+    kicker: `투표 · ${v.host || ''}`,
+    title: v.title,
+    body: [
+      facts([
+        ['마감', dl ? SJVote.deadlineLabel(dl) + (v.weekly ? ' (매주)' : '') : ''],
+        ['횟수', v.perDay],
+        ['방법', v.howto],
+        ['혜택', v.reward],
+        ['지난 결과', v.result],
+      ]),
+      el('div', { class: 'btns' }, extLink(v.url, 'btn', '투표하러 가기 ↗'),
+        (v.sources || []).filter((s) => s.url !== v.url).map((s) => extLink(s.url, 'btn-line', s.label))),
+      el('p', { class: 'note' }, `${v.checked ? `마지막 확인 ${md(v.checked)} · ` : ''}투표 방법과 기간은 주최 측 공지가 기준입니다.`),
+    ],
+  });
+}
+
+function renderVotes() {
+  const sec = document.getElementById('vote');
+  const nav = document.getElementById('nav-vote');
+  if (typeof SJVote === 'undefined') { sec.hidden = true; return; }
+  const now = new Date();
+  const list = state.votes
+    .map((v) => ({ v, dl: SJVote.nextDeadline(v, now) }))
+    .filter((x) => x.dl && x.v.url)
+    .sort((a, b) => a.dl - b.dl);
+  sec.hidden = !list.length;
+  if (nav) nav.hidden = !list.length;
+  if (!list.length) return;
+  document.getElementById('vote-list').replaceChildren(...list.map(({ v, dl }) => {
+    const r = SJVote.remaining(dl, now);
+    return el('div', { class: 'vote-card' },
+      el('div', { class: 'vote-top' },
+        el('span', { class: `vote-left${r.urgent ? ' urgent' : ''}` }, `⏰ ${r.text}`),
+        v.host ? el('span', { class: 'vote-host' }, v.host) : null),
+      el('div', { class: 'vote-title' }, v.title),
+      el('div', { class: 'vote-meta' }, [SJVote.deadlineLabel(dl) + ' 마감', v.perDay].filter(Boolean).join(' · ')),
+      v.result ? el('div', { class: 'vote-result' }, `지난 결과: ${v.result}`) : null,
+      el('div', { class: 'btns' },
+        extLink(v.url, 'btn btn-vote', '투표하러 가기 ↗'),
+        el('button', { type: 'button', class: 'btn-line btn-vote-more', onclick: () => openVote(v, dl) }, '방법·혜택')));
+  }));
+}
+setInterval(() => { if (state.votes.length) renderVotes(); }, 60000);
+
 // ---------- 노래방 번호 ----------
 function renderKaraoke(data) {
   const songs = (data.songs || []).filter((s) => s.title && (s.tj || s.ky));
@@ -390,6 +438,7 @@ async function start() {
     load('data/meta.json', {}),
   ]);
   load('data/karaoke.json', { songs: [] }).then(renderKaraoke);
+  load('data/votes.json', { items: [] }).then((d) => { state.votes = d.items || []; renderVotes(); });
   state.schedule = (schedule.items || []).filter((s) => s.start);
   state.concerts = (concerts.items || []).filter((c) => c.start);
   state.tour = concerts.tour || '';
