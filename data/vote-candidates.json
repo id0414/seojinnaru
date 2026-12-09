@@ -6,12 +6,16 @@
       "title": "KMVA 트로트상 (주최 미확인)",
       "end": "",
       "where": "",
-      "evidence": "영탁·김용빈·성리 결선권 안착하나…임영웅·박서진, KMVA 트로트상 초박빙 승부 (제민일보, 12월 7일) — 제목상 박서진이 후보로 경쟁 중인 투표로 보임",
+      "evidence": "영탁·김용빈·성리 결선권 안착하나…임영웅·박서진, KMVA 트로트상 초박빙 승부 (제민일보, 12월 7일) — 제목상 박서진이 후보로 경쟁 중인 투표로 보임 / 영탁·김용빈·임영웅·성리·박서진 격돌…KMVA 트로트상 최종 투표 돌입 (제민일보, 12월 9일) — 최종 투표 단계 진입",
       "check": "정식 명칭·주최, 투표 앱, 마감일을 확인 필요 (검색으로는 못 찾음)",
       "sources": [
         {
           "label": "제민일보",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5"
+        },
+        {
+          "label": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uQmE4VjdlaU1UdlM3RzNUSkFQLVlHX25sVV9YdjlZeEM5WkFOZWpwX1NKbVg2a0pQTnM5ZG9PNlBERkhacmthTWVfTFZFM25HOTJ3RG84ZHVhNDVva1dsX0lEUFJNZXc?oc=5"
         }
       ],
       "confidence": "낮음"
