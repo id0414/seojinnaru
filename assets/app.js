@@ -453,6 +453,40 @@ function renderKaraoke(data) {
 }
 
 // ---------- 시작 ----------
+// 화면 그리기는 두 곳에서 쓴다.
+// 1) 방문자 브라우저: data/*.json을 받아 그린다(아래 start).
+// 2) 업데이트 작업(scripts/render.mjs): 같은 코드로 미리 그려 index.html에 넣는다.
+//    그래서 첫 화면이 처음부터 채워져 있고, 브라우저가 다시 그려도 화면이 밀리지 않는다.
+function applyData({ schedule, concerts, news, videos, meta }) {
+  state.schedule = ((schedule && schedule.items) || []).filter((s) => s.start);
+  state.concerts = ((concerts && concerts.items) || []).filter((c) => c.start);
+  state.tour = (concerts && concerts.tour) || '';
+  state.news = (news && news.clusters) || [];
+  state.videos = (videos && videos.videos) || [];
+  state.meta = meta || {};
+}
+
+function renderUpdated() {
+  const up = document.getElementById('updated');
+  if (state.meta.updatedAt) {
+    const d = new Date(new Date(state.meta.updatedAt).getTime() + 9 * 3600000);
+    up.textContent = `기사·영상 마지막 업데이트: ${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일 ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`;
+  } else {
+    up.textContent = '기사·영상은 매일 자동으로 업데이트됩니다.';
+  }
+}
+
+function renderAll() {
+  renderUpdated();
+  renderNext();
+  renderScheduleFilter();
+  renderSchedule();
+  renderConcerts();
+  renderNews();
+  renderVideoFilter();
+  renderVideos();
+}
+
 async function start() {
   const [schedule, concerts, news, videos, meta] = await Promise.all([
     load('data/schedule.json', { items: [] }),
@@ -463,28 +497,9 @@ async function start() {
   ]);
   load('data/karaoke.json', { songs: [] }).then(renderKaraoke);
   load('data/votes.json', { items: [] }).then((d) => { state.votes = d.items || []; renderVotes(); });
-  state.schedule = (schedule.items || []).filter((s) => s.start);
-  state.concerts = (concerts.items || []).filter((c) => c.start);
-  state.tour = concerts.tour || '';
-  state.news = news.clusters || [];
-  state.videos = videos.videos || [];
-  state.meta = meta || {};
-
-  const up = document.getElementById('updated');
-  if (state.meta.updatedAt) {
-    const d = new Date(new Date(state.meta.updatedAt).getTime() + 9 * 3600000);
-    up.textContent = `기사·영상 마지막 업데이트: ${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일 ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`;
-  } else {
-    up.textContent = '기사·영상은 매일 자동으로 업데이트됩니다.';
-  }
-
-  renderNext();
-  renderScheduleFilter();
-  renderSchedule();
-  renderConcerts();
-  renderNews();
-  renderVideoFilter();
-  renderVideos();
+  applyData({ schedule, concerts, news, videos, meta });
+  renderAll();
 }
 
-start();
+if (globalThis.SJ_SSR) globalThis.SJ_SSR.app = { state, applyData, renderAll, renderKaraoke, renderVotes };
+else start();

@@ -50,6 +50,15 @@ if (!rebuildOnly) {
   });
 }
 
+// 첫 화면 미리 그리기 (실패해도 자료 업데이트는 그대로 진행)
+try {
+  const { renderIndex } = await import('./render.mjs');
+  const r = await renderIndex();
+  console.log(`첫 화면 미리 그리기: ${r.changed ? '완료' : '바뀐 것 없음'} (${r.summary})`);
+} catch (e) {
+  console.log(`첫 화면 미리 그리기 실패(자료는 정상 저장됨): ${e.message}`);
+}
+
 const review = clusters.filter((c) => c.needsReview);
 console.log(`${rebuildOnly ? '[묶음만 다시 만듦] ' : ''}영상 ${videos.length}개 (이번에 받은 것 ${videosFetched}), 기사 ${articles.length}건 → 묶음 ${clusters.length}개, 확인 필요 ${review.length}개`);
 for (const c of review) console.log(`  확인 필요: ${c.title} (${c.outlet}) ${c.url}`);

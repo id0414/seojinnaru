@@ -8,6 +8,7 @@
   "scripts": {
     "update": "node scripts/update.mjs",
     "rebuild": "node scripts/update.mjs --rebuild",
+    "render": "node scripts/render.mjs",
     "serve": "node scripts/serve.mjs",
     "test": "node --test"
   }

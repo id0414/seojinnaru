@@ -8,7 +8,7 @@
 - **`data/schedule.json`, `data/concerts.json`, `data/votes.json`은 고치지 않는다.** 일정·투표는 운영자가 승인한 것만 올라간다. 찾은 일정·투표는 후보 파일에만 적는다.
 - 다음 카페 등 로그인이 필요한 곳에는 접속하지 않는다.
 - 기사 본문을 저장하거나 옮겨 적지 않는다. 화면에는 제목과 원문 링크만 쓴다.
-- 아래에 적힌 파일 말고는 고치지 않는다.
+- 아래에 적힌 파일 말고는 고치지 않는다. (`index.html`은 4단계의 `render.mjs`만 고친다.)
 
 ## 1. 수집
 
@@ -101,11 +101,16 @@ node scripts/update.mjs --rebuild
 
 - 마감이 지난 후보는 지운다.
 
-## 4. 점검
+## 4. 첫 화면 미리 그리기와 점검
 
 ```
+node scripts/render.mjs
 node --test
 ```
+
+- `render.mjs`는 바뀐 자료로 `index.html`의 첫 화면을 미리 채운다. 방문자가 처음부터 채워진 화면을 보고(화면 흔들림 없음), 네이버·구글도 내용을 읽는다.
+- `index.html`에서 이 스크립트가 채우는 칸 말고 다른 곳은 손으로 고치지 않는다.
+- 실패하면 `index.html`을 그대로 두고 보고에 적는다. 자료 커밋은 그대로 한다(브라우저가 자료를 받아 다시 그리므로 사이트는 정상).
 
 테스트가 실패하면 커밋하지 않고 보고한다.
 
@@ -114,7 +119,7 @@ node --test
 바뀐 파일이 있으면 커밋해서 `main`에 올린다.
 
 ```
-git add data/ config/news-overrides.json
+git add data/ config/news-overrides.json index.html
 git commit -m "매일 업데이트 YYYY-MM-DD"
 git push origin HEAD:main
 ```
@@ -129,3 +134,4 @@ git push origin HEAD:main
 - 실패한 채널이나 검색 (있으면)
 - 노래방 번호: 새로 생긴 곡 (있으면), 실패했으면 그 사실
 - 새 투표 후보 (있으면 이름·마감·근거)
+- 첫 화면 미리 그리기 결과 (실패했으면 그 사실)

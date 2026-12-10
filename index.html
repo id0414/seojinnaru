@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700;900&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/votes.js" defer></script>
 <script src="assets/app.js" defer></script>
@@ -39,34 +39,31 @@
       </span>
     </a>
     <nav aria-label="바로가기" class="nav">
-      <a href="#vote" id="nav-vote" hidden>투표</a>
+      <a href="#vote" id="nav-vote">투표</a>
       <a href="#schedule">일정</a>
       <a href="#concert">콘서트 예매</a>
       <a href="#news">소식</a>
       <a href="#video">영상</a>
-      <a href="#karaoke" id="nav-karaoke" hidden>노래방</a>
+      <a href="#karaoke" id="nav-karaoke">노래방</a>
       <a href="#links">바로가기</a>
     </nav>
   </div>
 </header>
 
-<div class="updated"><div class="wrap" id="updated">자료를 불러오는 중입니다…</div></div>
+<div class="updated"><div class="wrap" id="updated">기사·영상 마지막 업데이트: 12월 10일 09:47</div></div>
 
 <main id="main" class="wrap main">
-  <section id="vote" class="vote" aria-labelledby="vote-h" hidden>
+  <section id="vote" class="vote" aria-labelledby="vote-h">
     <div class="vote-head">
       <h2 id="vote-h">🗳️ 진행 중인 투표</h2>
       <p class="vote-desc">매일 투표로 박서진을 응원해요</p>
     </div>
-    <div class="vote-list" id="vote-list"></div>
+    <div class="vote-list" id="vote-list"><div class="vote-card"><div class="vote-top"><span class="vote-left urgent">⏰ 오늘 마감 · 3시간 남음</span><span class="vote-host">스타뉴스</span></div><div class="vote-title">스타랭킹 스타트롯(남자)</div><div class="vote-meta">12월 10일(목) 오후 3:00 마감 · 하루 6표</div><div class="vote-result">지난 결과: 277차(11월 26일~12월 3일) 1위 · 18만 6,205표</div><div class="btns"><a href="https://www.starnewskorea.com/star-ranking" class="btn btn-vote" target="_blank" rel="noopener">투표하러 가기 ↗</a><button type="button" class="btn-line btn-vote-more">방법·혜택</button></div></div></div>
   </section>
 
   <div class="row">
     <section class="next" aria-labelledby="next-h">
-      <div class="next-card" id="next">
-        <div class="next-head"><span class="dday" id="next-dday">D-?</span><h2 id="next-h">다음 일정</h2></div>
-        <p class="muted-on-yellow">불러오는 중…</p>
-      </div>
+      <div class="next-card" id="next"><div class="next-head"><span class="dday" id="next-dday">D-DAY</span><h2 id="next-h">다음 일정</h2></div><div class="next-title">괴산군민과 함께하는 송년음악회</div><div class="next-when">12월 10일 (목) 오후 7:00<br>괴산문화예술회관</div><p class="muted-on-yellow">진성·성민 함께 출연</p><div class="btns"><button type="button" class="btn">자세히 보기</button></div><div class="next-foot"><a href="#concert">서울 콘서트 D-15 · 예매 정보 보기</a></div></div>
     </section>
 
     <section id="schedule" class="schedule" aria-labelledby="sch-h">
@@ -75,9 +72,9 @@
           <h2 id="sch-h">활동 일정</h2>
           <p class="sec-desc">출처를 확인한 일정만 올립니다. 비공개 행사는 싣지 않습니다.</p>
         </div>
-        <div role="group" aria-label="일정 종류" class="chips" id="sch-filter"></div>
+        <div role="group" aria-label="일정 종류" class="chips" id="sch-filter"><button type="button" class="chip" aria-pressed="true">전체</button><button type="button" class="chip" aria-pressed="false">행사</button><button type="button" class="chip" aria-pressed="false">방송</button><button type="button" class="chip" aria-pressed="false">콘서트</button></div>
       </div>
-      <div id="sch-list" aria-live="polite"></div>
+      <div id="sch-list" aria-live="polite"><h3 class="month">2026년 12월</h3><div class="list"><button type="button" class="row-btn sch-row"><span class="sch-date"><span class="sch-day">12.10</span><span class="sch-wd">목요일</span></span><span class="sch-main"><span class="sch-type t-행사">행사</span><span class="sch-title">괴산군민과 함께하는 송년음악회</span><span class="sch-place">괴산문화예술회관 · 오후 7:00</span></span></button><button type="button" class="row-btn sch-row"><span class="sch-date"><span class="sch-day">12.10</span><span class="sch-wd">목요일</span></span><span class="sch-main"><span class="sch-type t-방송">방송</span><span class="sch-title">〈꽃미남 트롯 여행〉 횡성 편</span><span class="sch-place"></span></span></button><button type="button" class="row-btn sch-row"><span class="sch-date"><span class="sch-day">12.25</span><span class="sch-wd">금·토</span></span><span class="sch-main"><span class="sch-type t-콘서트">콘서트</span><span class="sch-title">전국투어 〈MY NAME IS SEOJIN:갓〉 서울</span><span class="sch-place">코엑스 D홀 · 오후 5:00</span></span></button></div><h3 class="month">2027년 1월</h3><div class="list"><button type="button" class="row-btn sch-row"><span class="sch-date"><span class="sch-day">1.9</span><span class="sch-wd">토·일</span></span><span class="sch-main"><span class="sch-type t-콘서트">콘서트</span><span class="sch-title">전국투어 〈MY NAME IS SEOJIN:갓〉 전주</span><span class="sch-place">한국소리문화의전당 모악당</span></span></button><button type="button" class="row-btn sch-row"><span class="sch-date"><span class="sch-day">1.23</span><span class="sch-wd">토·일</span></span><span class="sch-main"><span class="sch-type t-콘서트">콘서트</span><span class="sch-title">전국투어 〈MY NAME IS SEOJIN:갓〉 대구</span><span class="sch-place">공연장 확인 중</span></span></button></div><h3 class="month">2027년 2월</h3><div class="list"><button type="button" class="row-btn sch-row"><span class="sch-date"><span class="sch-day">2.20</span><span class="sch-wd">토·일</span></span><span class="sch-main"><span class="sch-type t-콘서트">콘서트</span><span class="sch-title">전국투어 〈MY NAME IS SEOJIN:갓〉 대전</span><span class="sch-place">공연장 발표 전</span></span></button></div><h3 class="month">2027년 3월</h3><div class="list"><button type="button" class="row-btn sch-row"><span class="sch-date"><span class="sch-day">3.6</span><span class="sch-wd">토·일</span></span><span class="sch-main"><span class="sch-type t-콘서트">콘서트</span><span class="sch-title">전국투어 〈MY NAME IS SEOJIN:갓〉 부산</span><span class="sch-place">공연장 발표 전</span></span></button><button type="button" class="row-btn sch-row"><span class="sch-date"><span class="sch-day">3.27</span><span class="sch-wd">토·일</span></span><span class="sch-main"><span class="sch-type t-콘서트">콘서트</span><span class="sch-title">전국투어 〈MY NAME IS SEOJIN:갓〉 인천</span><span class="sch-place">공연장 발표 전</span></span></button></div></div>
     </section>
   </div>
 
@@ -85,10 +82,10 @@
     <div class="sec-head">
       <div>
         <h2 id="con-h">콘서트 예매</h2>
-        <p class="sec-desc" id="con-tour">예매는 반드시 공식 예매처에서 하세요.</p>
+        <p class="sec-desc" id="con-tour">2026-27 전국투어 〈MY NAME IS SEOJIN:갓〉 · 예매는 반드시 공식 예매처에서 하세요.</p>
       </div>
     </div>
-    <div class="concert-grid" id="con-list"></div>
+    <div class="concert-grid" id="con-list"><button type="button" class="con-card" aria-label="서울 콘서트 예매 중 · 자세히 보기"><span class="con-top"><span class="con-city">서울</span><span class="badge s-예매-중">예매 중</span></span><span class="con-date"><span class="d-long">2026. 12. 25(금) – 26(토)</span><span class="d-short">12.25(금)–26(토)</span></span><span class="con-venue">코엑스 D홀 · 오후 5시</span></button><button type="button" class="con-card" aria-label="전주 콘서트 예매 중 · 자세히 보기"><span class="con-top"><span class="con-city">전주</span><span class="badge s-예매-중">예매 중</span></span><span class="con-date"><span class="d-long">2027. 1. 9(토) – 10(일)</span><span class="d-short">1.9(토)–10(일)</span></span><span class="con-venue">한국소리문화의전당 모악당</span></button><button type="button" class="con-card" aria-label="대구 콘서트 오픈 안내됨 · 자세히 보기"><span class="con-top"><span class="con-city">대구</span><span class="badge s-오픈-안내됨">오픈 안내됨</span></span><span class="con-date"><span class="d-long">2027. 1. 23(토) – 24(일)</span><span class="d-short">1.23(토)–24(일)</span></span><span class="con-venue">공연장 확인 중</span></button><button type="button" class="con-card" aria-label="대전 콘서트 오픈 예정 · 자세히 보기"><span class="con-top"><span class="con-city">대전</span><span class="badge s-오픈-예정">오픈 예정</span></span><span class="con-date"><span class="d-long">2027. 2. 20(토) – 21(일)</span><span class="d-short">2.20(토)–21(일)</span></span><span class="con-venue">공연장 확인 중</span></button><button type="button" class="con-card" aria-label="부산 콘서트 오픈 예정 · 자세히 보기"><span class="con-top"><span class="con-city">부산</span><span class="badge s-오픈-예정">오픈 예정</span></span><span class="con-date"><span class="d-long">2027. 3. 6(토) – 7(일)</span><span class="d-short">3.6(토)–7(일)</span></span><span class="con-venue">공연장 확인 중</span></button><button type="button" class="con-card" aria-label="인천 콘서트 오픈 예정 · 자세히 보기"><span class="con-top"><span class="con-city">인천</span><span class="badge s-오픈-예정">오픈 예정</span></span><span class="con-date"><span class="d-long">2027. 3. 27(토) – 28(일)</span><span class="d-short">3.27(토)–28(일)</span></span><span class="con-venue">공연장 확인 중</span></button></div>
   </section>
 
   <div class="row">
@@ -99,31 +96,31 @@
           <p class="sec-desc">매일 자동 정리 · 같은 소식을 다룬 기사는 하나로 묶었습니다.</p>
         </div>
       </div>
-      <div class="list" id="news-list"></div>
-      <button type="button" class="more" id="news-more" hidden>기사 더 보기</button>
+      <div class="list" id="news-list"><button type="button" class="row-btn news-btn"><span class="news-title">KBS연예대상, 인순이·성시경·박서진 축하 무대</span><span class="news-meta"><span>bnt뉴스 · 12월 10일</span><span class="pill">같은 소식 4건</span></span></button><button type="button" class="row-btn news-btn"><span class="news-title">MBN 〈희망꽃이 핍니다〉 박서진, 이유리와 위기가정 아동 후원 특집 방송 진행</span><span class="news-meta"><span>여러 언론사 · 최근 12월 10일</span><span class="pill">같은 소식 4건</span></span></button><button type="button" class="row-btn news-btn"><span class="news-title">손태진·박서진·김용빈·손빈아 여행 예능 〈꽃미남 트롯 여행〉 10일 횡성 편 방송</span><span class="news-meta"><span>여러 언론사 · 최근 12월 10일</span><span class="pill">같은 소식 13건</span></span></button><button type="button" class="row-btn news-btn"><span class="news-title">박서진 '열린음악회' 흥타령, 조회수 10만 돌파</span><span class="news-meta"><span>톱스타뉴스 · 12월 9일</span></span></button><button type="button" class="row-btn news-btn"><span class="news-title">안성훈·박서진·진해성 선두권 경쟁…성리·장한별은?</span><span class="news-meta"><span>톱스타뉴스 · 12월 9일</span></span></button><button type="button" class="row-btn news-btn"><span class="news-title">슈퍼스타브랜드파워 안성훈 1위…김희재 68만표 증가·박서진 추월</span><span class="news-meta"><span>톱스타뉴스 · 12월 9일</span></span></button><button type="button" class="row-btn news-btn"><span class="news-title">김용빈 3만 7,949표 선두 질주…영탁·박서진·장민호 트로트 4대천왕 결정전 진출 경쟁</span><span class="news-meta"><span>제민일보 · 12월 9일</span></span></button><button type="button" class="row-btn news-btn"><span class="news-title">KMVA 트로트상 투표, 박서진·임영웅·영탁·김용빈·성리 결선 경쟁</span><span class="news-meta"><span>여러 언론사 · 최근 12월 9일</span><span class="pill">같은 소식 2건</span></span></button></div>
+      <button type="button" class="more" id="news-more">기사 더 보기</button>
     </section>
 
     <section id="video" class="half" aria-labelledby="vid-h">
       <div class="sec-head">
         <div>
           <h2 id="vid-h">새 영상</h2>
-          <p class="sec-desc" id="vid-desc">누르면 이 화면에서 바로 재생됩니다.</p>
+          <p class="sec-desc" id="vid-desc">서진의순간들 · 레드정 영상 · 유니큐YooniQ · 박서진 · 야치참채 · 누르면 이 화면에서 바로 재생됩니다.</p>
         </div>
-        <div role="group" aria-label="영상 종류" class="chips" id="vid-filter"></div>
+        <div role="group" aria-label="영상 종류" class="chips" id="vid-filter"><button type="button" class="chip" aria-pressed="true">전체</button><button type="button" class="chip" aria-pressed="false">일반 영상</button><button type="button" class="chip" aria-pressed="false">쇼츠</button></div>
       </div>
-      <div class="video-grid" id="vid-list"></div>
-      <button type="button" class="more" id="vid-more" hidden>영상 더 보기</button>
+      <div class="video-grid" id="vid-list"><a href="https://www.youtube.com/shorts/87sltI7k290" class="vid" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://i.ytimg.com/vi/87sltI7k290/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vid-kind">쇼츠</span></span><span class="vid-body"><span class="vid-title">질문받은 형님은 조용한데 옆에서 대답 폭발🤣 뭘 불러줘도 다좋다~#박서진 #인제행사 #대한불교조계종 #연합합창단정기음악회</span><span class="vid-meta">서진의순간들 · 12월 10일</span></span></a><a href="https://www.youtube.com/shorts/UXE_22fZNzs" class="vid" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://i.ytimg.com/vi/UXE_22fZNzs/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vid-kind">쇼츠</span></span><span class="vid-body"><span class="vid-title">앙증맞은 막춤 박서진 아무도 못따라해</span><span class="vid-meta">레드정 영상 · 12월 10일</span></span></a><a href="https://www.youtube.com/watch?v=KYxBHgeSDH0" class="vid" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://i.ytimg.com/vi/KYxBHgeSDH0/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vid-kind">영상</span></span><span class="vid-body"><span class="vid-title">#박서진 #대한불 교조계종  제3교구 연합합창단  정기음악회</span><span class="vid-meta">레드정 영상 · 12월 10일</span></span></a><a href="https://www.youtube.com/shorts/fnnnrVy62yQ" class="vid" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://i.ytimg.com/vi/fnnnrVy62yQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vid-kind">쇼츠</span></span><span class="vid-body"><span class="vid-title">관객과 밀당하는 입담😽 내년 오프닝곡까지 예약~접수완료✨️ #박서진 #연합합창단정기음악회  #인제행사</span><span class="vid-meta">서진의순간들 · 12월 10일</span></span></a><a href="https://www.youtube.com/shorts/SojrdHXGwSQ" class="vid" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://i.ytimg.com/vi/SojrdHXGwSQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vid-kind">쇼츠</span></span><span class="vid-body"><span class="vid-title">스님들께 따따봉 날리게 된것 절대  애창곱 유도 한것 아님</span><span class="vid-meta">레드정 영상 · 12월 10일</span></span></a><a href="https://www.youtube.com/watch?v=XOyIEthShdg" class="vid" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://i.ytimg.com/vi/XOyIEthShdg/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vid-kind">영상</span></span><span class="vid-body"><span class="vid-title">박서진 ‘강원도 아리랑’ 오늘은 그 어느 때보다 멋진 무대, 오래도록 기억하고 싶은 순간｜인제 제3회 조계종 제3교구 연합합창단 정기음악회</span><span class="vid-meta">유니큐YooniQ · 12월 10일</span></span></a><a href="https://www.youtube.com/watch?v=CU5uRRZS7KQ" class="vid" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://i.ytimg.com/vi/CU5uRRZS7KQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vid-kind">영상</span></span><span class="vid-body"><span class="vid-title">박서진 ‘광대’ ‘지나야’ 신명 폭발! 역시 장구의 신 박서진｜인제 제3회 조계종 제3교구 연합합창단 정기음악회 특별무대</span><span class="vid-meta">유니큐YooniQ · 12월 10일</span></span></a><a href="https://www.youtube.com/watch?v=mKAs_I4AmM4" class="vid" target="_blank" rel="noopener"><span class="vid-thumb"><img src="https://i.ytimg.com/vi/mKAs_I4AmM4/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vid-kind">영상</span></span><span class="vid-body"><span class="vid-title">박서진 신곡 ‘세월 이길 장사 있나’ 가슴을 울리는 인생 명곡!｜인제 제3회 조계종 제3교구 연합합창단 정기음악회 특별무대</span><span class="vid-meta">유니큐YooniQ · 12월 10일</span></span></a></div>
+      <button type="button" class="more" id="vid-more">영상 더 보기</button>
     </section>
   </div>
 
-  <section id="karaoke" aria-labelledby="kara-h" hidden>
+  <section id="karaoke" aria-labelledby="kara-h">
     <div class="sec-head">
       <div>
         <h2 id="kara-h">노래방 번호</h2>
-        <p class="sec-desc" id="kara-desc">태진(TJ)·금영(KY) 번호</p>
+        <p class="sec-desc" id="kara-desc">70곡 · 태진(TJ)·금영(KY) 공식 검색 기준 · 12월 8일 확인</p>
       </div>
     </div>
-    <div id="kara-list"></div>
+    <div id="kara-list"><input type="search" class="kara-search" placeholder="곡 이름으로 찾기 (예: 꿀팁)" aria-label="노래방 곡 찾기"><div><table class="kara-table"><thead><tr><th scope="col">곡</th><th scope="col">태진</th><th scope="col">금영</th></tr></thead><tbody><tr><th scope="row">가 버린 사랑</th><td>44773</td><td>56248</td></tr><tr><th scope="row">걱정을 말아요</th><td>77838</td><td>75414</td></tr><tr><th scope="row">건배</th><td>78009</td><td>75566</td></tr><tr><th scope="row">공주에서</th><td>86855</td><td>75512</td></tr><tr><th scope="row">광대</th><td>44365</td><td>56181</td></tr><tr><th scope="row">굳세어라 금순아</th><td>85797</td><td>80656</td></tr><tr><th scope="row">그대 품에<span class="kara-note">태진은 일부 최신 기종에서만</span></th><td>42249</td><td>24035</td></tr><tr><th scope="row">그대의 빈자리</th><td>84347</td><td>—</td></tr><tr><th scope="row">꽃길</th><td>85101</td><td>80358</td></tr><tr><th scope="row">꽃순이를 아시나요</th><td>44581</td><td>74840</td></tr><tr><th scope="row">꽃이 핍니다</th><td>76897</td><td>23063</td></tr><tr><th scope="row">꿀팁</th><td>43451</td><td>71569</td></tr><tr><th scope="row">나는 행복한 사람</th><td>84431</td><td>—</td></tr><tr><th scope="row">나랑 가요</th><td>50623</td><td>50383</td></tr><tr><th scope="row">남도 가는 길</th><td>44783</td><td>56255</td></tr></tbody></table></div><button type="button" class="more">곡 더 보기</button><p class="note">번호는 노래방 기계 종류에 따라 없을 수 있습니다. ‘—’는 그 회사에 아직 없는 곡입니다.</p></div>
   </section>
 
   <section id="links" aria-labelledby="links-h">
