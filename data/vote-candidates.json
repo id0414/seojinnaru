@@ -19,6 +19,40 @@
         }
       ],
       "confidence": "낮음"
+    },
+    {
+      "found": "2026-12-10",
+      "title": "제2대 트로트 4대천왕 · 3차 결정전 (뉴시스)",
+      "end": "2026-12-16",
+      "where": "스타덤 · 더팬 · 마이원픽 (2차 준결선 기준)",
+      "evidence": "김용빈 3만 7,949표 선두 질주…영탁·박서진·장민호 트로트 4대천왕 결정전 진출 경쟁 (제민일보, 12월 9일) — 2차 준결선 상위 8명이 3차 결정전(12월 10~16일) 진출 예정(votes.json 안내 기준)",
+      "check": "박서진이 3차 결정전에 올랐는지, 결정전 투표 앱·마감 시각 확인 필요 (원문은 구글뉴스 경유라 열지 못함)",
+      "sources": [
+        {
+          "label": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQjQ5T1RDWHQ3dHZUeURoTzE1QlU4V2dNNHZXMjhDQ0lJWUlzSnF4ejQzdTg1dGxiaGt3SktvYmwyQ0MwWTdkVW5qcDJ2anNrNE1pVGswT01RbU9QdUJRbWF3Z2pXQQ?oc=5"
+        }
+      ],
+      "confidence": "낮음"
+    },
+    {
+      "found": "2026-12-10",
+      "title": "슈퍼스타 브랜드파워 랭킹 투표 (주최 미확인)",
+      "end": "",
+      "where": "",
+      "evidence": "슈퍼스타브랜드파워 안성훈 1위…김희재 68만표 증가·박서진 추월 (톱스타뉴스, 12월 9일) / 안성훈·박서진·진해성 선두권 경쟁…성리·장한별은? (톱스타뉴스, 12월 9일) — 박서진이 상위권에서 경쟁 중인 랭킹 투표로 보임",
+      "check": "투표 앱·주기(주간/월간)·마감, 두 번째 기사가 같은 투표인지 확인 필요",
+      "sources": [
+        {
+          "label": "톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4azJ1M2JfV25Kb0hqSnJYV3RpQ2QzRkZONmZHM1NmRUZhRFo5c3ZMbG9OQjI2Q2VKR0lVSU92eFJIX2otQlhkRUpnNjVNaER1YUZiRHFPQnRFU1dLZjlzR3gxREt1WVNTeXRvRGZuQkEwUQ?oc=5"
+        },
+        {
+          "label": "톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaWhxa1VOdEs4NXFpSE11d0tZc1pNN0RrMmo2bFQ0c0tFbkYyOWE2V0ZmSkV3UXJuNXVwbWp5djJ6dDdwakcya2gwRWEwNWRfc1E5c1Y5TWI1ZVNaZ1VYd2k0cC1YLVh4czZqaWdFRzJBZw?oc=5"
+        }
+      ],
+      "confidence": "낮음"
     }
   ]
 }

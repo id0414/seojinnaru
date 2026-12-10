@@ -34,6 +34,27 @@
         }
       ],
       "confidence": "낮음"
+    },
+    {
+      "found": "2026-12-10",
+      "start": "",
+      "end": "",
+      "time": "",
+      "type": "방송",
+      "title": "KBS2 〈2026 KBS 연예대상〉 축하 무대 (방송일 미정)",
+      "place": "",
+      "evidence": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다 (스타데일리뉴스 등 4건, 12월 9~10일)",
+      "sources": [
+        {
+          "label": "비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fcmw0Nnd2N3c4OUYxQm1yNllOWFZiWHVNQ1VxV0k2NmdBdXRBSTR5RUFsX3ZmNVhwQ2V4WWFOOTRSckRIc2VMQVVrcG9RaThJSHBUUDF3?oc=5"
+        },
+        {
+          "label": "스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5"
+        }
+      ],
+      "confidence": "보통"
     }
   ]
 }

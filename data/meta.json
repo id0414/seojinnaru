@@ -1,14 +1,8 @@
 {
-  "updatedAt": "2026-12-09T07:48:12.451Z",
+  "updatedAt": "2026-12-10T00:47:40.005Z",
   "lastRun": {
-    "videosFetched": 0,
-    "articlesFetched": 76,
-    "errors": [
-      "박서진: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCInYIznyqojL4rJc83pSJQA",
-      "레드정 영상: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCvh2-hxYlMqNq2pg4pHqU8A",
-      "유니큐YooniQ: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UC1m_aVWCW23ceO8ykvvq_Iw",
-      "서진의순간들: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCruEAtB3BdWX9GGowF2mgpg",
-      "야치참채: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCDMwh_N-_GWBsQl1j17rc_g"
-    ]
+    "videosFetched": 75,
+    "articlesFetched": 93,
+    "errors": []
   }
 }
