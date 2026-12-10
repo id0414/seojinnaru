@@ -300,8 +300,6 @@ function renderVideoFilter() {
 
 function renderVideos() {
   const list = state.videos.filter((v) => state.vidFilter === 'all' || (state.vidFilter === 'short') === !!v.isShort);
-  const channels = [...new Set(state.videos.map((v) => v.channel))];
-  if (channels.length) document.getElementById('vid-desc').textContent = `${channels.join(' · ')} · 누르면 이 화면에서 바로 재생됩니다.`;
   const box = document.getElementById('vid-list');
   if (!list.length) { box.replaceChildren(el('p', { class: 'empty' }, '새 영상을 모으는 중입니다.')); return; }
   box.replaceChildren(...list.slice(0, state.vidShown).map((v) => {
@@ -447,8 +445,7 @@ function renderKaraoke(data) {
   };
   input.addEventListener('input', draw);
   more.addEventListener('click', () => { shown += STEP * 2; draw(); });
-  document.getElementById('kara-list').replaceChildren(input, table, more,
-    el('p', { class: 'note' }, '번호는 노래방 기계 종류에 따라 없을 수 있습니다. ‘—’는 그 회사에 아직 없는 곡입니다.'));
+  document.getElementById('kara-list').replaceChildren(input, table, more);
   draw();
 }
 

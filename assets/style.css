@@ -233,6 +233,7 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
   section[id] { scroll-margin-top: 104px; }
   .main { gap: 44px; padding-top: 20px; }
   .sec-head h2, #links-h { font-size: 26px; }
+  .sec-head .chips { flex: 1 0 100%; } /* 휴대폰: 종류 버튼은 제목 아래 한 줄로 */
   .vote-head h2 { font-size: 22px; }
   .vote-desc { font-size: 14px; }
   .vote-list { grid-template-columns: 1fr; }

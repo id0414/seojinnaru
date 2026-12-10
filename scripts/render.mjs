@@ -14,7 +14,7 @@ const p = (f) => ROOT + f;
 
 // 내용을 채울 칸(안쪽 전체를 바꿈)과 숨김 여부만 맞출 칸
 const FILL = ['updated', 'vote-list', 'next', 'sch-filter', 'sch-list', 'con-tour', 'con-list',
-  'news-list', 'vid-desc', 'vid-filter', 'vid-list', 'kara-desc', 'kara-list'];
+  'news-list', 'vid-filter', 'vid-list', 'kara-desc', 'kara-list'];
 const HIDE = ['vote', 'nav-vote', 'news-more', 'vid-more', 'karaoke', 'nav-karaoke'];
 
 async function readJson(f, fallback) {
