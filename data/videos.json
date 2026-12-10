@@ -1,6 +1,50 @@
 {
   "videos": [
     {
+      "id": "NOPp5Htv0CQ",
+      "channelId": "UCvh2-hxYlMqNq2pg4pHqU8A",
+      "channel": "레드정 영상",
+      "title": "#박서진#괴산 송년음악회 #구석구석live현장스케",
+      "published": "2026-12-10T07:22:42+00:00",
+      "url": "https://www.youtube.com/watch?v=NOPp5Htv0CQ",
+      "isShort": false,
+      "handle": "RedJeong",
+      "official": false
+    },
+    {
+      "id": "55XJwLhcl-s",
+      "channelId": "UC1m_aVWCW23ceO8ykvvq_Iw",
+      "channel": "유니큐YooniQ",
+      "title": "🤴🏻박서진✨",
+      "published": "2026-12-10T06:16:51+00:00",
+      "url": "https://www.youtube.com/shorts/55XJwLhcl-s",
+      "isShort": true,
+      "handle": "유니큐yooniQ",
+      "official": false
+    },
+    {
+      "id": "KZRDntlHRXw",
+      "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
+      "channel": "서진의순간들",
+      "title": "관객 두 분의 외침이 하나의 제목으로😆 #박서진 선택은?ㅋ #연합합창단정기음악회",
+      "published": "2026-12-10T05:39:17+00:00",
+      "url": "https://www.youtube.com/shorts/KZRDntlHRXw",
+      "isShort": true,
+      "handle": "서진의순간들",
+      "official": false
+    },
+    {
+      "id": "Z-fJwb4xgzU",
+      "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
+      "channel": "서진의순간들",
+      "title": "괴산군민과함께하는 송년음악회 현장 #괴산체육문화센터  #박서진 #괴산행사",
+      "published": "2026-12-10T02:33:29+00:00",
+      "url": "https://www.youtube.com/shorts/Z-fJwb4xgzU",
+      "isShort": true,
+      "handle": "서진의순간들",
+      "official": false
+    },
+    {
       "id": "87sltI7k290",
       "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
       "channel": "서진의순간들",

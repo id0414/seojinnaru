@@ -25,15 +25,19 @@
       "title": "제2대 트로트 4대천왕 · 3차 결정전 (뉴시스)",
       "end": "2026-12-16",
       "where": "스타덤 · 더팬 · 마이원픽 (2차 준결선 기준)",
-      "evidence": "김용빈 3만 7,949표 선두 질주…영탁·박서진·장민호 트로트 4대천왕 결정전 진출 경쟁 (제민일보, 12월 9일) — 2차 준결선 상위 8명이 3차 결정전(12월 10~16일) 진출 예정(votes.json 안내 기준)",
-      "check": "박서진이 3차 결정전에 올랐는지, 결정전 투표 앱·마감 시각 확인 필요 (원문은 구글뉴스 경유라 열지 못함)",
+      "evidence": "김용빈 3만 7,949표 선두 질주…영탁·박서진·장민호 트로트 4대천왕 결정전 진출 경쟁 (제민일보, 12월 9일) — 2차 준결선 상위 8명이 3차 결정전(12월 10~16일) 진출 예정(votes.json 안내 기준) / 김용빈 4만 3,398표로 선두 질주…이찬원·성리·장한별·손태진·박서진·장민호·영탁 최종 결선행 (제민일보, 12월 10일) — 박서진 최종 결선 진출",
+      "check": "결정전 투표 앱·마감 시각 확인 필요 (원문은 구글뉴스 경유라 열지 못함)",
       "sources": [
         {
           "label": "제민일보",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQjQ5T1RDWHQ3dHZUeURoTzE1QlU4V2dNNHZXMjhDQ0lJWUlzSnF4ejQzdTg1dGxiaGt3SktvYmwyQ0MwWTdkVW5qcDJ2anNrNE1pVGswT01RbU9QdUJRbWF3Z2pXQQ?oc=5"
+        },
+        {
+          "label": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MeXVUeFc5bEhRSF9PcExZeWtNc2J3c0phZkNaOWpfTnVZWVpaR3lqRm5hZTV1RmVORXRoVW5CTHl0OGg4TjZ0eGpNUF8xNHJ6c1NjX01GT3lQVlphanVRSXJtSHU0dw?oc=5"
         }
       ],
-      "confidence": "낮음"
+      "confidence": "보통"
     },
     {
       "found": "2026-12-10",
