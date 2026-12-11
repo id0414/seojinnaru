@@ -1,74 +1,176 @@
 {
   "clusters": [
     {
-      "id": "kbs연예대상인순이성시경박서진축하무대-2026-12-09",
-      "title": "KBS연예대상, 인순이·성시경·박서진 축하 무대",
+      "id": "김용빈성리이찬원장한별top4수성손태진급상승박서진영탁장민호추격트로트4대천왕-2026-12-11",
+      "title": "김용빈·성리·이찬원·장한별 TOP4 수성…손태진 급상승, 박서진·영탁·장민호 추격 ‘트로트 4대천왕’ 혼전",
       "customTitle": false,
-      "outlet": "bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
-      "published": "2026-12-09T23:01:36.000Z",
-      "latest": "2026-12-10T07:07:00.000Z",
+      "outlet": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OOHFsTUY2OC15ckFzRU5XZWtRcHdFa0k4ZXdXMmlrQkx5eE1rSEVYeEVScUFuZGtOLTZ5OHI0MEUtRFNFR3dwSzBweThZWWhPOE42dW9oVDkwaHlNMWoyRG5ZWGxhQQ?oc=5",
+      "published": "2026-12-11T00:21:12.000Z",
+      "latest": "2026-12-11T00:21:12.000Z",
       "needsReview": false,
       "articles": [
         {
-          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
-          "outlet": "브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
-          "published": "2026-12-10T07:07:00.000Z"
-        },
-        {
-          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
-          "outlet": "스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Y9IBY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Yw?oc=5",
-          "published": "2026-12-10T02:42:00.000Z"
-        },
-        {
-          "title": "‘2026 KBS 연예대상’ 인순이·성시경·박서진·딘딘·리센느, 40주년 축하 무대 오른다!",
-          "outlet": "시사투데이",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KX3g0ZklsTnVfcG52U1U2RE1VOVN6NnZISTZuaDctbU1zbzNpdkhMSFh3b3E2UFJYNGZlQlR2T19aMFBFQTRhSDJ5NzdlU0wzM0oxbldOV3VCLUE10gFXQVVfeXFMTVZvdUY4alJBV2luRnVNM1pNMXc3NUhqZW9YVTVPemRaVFh3TzJBSWNrX3J0bE8teTNKel96MS1EN0dJQnpRcS1iNDVJeUc0MVZ3cDJsNmtv?oc=5",
-          "published": "2026-12-10T00:36:51.000Z"
-        },
-        {
-          "title": "성리·박서진·성시경·리센느 ‘2026 KBS 연예대상’ 축하 무대",
-          "outlet": "비즈엔터",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fcmw0Nnd2N3c4OUYxQm1yNllOWFZiWHVNQ1VxV0k2NmdBdXRBSTR5RUFsX3ZmNVhwQ2V4WWFOOTRSckRIc2VMQVVrcG9RaThJSHBUUDF3?oc=5",
-          "published": "2026-12-10T00:10:42.000Z"
-        },
-        {
-          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
-          "outlet": "스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5",
-          "published": "2026-12-09T23:15:25.000Z"
-        },
-        {
-          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 축하 무대",
-          "outlet": "뉴스엔",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80bC1POUg4ak5SVktxSG44UzdwTHR1S0xWdkxnSnpxTS15MVpVOTlWdHJWaUN2eV9FQmhBS2JrOGVqOVpmM2hSdEtfd2VhS0QydUtBZmpwVWpZYmVCNVFLcDNuWERkbVh3?oc=5",
-          "published": "2026-12-09T23:14:42.000Z"
-        },
-        {
-          "title": "KBS연예대상, 인순이·성시경·박서진 축하 무대",
-          "outlet": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
-          "published": "2026-12-09T23:01:36.000Z"
+          "title": "김용빈·성리·이찬원·장한별 TOP4 수성…손태진 급상승, 박서진·영탁·장민호 추격 ‘트로트 4대천왕’ 혼전",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OOHFsTUY2OC15ckFzRU5XZWtRcHdFa0k4ZXdXMmlrQkx5eE1rSEVYeEVScUFuZGtOLTZ5OHI0MEUtRFNFR3dwSzBweThZWWhPOE42dW9oVDkwaHlNMWoyRG5ZWGxhQQ?oc=5",
+          "published": "2026-12-11T00:21:12.000Z"
         }
       ]
     },
     {
-      "id": "11만막강화력박서진13주연속스타랭킹남자트롯1위-2026-12-10",
-      "title": "[속보]11만 막강 화력..박서진, 13주 연속 스타랭킹 남자트롯 1위",
-      "customTitle": false,
-      "outlet": "스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PS2xzZ2JXbEU0U2hWLU1FQUhXekliWUpDd0ozRlQ1SjdkN0ZFVTJabkFhZ2NEWGxzUXcxNG5fUXhDN2Y2WmRfUWswbmxjdVR3V2lHcUl4ZFA0NGtTa3lhQjQ1RjYtQXpwOWxhb0w5dGgzR3M1?oc=5",
-      "published": "2026-12-10T06:10:15.000Z",
-      "latest": "2026-12-10T06:10:15.000Z",
+      "id": "살림남박서진장구실종-2026-12-10",
+      "title": "〈살림남2〉 박서진, ABU 송 페스티벌 무대 직전 장구 분실 위기… 박효정 눈물",
+      "customTitle": true,
+      "outlet": "bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16bEwyaWRFNklycGxzOGJjVlE3U2pMTlVGUUtDTDFxVWdveE1ERF9SUzVjcEtMUTJqYWljbU53cFRlaVU3TkhNOHQ2alZEc1VOYlktV3pYQzV6TEFuZjJUNENVanA?oc=5",
+      "published": "2026-12-10T22:46:39.000Z",
+      "latest": "2026-12-10T23:42:00.000Z",
       "needsReview": false,
       "articles": [
         {
-          "title": "[속보]11만 막강 화력..박서진, 13주 연속 스타랭킹 남자트롯 1위",
-          "outlet": "스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PS2xzZ2JXbEU0U2hWLU1FQUhXekliWUpDd0ozRlQ1SjdkN0ZFVTJabkFhZ2NEWGxzUXcxNG5fUXhDN2Y2WmRfUWswbmxjdVR3V2lHcUl4ZFA0NGtTa3lhQjQ1RjYtQXpwOWxhb0w5dGgzR3M1?oc=5",
-          "published": "2026-12-10T06:10:15.000Z"
+          "title": "‘살림남’ 박서진, 스리랑카 공연 앞 명품 장구 실종사건",
+          "outlet": "스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQ1U0U25zampTMmpiNUFnbGFiUWNqNTktYTFvbTRFVWZyMmd4MUpSbmtpRC1wbEVZUDlucDN6MTF2Ujg4aHpha1Q1TUlCbXA4U3VKT1EtMXM4amxWVkHSAWNBVV95cUxNZmt3dEFRNWdrSnE1MzlNQXduSVVTN1YyUnhQWkVsbmE3STljQU5fTGxZSUNZUlNfaUdod19qZ2htZDNNNy0teGNFc1ltalRrQXd6c1pvS1BNOUt2c1MwRUtaVzQ?oc=5",
+          "published": "2026-12-10T23:42:00.000Z"
+        },
+        {
+          "title": "박서진, 술술 풀리나 했더니…글로벌 축제에 ‘장구 분실’ 비상사태",
+          "outlet": "앳스타일",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXVGFlaWlnYWZBYlBzb0QxMkpsY3pjODVKSXBUWV8tdlBtdWlYNy1hd0l1ZVJKVjg4X2lVd0Zma3FzaThEYlFwMGltWXFhU0FkR2M2N1ViQTczaUpHZXJacndPSU9WYTRQcmfSAW5BVV95cUxPZ3hyeG5pMzdOQkdaU0F4T0VKNWc4bEJmZG9vV1FxZVdpZW9hczhBTEtIMEk3eGplYkxxMnpBaWN6LXpkZ3o2RlVSMmtsNUZTRUZwbW1CR2d2clRnV19wYnF0b3JjWFkzbHVpT1V2dw?oc=5",
+          "published": "2026-12-10T23:32:32.000Z"
+        },
+        {
+          "title": "박서진, 무대 직전 장구 실종에 극대노…박효정 결국 눈물 (살림남)",
+          "outlet": "스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMTlBZYmlYandxOWNHSVVjTlAyZmJiWHh1dHdra3ZjTTlMT1FwVGtldmhTa3dfWWQweDBwdlJjbGlzN21KbWI2X1NLVVhxYUxyS0xVTjg1Yl9Za1BWWTNBdW1VY1J1TXI4bkxVMW9n?oc=5",
+          "published": "2026-12-10T23:23:55.000Z"
+        },
+        {
+          "title": "\"명품 장구 실종→극대노\"…박서진 남매, 'ABU 송 페스티벌' 직전 초유의 위기",
+          "outlet": "뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYNHh5UHBmMUN6WFQ5ajE0bWgyeFJLUVhyWEtac3JWeUlreGhST3dLeUZBVUQ3ZXBMelE3bFAwbVBReDNiRTVZVmlrRXE1NzZOUzlZXzgyTmZvU1NnQm5vRTRYOEdVdFdVV2hpVg?oc=5",
+          "published": "2026-12-10T23:19:13.000Z"
+        },
+        {
+          "title": "'살림남' 박서진, 스리랑카 공연 앞두고 장구 실종…박효정 눈물 \"미안해 죽겠네\"",
+          "outlet": "싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1acHZDZUxzeUFSTFluWm52VzFZTm83UWNabktlanJNd3Y5V3JVa3V4dXUxQ3diNTZTSnBGZ18wQ29scWN1b1k4TkVIQnhsaE1oTFpmcUNCRUtDclBKTVUybzZKdWFXUQ?oc=5",
+          "published": "2026-12-10T22:47:09.000Z"
+        },
+        {
+          "title": "살림남, 박서진 장구 실종",
+          "outlet": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16bEwyaWRFNklycGxzOGJjVlE3U2pMTlVGUUtDTDFxVWdveE1ERF9SUzVjcEtMUTJqYWljbU53cFRlaVU3TkhNOHQ2alZEc1VOYlktV3pYQzV6TEFuZjJUNENVanA?oc=5",
+          "published": "2026-12-10T22:46:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "박서진장구내려놓고희망전도사로mbn희망꽃이핍니다통해따뜻한소통-2026-12-09",
+      "title": "MBN 〈희망꽃이 핍니다〉 박서진, 이유리와 위기가정 아동 후원 특집 방송 진행",
+      "customTitle": true,
+      "outlet": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhdzl0UENWandpcnNqM2JrWDZUaG5hVjN2RkpVLXZjR3NoWjVCR3V1bTlIeWxwQmhoTWgyc3Z2YVVLMmp1dkRJQkNvVFVDT08yd1QtaXpQUVJDYldLWEh1WllfSE9ydw?oc=5",
+      "published": "2026-12-09T09:13:17.000Z",
+      "latest": "2026-12-10T22:34:10.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "박서진, 위기가정 아동들의 '희망' 전한다…투병·생계난 네 가정 '조명'",
+          "outlet": "한국NGO신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wQThBQ2ZRdkVKV0FNc0N5NkF6Y2FlZGdxT1BrZnltQXRPRmE2X25FdkNNOHRTQmN1RHp2ckJrZjV5SFlueVl3YVdoVVFsdk5HOWphVGd2d19LdjBRQmd0a1ota3NjSGJp?oc=5",
+          "published": "2026-12-10T22:34:10.000Z"
+        },
+        {
+          "title": "가수 박서진, 위기가정 아이들의 꿈 응원…나눔 특집 방송 진행",
+          "outlet": "불탑뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IVEp2anQ5SmZna2pkNjVhMDBsVE5qUUtUa0ZfWkxlNzF3MDZMMDlTNi1sN2dxaVNEa1p1N1Q3YXBTdmdvQ0I5LWtpd2VrSm9iem13LUVQMUhGV21jU0E?oc=5",
+          "published": "2026-12-10T11:52:43.000Z"
+        },
+        {
+          "title": "박서진·대한적십자사, 위기가정 아동 돕는다… MBN 특집 방송 ‘희망꽃이 핍니다’ 방영",
+          "outlet": "내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41S2EtZ1BqYkcxWmRlZG1MSTRVdFNRNmVsazAxUWpDRm5MTF9adUJ6ZkJuRUpQSlRfVko5YVpRaHJMQ21DUlNETjJJRm0ybEVxeXF0ckNwcEFQVFRqNVF4OGE5cnFCc2FsUTlQddIBcEFVX3lxTFBOUERzallDRFZueGJMRDRaRk1RRGNHbHY3VHgwekVTYUh2S0VHeG5UV2lVMWMwb3pYVjZqdHFkTm5yUUY2cXIxWklDSy00Y1ZiQ1FFeFpJSUNaLTR1XzNrNkIxb01CQ3U1WUU4cHBXdC0?oc=5",
+          "published": "2026-12-10T07:39:19.000Z"
+        },
+        {
+          "title": "박서진, 위기가정 아동에 희망 전한다…대한적십자사·MBN 특집 방송",
+          "outlet": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9laHd4S0FMeWQ0ckZOYkJfOUp2NDdvUHQzZld3djhzWWozQ1JnYlE3UnFjMWl1QnRLaXBBZ0V2VzFXMXY2WG15eWJKT1hPTmtYdnZlMm5WUUIzS3dCMEhMZzkzdGNXYVlmdDAzc0VqdzI?oc=5",
+          "published": "2026-12-10T01:19:23.000Z"
+        },
+        {
+          "title": "박서진 어려웠던 어린 시절 떠올리며 위기가정 아이들에게 전한 희망",
+          "outlet": "톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfM00xVmxsMU80S0FSa2kybGE2S1F5X1BRQWpPVDJVaWNZSjlYaV9tald4dGd0RXNNRkxKbkdyTnFOUlN6OGxMNHoyWklha3FnS2R2N1RBMW5UV2g0b3dfT2RwT28yZ0E0SG1TTnhGU0xhQQ?oc=5",
+          "published": "2026-12-10T01:12:57.000Z"
+        },
+        {
+          "title": "‘기부천사’ 박서진, 위기가정 아이들 직접 찾았다",
+          "outlet": "스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wVFN6eTdrMjljQXNBcHFHdnd3YmhDOUVHdm1HSlkydjhmdW11eUp3ZUNwMmkySUdPX0x5SXNZUlhXamRfeW1adERoNlp6elhsZDBCaUpDemVrTUs5TUHSAWNBVV95cUxQQklldXYyZXBsRVhXNFRhUGlMODVkV3NZWjd5YUphNmU2dURBNzI4N25ubGFiMGJmT18ta1F3bDhGLW5CYXBqY2ZEYWx1TC1iYm4yNDVkQmFiNlc4Q1N0LU9tV2s?oc=5",
+          "published": "2026-12-10T01:00:00.000Z"
+        },
+        {
+          "title": "박서진, 위기가정 아동 후원 특집 방송 MC⋯선한 영향력 전파",
+          "outlet": "조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80OHJ6SGxkNEdRaHRMVk83dkFrQ25iOXNwSDhIQ1dXZ3I3U1dab3dkeGZPTWZLNnY5dUZTNk96ejEyQ3MtSk14UVZFcFBDMEE?oc=5",
+          "published": "2026-12-10T00:03:00.000Z"
+        },
+        {
+          "title": "박서진, 위기가정 아동 위해 뭉쳤다...MBN ‘희망꽃이 핍니다’로 온기 전달",
+          "outlet": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qS2xUdHlsM3ZrYXFaQmctVUJsLVdCRlZ0aS03aHEtSDQ5OGcwNHR2MDJfbEJlcDNlNHF2Vi1PdElyT2tVa3JJcmd5b1A4eGItdWF5eFpvdw?oc=5",
+          "published": "2026-12-09T23:27:05.000Z"
+        },
+        {
+          "title": "박서진, 위기가정 아동 돕는 특집 방송 진행…이유리와 네 가정 사연 소개",
+          "outlet": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVWR1cDNyTHVXWnBSQTNrQWVoMkxvMk1pSjdyc1daYV8tUlFQSi01SkJWOXdSbXdZV2F2YUtoUjV6QUZ0U0lUM2IxOUtXaHV2LU5wdV9zc01mUQ?oc=5",
+          "published": "2026-12-09T23:19:53.000Z"
+        },
+        {
+          "title": "박서진, 위기가정 아동 돕는 특집 방송 진행…이유리와 네 가정 사연 소개",
+          "outlet": "부산파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GampORlExWVBUNW1jUFQwUUhPTG12SV9Yc0dTQUFQU19hVjJnMnVyZVBlaXpsWFVvRms3Q09ab3QwQXYybTVVOC1PMzczV3dNWlFLOXhoTWpuems?oc=5",
+          "published": "2026-12-09T23:19:00.000Z"
+        },
+        {
+          "title": "박서진, 장구 내려놓고 희망 전도사로…MBN ‘희망꽃이 핍니다’ 통해 따뜻한 소통",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhdzl0UENWandpcnNqM2JrWDZUaG5hVjN2RkpVLXZjR3NoWjVCR3V1bTlIeWxwQmhoTWgyc3Z2YVVLMmp1dkRJQkNvVFVDT08yd1QtaXpQUVJDYldLWEh1WllfSE9ydw?oc=5",
+          "published": "2026-12-09T09:13:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "영탁김용빈성리결선권안착하나임영웅박서진kmva트로트상초박빙승부-2026-12-07",
+      "title": "KMVA 트로트상 투표, 박서진·임영웅·영탁·김용빈·성리 결선 경쟁",
+      "customTitle": true,
+      "outlet": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5",
+      "published": "2026-12-07T02:06:51.000Z",
+      "latest": "2026-12-10T08:50:08.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "영탁, KMVA 트로트상 선두 독주…김용빈·성리·박서진·임영웅 추격",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xQUhzOU92bFl1b2Fhck83cGtKTlN0LVBubF9NMXJGb3liaVg1N044Y3lPd0tqT1BGd1d4TWMyWHlRVWdkOWtMQUdrRlo0ZjdhUzlVUU5GVm11WThIOXQxWWZmSndjZw?oc=5",
+          "published": "2026-12-10T08:50:08.000Z"
+        },
+        {
+          "title": "영탁·김용빈·임영웅·성리·박서진 격돌…KMVA 트로트상 최종 투표 돌입",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uQmE4VjdlaU1UdlM3RzNUSkFQLVlHX25sVV9YdjlZeEM5WkFOZWpwX1NKbVg2a0pQTnM5ZG9PNlBERkhacmthTWVfTFZFM25HOTJ3RG84ZHVhNDVva1dsX0lEUFJNZXc?oc=5",
+          "published": "2026-12-09T05:31:37.000Z"
+        },
+        {
+          "title": "영탁·김용빈·성리 결선권 안착하나…임영웅·박서진, KMVA 트로트상 초박빙 승부",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5",
+          "published": "2026-12-07T02:06:51.000Z"
         }
       ]
     },
@@ -79,9 +181,21 @@
       "outlet": "스포츠서울",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRYV96dy1aRzBWQlFiRDRwRi0xeDVHSzNIRy10ejZIOWkwY2kwTmdxempEYW04M3V3b3p5YkF3ZUhoTHBaczk2Z2ZNYVh4b0RVU2FvUzVKQWc?oc=5",
       "published": "2026-12-04T00:47:35.000Z",
-      "latest": "2026-12-10T05:55:08.000Z",
+      "latest": "2026-12-10T08:37:31.000Z",
       "needsReview": false,
       "articles": [
+        {
+          "title": "가수 손태진, 박서진과 강원도 횡성 낭만 여행… ‘꽃미남 트롯 여행’서 유쾌한 절친 호흡",
+          "outlet": "뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xUkRTMHhrN3FMTkhvQzlZcDNldlM4cTFURHgwaFVucUxQZWdfZnQ1Y3Q2VE5ZV0J6Zm5ScjZlMVBSSHl5RXZydzhqZW5nX21fR0I0ZGZQT1hzQktibGF3QV9Kb3pDMEVRa2lTYQ?oc=5",
+          "published": "2026-12-10T08:37:31.000Z"
+        },
+        {
+          "title": "손태진, 오늘(10일) 박서진과 ‘꽃미남 트롯 여행’ 떠난다",
+          "outlet": "뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrX1B4SjFudW1HaHNtOWFmQXNjbHAyZldIeTdCbDBtVnFOX2VIbmJEQ0JtVGJSTndNbGxsSUNLNnpYbnJnLXFmYXFfakhMWTFfV1Q2YldVRlMtQzhhUmpPNWFHX3ZxbmxiMW55YXFINzlISzVFcGhCT09Pdw?oc=5",
+          "published": "2026-12-10T08:15:28.000Z"
+        },
         {
           "title": "손태진, 박서진과 절친 여행 떠난다",
           "outlet": "앳스타일",
@@ -187,6 +301,96 @@
       ]
     },
     {
+      "id": "kbs연예대상인순이성시경박서진축하무대-2026-12-09",
+      "title": "KBS연예대상, 인순이·성시경·박서진 축하 무대",
+      "customTitle": false,
+      "outlet": "bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
+      "published": "2026-12-09T23:01:36.000Z",
+      "latest": "2026-12-10T07:07:00.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
+          "outlet": "브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
+          "published": "2026-12-10T07:07:00.000Z"
+        },
+        {
+          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
+          "outlet": "스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Y9IBY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Yw?oc=5",
+          "published": "2026-12-10T02:42:00.000Z"
+        },
+        {
+          "title": "‘2026 KBS 연예대상’ 인순이·성시경·박서진·딘딘·리센느, 40주년 축하 무대 오른다!",
+          "outlet": "시사투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KX3g0ZklsTnVfcG52U1U2RE1VOVN6NnZISTZuaDctbU1zbzNpdkhMSFh3b3E2UFJYNGZlQlR2T19aMFBFQTRhSDJ5NzdlU0wzM0oxbldOV3VCLUE10gFXQVVfeXFMTVZvdUY4alJBV2luRnVNM1pNMXc3NUhqZW9YVTVPemRaVFh3TzJBSWNrX3J0bE8teTNKel96MS1EN0dJQnpRcS1iNDVJeUc0MVZ3cDJsNmtv?oc=5",
+          "published": "2026-12-10T00:36:51.000Z"
+        },
+        {
+          "title": "성리·박서진·성시경·리센느 ‘2026 KBS 연예대상’ 축하 무대",
+          "outlet": "비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fcmw0Nnd2N3c4OUYxQm1yNllOWFZiWHVNQ1VxV0k2NmdBdXRBSTR5RUFsX3ZmNVhwQ2V4WWFOOTRSckRIc2VMQVVrcG9RaThJSHBUUDF3?oc=5",
+          "published": "2026-12-10T00:10:42.000Z"
+        },
+        {
+          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
+          "outlet": "스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5",
+          "published": "2026-12-09T23:15:25.000Z"
+        },
+        {
+          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 축하 무대",
+          "outlet": "뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80bC1POUg4ak5SVktxSG44UzdwTHR1S0xWdkxnSnpxTS15MVpVOTlWdHJWaUN2eV9FQmhBS2JrOGVqOVpmM2hSdEtfd2VhS0QydUtBZmpwVWpZYmVCNVFLcDNuWERkbVh3?oc=5",
+          "published": "2026-12-09T23:14:42.000Z"
+        },
+        {
+          "title": "KBS연예대상, 인순이·성시경·박서진 축하 무대",
+          "outlet": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
+          "published": "2026-12-09T23:01:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "김용빈박서진성리손태진영탁이찬원장민호장한별격돌제2대트로트4대천왕최종결정전개-2026-12-10",
+      "title": "김용빈·박서진·성리·손태진·영탁·이찬원·장민호·장한별 격돌…제2대 트로트 4대천왕 최종 결정전 개막",
+      "customTitle": false,
+      "outlet": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXRWMWVBYWQ5VEl0Mk9KamJXNXVtRVdmYTdzOThkY1RsOU5LVHFpVWhuZ2JzbHE1ZzZjQ2xKdWZhZVJoUFVIY0EtUjNEYjEtd0tzQTRpcVJZcVQydGZSTFNpenZ4LVZGMGwzNXNELUpKUk9aWHFGNS1hUVhLWmg5ci1SeU8waFlBRnd0ZW55bw?oc=5",
+      "published": "2026-12-10T06:16:06.000Z",
+      "latest": "2026-12-10T06:16:06.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "김용빈·박서진·성리·손태진·영탁·이찬원·장민호·장한별 격돌…제2대 트로트 4대천왕 최종 결정전 개막",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXRWMWVBYWQ5VEl0Mk9KamJXNXVtRVdmYTdzOThkY1RsOU5LVHFpVWhuZ2JzbHE1ZzZjQ2xKdWZhZVJoUFVIY0EtUjNEYjEtd0tzQTRpcVJZcVQydGZSTFNpenZ4LVZGMGwzNXNELUpKUk9aWHFGNS1hUVhLWmg5ci1SeU8waFlBRnd0ZW55bw?oc=5",
+          "published": "2026-12-10T06:16:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "11만막강화력박서진13주연속스타랭킹남자트롯1위-2026-12-10",
+      "title": "[속보]11만 막강 화력..박서진, 13주 연속 스타랭킹 남자트롯 1위",
+      "customTitle": false,
+      "outlet": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PS2xzZ2JXbEU0U2hWLU1FQUhXekliWUpDd0ozRlQ1SjdkN0ZFVTJabkFhZ2NEWGxzUXcxNG5fUXhDN2Y2WmRfUWswbmxjdVR3V2lHcUl4ZFA0NGtTa3lhQjQ1RjYtQXpwOWxhb0w5dGgzR3M1?oc=5",
+      "published": "2026-12-10T06:10:15.000Z",
+      "latest": "2026-12-10T06:10:15.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "[속보]11만 막강 화력..박서진, 13주 연속 스타랭킹 남자트롯 1위",
+          "outlet": "스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PS2xzZ2JXbEU0U2hWLU1FQUhXekliWUpDd0ozRlQ1SjdkN0ZFVTJabkFhZ2NEWGxzUXcxNG5fUXhDN2Y2WmRfUWswbmxjdVR3V2lHcUl4ZFA0NGtTa3lhQjQ1RjYtQXpwOWxhb0w5dGgzR3M1?oc=5",
+          "published": "2026-12-10T06:10:15.000Z"
+        }
+      ]
+    },
+    {
       "id": "김용빈4만3398표로선두질주이찬원성리장한별손태진박서진장민호영탁최종결선행-2026-12-10",
       "title": "김용빈 4만 3,398표로 선두 질주…이찬원·성리·장한별·손태진·박서진·장민호·영탁 최종 결선행",
       "customTitle": false,
@@ -205,62 +409,20 @@
       ]
     },
     {
-      "id": "박서진장구내려놓고희망전도사로mbn희망꽃이핍니다통해따뜻한소통-2026-12-09",
-      "title": "MBN 〈희망꽃이 핍니다〉 박서진, 이유리와 위기가정 아동 후원 특집 방송 진행",
-      "customTitle": true,
-      "outlet": "제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhdzl0UENWandpcnNqM2JrWDZUaG5hVjN2RkpVLXZjR3NoWjVCR3V1bTlIeWxwQmhoTWgyc3Z2YVVLMmp1dkRJQkNvVFVDT08yd1QtaXpQUVJDYldLWEh1WllfSE9ydw?oc=5",
-      "published": "2026-12-09T09:13:17.000Z",
-      "latest": "2026-12-10T01:19:23.000Z",
+      "id": "박서진열린음악회논산무대서활약-2026-12-09",
+      "title": "박서진, 열린음악회 논산 무대서 활약",
+      "customTitle": false,
+      "outlet": "bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiNkRGZGlmWGxDQ0RPQ0VmdFQ0NEt3WUVzLVprZ014TEdJY0hyT2tfekM3bXlZdmN4d3ViLTJMVmpaUF85QkRuMFFLQ1drbE1zQkVrb2tLWGJMQ1pyR3JOSDAtazk?oc=5",
+      "published": "2026-12-09T10:25:35.000Z",
+      "latest": "2026-12-09T10:25:35.000Z",
       "needsReview": false,
       "articles": [
         {
-          "title": "박서진, 위기가정 아동에 희망 전한다…대한적십자사·MBN 특집 방송",
-          "outlet": "신아일보",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9laHd4S0FMeWQ0ckZOYkJfOUp2NDdvUHQzZld3djhzWWozQ1JnYlE3UnFjMWl1QnRLaXBBZ0V2VzFXMXY2WG15eWJKT1hPTmtYdnZlMm5WUUIzS3dCMEhMZzkzdGNXYVlmdDAzc0VqdzI?oc=5",
-          "published": "2026-12-10T01:19:23.000Z"
-        },
-        {
-          "title": "박서진 어려웠던 어린 시절 떠올리며 위기가정 아이들에게 전한 희망",
-          "outlet": "톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfM00xVmxsMU80S0FSa2kybGE2S1F5X1BRQWpPVDJVaWNZSjlYaV9tald4dGd0RXNNRkxKbkdyTnFOUlN6OGxMNHoyWklha3FnS2R2N1RBMW5UV2g0b3dfT2RwT28yZ0E0SG1TTnhGU0xhQQ?oc=5",
-          "published": "2026-12-10T01:12:57.000Z"
-        },
-        {
-          "title": "‘기부천사’ 박서진, 위기가정 아이들 직접 찾았다",
-          "outlet": "스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wVFN6eTdrMjljQXNBcHFHdnd3YmhDOUVHdm1HSlkydjhmdW11eUp3ZUNwMmkySUdPX0x5SXNZUlhXamRfeW1adERoNlp6elhsZDBCaUpDemVrTUs5TUHSAWNBVV95cUxQQklldXYyZXBsRVhXNFRhUGlMODVkV3NZWjd5YUphNmU2dURBNzI4N25ubGFiMGJmT18ta1F3bDhGLW5CYXBqY2ZEYWx1TC1iYm4yNDVkQmFiNlc4Q1N0LU9tV2s?oc=5",
-          "published": "2026-12-10T01:00:00.000Z"
-        },
-        {
-          "title": "박서진, 위기가정 아동 후원 특집 방송 MC⋯선한 영향력 전파",
-          "outlet": "조이뉴스24",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80OHJ6SGxkNEdRaHRMVk83dkFrQ25iOXNwSDhIQ1dXZ3I3U1dab3dkeGZPTWZLNnY5dUZTNk96ejEyQ3MtSk14UVZFcFBDMEE?oc=5",
-          "published": "2026-12-10T00:03:00.000Z"
-        },
-        {
-          "title": "박서진, 위기가정 아동 위해 뭉쳤다...MBN ‘희망꽃이 핍니다’로 온기 전달",
-          "outlet": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qS2xUdHlsM3ZrYXFaQmctVUJsLVdCRlZ0aS03aHEtSDQ5OGcwNHR2MDJfbEJlcDNlNHF2Vi1PdElyT2tVa3JJcmd5b1A4eGItdWF5eFpvdw?oc=5",
-          "published": "2026-12-09T23:27:05.000Z"
-        },
-        {
-          "title": "박서진, 위기가정 아동 돕는 특집 방송 진행…이유리와 네 가정 사연 소개",
-          "outlet": "파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVWR1cDNyTHVXWnBSQTNrQWVoMkxvMk1pSjdyc1daYV8tUlFQSi01SkJWOXdSbXdZV2F2YUtoUjV6QUZ0U0lUM2IxOUtXaHV2LU5wdV9zc01mUQ?oc=5",
-          "published": "2026-12-09T23:19:53.000Z"
-        },
-        {
-          "title": "박서진, 위기가정 아동 돕는 특집 방송 진행…이유리와 네 가정 사연 소개",
-          "outlet": "부산파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GampORlExWVBUNW1jUFQwUUhPTG12SV9Yc0dTQUFQU19hVjJnMnVyZVBlaXpsWFVvRms3Q09ab3QwQXYybTVVOC1PMzczV3dNWlFLOXhoTWpuems?oc=5",
-          "published": "2026-12-09T23:19:00.000Z"
-        },
-        {
-          "title": "박서진, 장구 내려놓고 희망 전도사로…MBN ‘희망꽃이 핍니다’ 통해 따뜻한 소통",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhdzl0UENWandpcnNqM2JrWDZUaG5hVjN2RkpVLXZjR3NoWjVCR3V1bTlIeWxwQmhoTWgyc3Z2YVVLMmp1dkRJQkNvVFVDT08yd1QtaXpQUVJDYldLWEh1WllfSE9ydw?oc=5",
-          "published": "2026-12-09T09:13:17.000Z"
+          "title": "박서진, 열린음악회 논산 무대서 활약",
+          "outlet": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiNkRGZGlmWGxDQ0RPQ0VmdFQ0NEt3WUVzLVprZ014TEdJY0hyT2tfekM3bXlZdmN4d3ViLTJMVmpaUF85QkRuMFFLQ1drbE1zQkVrb2tLWGJMQ1pyR3JOSDAtazk?oc=5",
+          "published": "2026-12-09T10:25:35.000Z"
         }
       ]
     },
@@ -333,30 +495,6 @@
           "outlet": "제민일보",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pQjQ5T1RDWHQ3dHZUeURoTzE1QlU4V2dNNHZXMjhDQ0lJWUlzSnF4ejQzdTg1dGxiaGt3SktvYmwyQ0MwWTdkVW5qcDJ2anNrNE1pVGswT01RbU9QdUJRbWF3Z2pXQQ?oc=5",
           "published": "2026-12-09T06:12:13.000Z"
-        }
-      ]
-    },
-    {
-      "id": "영탁김용빈성리결선권안착하나임영웅박서진kmva트로트상초박빙승부-2026-12-07",
-      "title": "KMVA 트로트상 투표, 박서진·임영웅·영탁·김용빈·성리 결선 경쟁",
-      "customTitle": true,
-      "outlet": "제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5",
-      "published": "2026-12-07T02:06:51.000Z",
-      "latest": "2026-12-09T05:31:37.000Z",
-      "needsReview": false,
-      "articles": [
-        {
-          "title": "영탁·김용빈·임영웅·성리·박서진 격돌…KMVA 트로트상 최종 투표 돌입",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uQmE4VjdlaU1UdlM3RzNUSkFQLVlHX25sVV9YdjlZeEM5WkFOZWpwX1NKbVg2a0pQTnM5ZG9PNlBERkhacmthTWVfTFZFM25HOTJ3RG84ZHVhNDVva1dsX0lEUFJNZXc?oc=5",
-          "published": "2026-12-09T05:31:37.000Z"
-        },
-        {
-          "title": "영탁·김용빈·성리 결선권 안착하나…임영웅·박서진, KMVA 트로트상 초박빙 승부",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5",
-          "published": "2026-12-07T02:06:51.000Z"
         }
       ]
     },
@@ -723,6 +861,24 @@
           "outlet": "뉴스인스타",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OQThLb2daZVh5am5Fb3NucWZ3Tmhobll0bGN5aHJHUlE4R0J2eU9OYURrNkJzb2lRaDVrUS11T0l2VXZOT0lSN2o3Smtyb3RGWnFySTBwV1RZanFWNzZxRXdwQQ?oc=5",
           "published": "2026-12-06T08:03:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "박서진이세운트로트최초abu무대뒤엔다섯번의리허설-2026-12-06",
+      "title": "박서진이 세운 '트로트 최초'…ABU 무대 뒤엔 다섯 번의 리허설",
+      "customTitle": false,
+      "outlet": "https://www.didimkorea.net/",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wLVBHZzZiSWl4TEJCcEdYSmEyd1pQbEJTaThKRDJLUUlxQ0tZczVXY2ZIbG1ONVVDYS05Y1kxWnplVUVndVJkMzlFUlBmQ2s?oc=5",
+      "published": "2026-12-06T05:38:24.000Z",
+      "latest": "2026-12-06T05:38:24.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "박서진이 세운 '트로트 최초'…ABU 무대 뒤엔 다섯 번의 리허설",
+          "outlet": "https://www.didimkorea.net/",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wLVBHZzZiSWl4TEJCcEdYSmEyd1pQbEJTaThKRDJLUUlxQ0tZczVXY2ZIbG1ONVVDYS05Y1kxWnplVUVndVJkMzlFUlBmQ2s?oc=5",
+          "published": "2026-12-06T05:38:24.000Z"
         }
       ]
     },
@@ -1317,6 +1473,24 @@
           "outlet": "bnt뉴스",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WSHZwMFNNa3M2MWhVaUFFVERBbVg5LVRXZWZncVVDUVQ5MDJmY0hGc1RsV2ZUMFJENEZqVDdEQ3ZxMGh1ZzFnOTcySWt3Z1BVV2gzMlpVNnVUSkZPRHpWdGRvRS0?oc=5",
           "published": "2026-11-26T22:47:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "살림남은가은연락끊긴母와눈물의화해박서진국가대표무대도전-2026-11-29",
+      "title": "‘살림남’ 은가은, 연락 끊긴 母와 눈물의 화해… 박서진 국가대표 무대 도전",
+      "customTitle": false,
+      "outlet": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MVjVHbTZJdW9jbllHc1RWbEo5Ni1BMlRueHR4ZDRkSGhibTZOUTUzZDNadmlGazMwemNaUHhKM05wR1VKV2JTRVhjNjJpZ1I5cTB5VVRsOFNpa3o1VVRtRUNsMVRMdHAzc0E?oc=5",
+      "published": "2026-11-29T00:32:14.000Z",
+      "latest": "2026-11-29T00:32:14.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "‘살림남’ 은가은, 연락 끊긴 母와 눈물의 화해… 박서진 국가대표 무대 도전",
+          "outlet": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MVjVHbTZJdW9jbllHc1RWbEo5Ni1BMlRueHR4ZDRkSGhibTZOUTUzZDNadmlGazMwemNaUHhKM05wR1VKV2JTRVhjNjJpZ1I5cTB5VVRsOFNpa3o1VVRtRUNsMVRMdHAzc0E?oc=5",
+          "published": "2026-11-29T00:32:14.000Z"
         }
       ]
     },

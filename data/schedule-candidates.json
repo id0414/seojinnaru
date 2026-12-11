@@ -55,6 +55,23 @@
         }
       ],
       "confidence": "보통"
+    },
+    {
+      "found": "2026-12-11",
+      "start": "",
+      "end": "",
+      "time": "",
+      "type": "방송",
+      "title": "KBS2 〈살림하는 남자들 시즌2〉 박서진 ABU 송 페스티벌 장구 분실 편 (방송일 미정)",
+      "place": "KBS2",
+      "evidence": "'살림남' 박서진, 스리랑카 공연 앞 명품 장구 실종사건 외 기사 6건 (12월 10~11일) — 다음 회 예고로 보이나 방송일·회차는 제목에 없음",
+      "sources": [
+        {
+          "label": "구글 뉴스 기사",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQ1U0U25zampTMmpiNUFnbGFiUWNqNTktYTFvbTRFVWZyMmd4MUpSbmtpRC1wbEVZUDlucDN6MTF2Ujg4aHpha1Q1TUlCbXA4U3VKT1EtMXM4amxWVkHSAWNBVV95cUxNZmt3dEFRNWdrSnE1MzlNQXduSVVTN1YyUnhQWkVsbmE3STljQU5fTGxZSUNZUlNfaUdod19qZ2htZDNNNy0teGNFc1ltalRrQXd6c1pvS1BNOUt2c1MwRUtaVzQ?oc=5"
+        }
+      ],
+      "confidence": "낮음"
     }
   ]
 }

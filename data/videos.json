@@ -1,14 +1,135 @@
 {
   "videos": [
     {
+      "id": "jiwIygSW6NI",
+      "channelId": "UCDMwh_N-_GWBsQl1j17rc_g",
+      "channel": "야치참채",
+      "title": "박서진이 불면증이 생긴 이유 #박서진 #현역가왕2 #남겨서뭐하게",
+      "published": "2026-12-10T23:00:36+00:00",
+      "url": "https://www.youtube.com/shorts/jiwIygSW6NI",
+      "isShort": true,
+      "handle": "야치참채-f6y",
+      "official": false
+    },
+    {
+      "id": "9hNYTZXuHBM",
+      "channelId": "UC1m_aVWCW23ceO8ykvvq_Iw",
+      "channel": "유니큐YooniQ",
+      "title": "😺📸✌🏻😸 #박서진",
+      "published": "2026-12-10T22:42:09+00:00",
+      "url": "https://www.youtube.com/shorts/9hNYTZXuHBM",
+      "isShort": true,
+      "handle": "유니큐yooniQ",
+      "official": false
+    },
+    {
+      "id": "51diWmr0QdM",
+      "channelId": "UC1m_aVWCW23ceO8ykvvq_Iw",
+      "channel": "유니큐YooniQ",
+      "title": "#박서진전국투어콘서트 #박서진서울콘서트 🎁🎄🤴🏻",
+      "published": "2026-12-10T22:27:15+00:00",
+      "url": "https://www.youtube.com/shorts/51diWmr0QdM",
+      "isShort": true,
+      "handle": "유니큐yooniQ",
+      "official": false
+    },
+    {
+      "id": "FWfVnog5Mfc",
+      "channelId": "UCvh2-hxYlMqNq2pg4pHqU8A",
+      "channel": "레드정 영상",
+      "title": "#박서진 #괴산이 들썩였다! 닻별총출동!2026마지막공연",
+      "published": "2026-12-10T16:34:26+00:00",
+      "url": "https://www.youtube.com/watch?v=FWfVnog5Mfc",
+      "isShort": false,
+      "handle": "RedJeong",
+      "official": false
+    },
+    {
+      "id": "l87Pv4bDGa4",
+      "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
+      "channel": "서진의순간들",
+      "title": "#대한불교조계종제3교구 #연합합창단정기음악회 #박서진 #인제하늘내린센터 #261209",
+      "published": "2026-12-10T15:40:32+00:00",
+      "url": "https://www.youtube.com/watch?v=l87Pv4bDGa4",
+      "isShort": false,
+      "handle": "서진의순간들",
+      "official": false
+    },
+    {
+      "id": "ZWV2LTzoR34",
+      "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
+      "channel": "서진의순간들",
+      "title": "명품 장구란 이런 것!장구 소리부터 미쳤네~장구 소리 한 방에 심장까지 울린다👍 #박서진 #괴산송년음악회",
+      "published": "2026-12-10T13:50:00+00:00",
+      "url": "https://www.youtube.com/shorts/ZWV2LTzoR34",
+      "isShort": true,
+      "handle": "서진의순간들",
+      "official": false
+    },
+    {
+      "id": "2XBQGdL3YbU",
+      "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
+      "channel": "서진의순간들",
+      "title": "엉덩이를 씰룩씰룩~신났다 신났오~#박서진 #아직도어두운밤인가봐 #괴산송년음악회",
+      "published": "2026-12-10T13:01:45+00:00",
+      "url": "https://www.youtube.com/shorts/2XBQGdL3YbU",
+      "isShort": true,
+      "handle": "서진의순간들",
+      "official": false
+    },
+    {
+      "id": "gDT_YRO0G_0",
+      "channelId": "UCvh2-hxYlMqNq2pg4pHqU8A",
+      "channel": "레드정 영상",
+      "title": "#박서진#괴산 송년음악회 #실시간live",
+      "published": "2026-12-10T12:19:49+00:00",
+      "url": "https://www.youtube.com/watch?v=gDT_YRO0G_0",
+      "isShort": false,
+      "handle": "RedJeong",
+      "official": false
+    },
+    {
+      "id": "ZVRMQqbsenE",
+      "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
+      "channel": "서진의순간들",
+      "title": "2026년 마지막 행사🔥 가수도 모든걸 쏟아붓고 조명감독님도 조명으로 다 때려부은 화려한 피날레😆 #박서진 #괴산송년음악회",
+      "published": "2026-12-10T12:02:37+00:00",
+      "url": "https://www.youtube.com/shorts/ZVRMQqbsenE",
+      "isShort": true,
+      "handle": "서진의순간들",
+      "official": false
+    },
+    {
+      "id": "yp-1Cg7VwoY",
+      "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
+      "channel": "서진의순간들",
+      "title": "괴산에서도 섹시한💕  넥타이잡고 뭐행~~ #박서진 #불티 #괴산송년음악회",
+      "published": "2026-12-10T11:38:53+00:00",
+      "url": "https://www.youtube.com/shorts/yp-1Cg7VwoY",
+      "isShort": true,
+      "handle": "서진의순간들",
+      "official": false
+    },
+    {
       "id": "NOPp5Htv0CQ",
       "channelId": "UCvh2-hxYlMqNq2pg4pHqU8A",
       "channel": "레드정 영상",
       "title": "#박서진#괴산 송년음악회 #구석구석live현장스케",
-      "published": "2026-12-10T07:22:42+00:00",
+      "published": "2026-12-10T09:46:17+00:00",
       "url": "https://www.youtube.com/watch?v=NOPp5Htv0CQ",
       "isShort": false,
       "handle": "RedJeong",
+      "official": false
+    },
+    {
+      "id": "-esZh2uMaDg",
+      "channelId": "UCruEAtB3BdWX9GGowF2mgpg",
+      "channel": "서진의순간들",
+      "title": "괴산행사장 도착중이신 닻별분들~ 가수노래틀어주셔서 예열중😉 #박서진 #괴산송년음악회",
+      "published": "2026-12-10T08:25:03+00:00",
+      "url": "https://www.youtube.com/shorts/-esZh2uMaDg",
+      "isShort": true,
+      "handle": "서진의순간들",
       "official": false
     },
     {
