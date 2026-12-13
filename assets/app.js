@@ -5,6 +5,7 @@
 const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
 const NEWS_STEP = 8;
 const VIDEO_STEP = 8;
+const OWNER_PIN = 3; // 맨 앞에 고정할 운영자 채널 영상 수
 
 const state = {
   schedule: [], concerts: [], tour: '', news: [], videos: [], meta: {}, votes: [],
@@ -299,9 +300,10 @@ function renderVideoFilter() {
 }
 
 function renderVideos() {
-  // 운영자 채널(owner) 영상을 맨 앞에, 그 안에서는 원래 순서(최신순)대로
-  const list = state.videos.filter((v) => state.vidFilter === 'all' || (state.vidFilter === 'short') === !!v.isShort)
-    .sort((a, b) => (b.owner ? 1 : 0) - (a.owner ? 1 : 0));
+  // 운영자 채널(owner)의 최신 영상 OWNER_PIN개만 맨 앞에, 나머지는 모두 최신순으로 섞어서
+  const all = state.videos.filter((v) => state.vidFilter === 'all' || (state.vidFilter === 'short') === !!v.isShort);
+  const pinned = all.filter((v) => v.owner).slice(0, OWNER_PIN);
+  const list = [...pinned, ...all.filter((v) => !pinned.includes(v))];
   const box = document.getElementById('vid-list');
   if (!list.length) { box.replaceChildren(el('p', { class: 'empty' }, '새 영상을 모으는 중입니다.')); return; }
   box.replaceChildren(...list.slice(0, state.vidShown).map((v) => {
