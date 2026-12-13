@@ -87,6 +87,65 @@ function facts(rows) {
   return el('dl', { class: 'facts' }, rows.filter((r) => r[1]).flatMap(([k, v]) => [el('dt', {}, k), el('dd', {}, v)]));
 }
 
+// ---------- 카톡 공유 ----------
+// 휴대폰 공유 창(카카오톡 선택)을 띄우고, 안 되면 글과 링크를 복사해 둔다.
+// 링크 끝의 #sch:아이디 등은 받은 사람이 열면 그 팝업이 바로 뜨게 한다(openFromHash).
+const SITE = 'https://jinnaru.com/';
+const shareUrl = (kind, id) => `${SITE}#${kind}:${encodeURIComponent(id)}`;
+
+function toast(msg) {
+  const t = el('div', { class: 'toast', role: 'status' }, msg);
+  (dlg.open ? dlg : document.body).append(t);
+  setTimeout(() => t.remove(), 3500);
+}
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const ta = el('textarea', { readonly: true, style: 'position:fixed;top:0;left:0;opacity:0' });
+    ta.value = text;
+    (dlg.open ? dlg : document.body).append(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch { /* 복사도 안 되면 안내만 */ }
+    ta.remove();
+  }
+  toast('내용을 복사했어요. 카카오톡 대화방에 붙여넣기 하세요.');
+}
+
+async function shareText(text) {
+  if (navigator.share) {
+    try { await navigator.share({ text }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  copyText(text);
+}
+
+function shareButton(text) {
+  return el('div', { class: 'btns share-row' },
+    el('button', { type: 'button', class: 'btn btn-share', onclick: () => shareText(text) }, '카톡으로 보내기'));
+}
+
+// 공유받은 링크로 들어오면 해당 팝업을 연다.
+function openFromHash() {
+  const m = /^#(sch|con|vote):(.+)$/.exec(location.hash || '');
+  if (!m) return;
+  const id = decodeURIComponent(m[2]);
+  const section = { sch: 'schedule', con: 'concert', vote: 'vote' }[m[1]];
+  const go = () => { const sec = document.getElementById(section); if (sec && !sec.hidden) sec.scrollIntoView(); };
+  if (m[1] === 'sch') { const s = state.schedule.find((x) => x.id === id); go(); if (s) openSchedule(s); }
+  if (m[1] === 'con') { const c = state.concerts.find((x) => x.id === id); go(); if (c) openConcert(c); }
+  if (m[1] === 'vote') {
+    const v = state.votes.find((x) => x.id === id);
+    const dl = v && SJVote.nextDeadline(v, new Date());
+    go();
+    if (v && dl) openVote(v, dl);
+    else toast('이 투표는 마감되었어요. 진행 중인 투표를 확인해 주세요.');
+  }
+}
+dlg.addEventListener('close', () => {
+  if (/^#(sch|con|vote):/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
+});
+
 // ---------- 다음 일정 ----------
 function upcoming(items, today) {
   return items.filter((s) => (s.end || s.start) >= today).sort((a, b) => a.start.localeCompare(b.start));
@@ -140,6 +199,7 @@ function openSchedule(s) {
       ]),
       el('p', { class: 'note' }, `${s.checked ? `마지막 확인 ${md(s.checked)} · ` : ''}일정은 주최 측 사정으로 바뀔 수 있습니다.`),
       links.length ? el('div', { class: 'btns' }, links) : null,
+      shareButton(`[박서진 일정] ${s.title}\n${dayRange(s.start, s.end)}${s.time ? ' ' + s.time : ''}${s.place ? ' · ' + s.place : ''}\n${shareUrl('sch', s.id)}`),
     ],
   });
 }
@@ -214,7 +274,9 @@ function openConcert(c) {
   body.push(el('p', { class: 'note' }, '가격·좌석은 예매처 공지가 기준입니다. 비공식 재판매 티켓에 주의하세요.'));
   if (c.links && c.links.length) body.push(el('div', { class: 'btns' }, c.links.map((l, i) => extLink(l.url, i === 0 ? 'btn' : 'btn-line', l.label))));
   if (c.guide) body.push(venueGuide(c));
-  openDialog({ kicker: '콘서트 예매 정보', title: `${state.tour ? state.tour.replace(/^\S+\s+/, '') + ' ' : ''}${c.city}`, body });
+  const title = `${state.tour ? state.tour.replace(/^\S+\s+/, '') + ' ' : ''}${c.city}`;
+  body.push(shareButton(`[박서진 콘서트] ${title}\n${dayRange(c.start, c.end)}${c.time ? ' ' + c.time : ''}${c.venue ? ' · ' + c.venue : ''}\n예매·가는 길·주차 안내 ${shareUrl('con', c.id)}`));
+  openDialog({ kicker: '콘서트 예매 정보', title, body });
 }
 
 // 공연장 가는 길·주차 (concerts.json 의 guide)
@@ -384,6 +446,8 @@ function openVote(v, dl) {
   const links = (v.sources || []).filter((s) => s.url !== v.url).map((s) => extLink(s.url, 'btn-line', s.label));
   body.push(el('div', { class: 'btns' }, v.url ? extLink(v.url, 'btn', '투표하러 가기 ↗') : null, links));
   body.push(el('p', { class: 'note' }, `${v.checked ? `마지막 확인 ${md(v.checked)} · ` : ''}투표 방법과 기간은 주최 측 공지가 기준입니다. 앱마다 가입·투표 횟수 규칙이 다릅니다.`));
+  const where = v.apps && v.apps.length ? ` · ${v.apps.map((a) => a.name).join('·')} 앱` : '';
+  body.push(shareButton(`[박서진 투표] ${v.title}\n${dl ? SJVote.deadlineLabel(dl) + ' 마감' : ''}${where}\n투표 방법 보기 ${shareUrl('vote', v.id)}`));
   openDialog({ kicker: `투표 · ${v.host || ''}`, title: v.title, body });
 }
 
@@ -497,10 +561,15 @@ async function start() {
     load('data/meta.json', {}),
   ]);
   load('data/karaoke.json', { songs: [] }).then(renderKaraoke);
-  load('data/votes.json', { items: [] }).then((d) => { state.votes = d.items || []; renderVotes(); });
+  const votes = load('data/votes.json', { items: [] }).then((d) => { state.votes = d.items || []; renderVotes(); });
   applyData({ schedule, concerts, news, videos, meta });
   renderAll();
+  await votes;
+  openFromHash();
 }
+
+const shareSite = document.getElementById('share-site');
+if (shareSite) shareSite.addEventListener('click', () => shareText(`박서진 일정·투표·콘서트·노래방 번호를 한곳에 모은 팬 사이트 '서진나루'\n${SITE}`));
 
 if (globalThis.SJ_SSR) globalThis.SJ_SSR.app = { state, applyData, renderAll, renderKaraoke, renderVotes };
 else start();

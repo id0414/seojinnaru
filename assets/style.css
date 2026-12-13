@@ -287,3 +287,10 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
 .vote-app .btn { min-height: 44px; font-size: 16px; }
 .vote-steps { margin: 0 0 18px; padding-left: 24px; font-size: 17px; line-height: 1.6; }
 .vote-steps li + li { margin-top: 4px; }
+
+/* 카톡 공유 */
+.btn-share { background: #FEE500; color: #191919; border: 0; }
+.btn-share:hover { background: #F2D900; color: #191919; }
+.share-row { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.share-row .btn-share { width: 100%; }
+.toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); background: #1E2633; color: #fff; padding: 14px 18px; border-radius: 12px; font-size: 16px; line-height: 1.5; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
