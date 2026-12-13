@@ -94,3 +94,10 @@ test('한국 시간 날짜를 쓴다 (UTC 15시는 한국 다음 날 0시)', () 
   assert.equal(todayKST(Date.parse('2026-12-01T15:00:00Z')), '2026-12-02');
   assert.equal(todayKST(Date.parse('2026-12-01T14:59:00Z')), '2026-12-01');
 });
+
+test('markOwner: 운영자 채널 영상에만 owner 표시, 설정에서 빼면 표시도 빠짐', async () => {
+  const { markOwner } = await import('../scripts/videos.mjs');
+  const vids = [{ id: 'a', channelId: 'UC1' }, { id: 'b', channelId: 'UC2', owner: true }];
+  assert.deepEqual(markOwner(vids, [{ channelId: 'UC1', owner: true }, { channelId: 'UC2' }]),
+    [{ id: 'a', channelId: 'UC1', owner: true }, { id: 'b', channelId: 'UC2' }]);
+});

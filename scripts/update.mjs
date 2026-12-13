@@ -5,7 +5,7 @@
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { readJson, writeJson } from './lib.mjs';
-import { collectVideos, mergeVideos } from './videos.mjs';
+import { collectVideos, mergeVideos, markOwner } from './videos.mjs';
 import { collectNews, mergeArticles, buildClusters } from './news.mjs';
 
 const root = join(fileURLToPath(import.meta.url), '..', '..');
@@ -28,7 +28,7 @@ if (!rebuildOnly) {
   const v = await collectVideos(channels);
   errors.push(...v.errors);
   videosFetched = v.videos.length;
-  videos = mergeVideos(videos, v.videos);
+  videos = markOwner(mergeVideos(videos, v.videos), channels);
   await writeJson(p('data/videos.json'), { videos });
 
   const n = await collectNews(newsConfig);

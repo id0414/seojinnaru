@@ -299,7 +299,9 @@ function renderVideoFilter() {
 }
 
 function renderVideos() {
-  const list = state.videos.filter((v) => state.vidFilter === 'all' || (state.vidFilter === 'short') === !!v.isShort);
+  // 운영자 채널(owner) 영상을 맨 앞에, 그 안에서는 원래 순서(최신순)대로
+  const list = state.videos.filter((v) => state.vidFilter === 'all' || (state.vidFilter === 'short') === !!v.isShort)
+    .sort((a, b) => (b.owner ? 1 : 0) - (a.owner ? 1 : 0));
   const box = document.getElementById('vid-list');
   if (!list.length) { box.replaceChildren(el('p', { class: 'empty' }, '새 영상을 모으는 중입니다.')); return; }
   box.replaceChildren(...list.slice(0, state.vidShown).map((v) => {

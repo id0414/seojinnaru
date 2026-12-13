@@ -9,6 +9,15 @@ export function mergeVideos(existing, incoming, { max = 300 } = {}) {
     .slice(0, max);
 }
 
+// 운영자 채널(config의 owner: true) 영상에 owner 표시를 붙인다. 설정을 바꾸면 기존 영상에도 바로 반영된다.
+export function markOwner(videos, channels) {
+  const owners = new Set(channels.filter((c) => c.owner).map((c) => c.channelId));
+  return videos.map((v) => {
+    const { owner, ...rest } = v;
+    return owners.has(v.channelId) ? { ...rest, owner: true } : rest;
+  });
+}
+
 export async function collectVideos(channels, { fetcher = fetchText } = {}) {
   const videos = [];
   const errors = [];
