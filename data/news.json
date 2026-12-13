@@ -2,14 +2,50 @@
   "clusters": [
     {
       "id": "살림남박서진장구실종-2026-12-10",
-      "title": "〈살림남2〉 박서진, ABU 송 페스티벌 무대 직전 장구 분실 위기… 박효정 눈물",
+      "title": "〈살림남2〉 12월 12일 방송: 박서진, ABU 송 페스티벌 무대 직전 장구 분실 위기·스리랑카 K푸드, 박현호와 등산",
       "customTitle": true,
       "outlet": "bnt뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16bEwyaWRFNklycGxzOGJjVlE3U2pMTlVGUUtDTDFxVWdveE1ERF9SUzVjcEtMUTJqYWljbU53cFRlaVU3TkhNOHQ2alZEc1VOYlktV3pYQzV6TEFuZjJUNENVanA?oc=5",
       "published": "2026-12-10T22:46:39.000Z",
-      "latest": "2026-12-12T04:12:37.000Z",
+      "latest": "2026-12-12T21:13:44.000Z",
       "needsReview": false,
       "articles": [
+        {
+          "title": "박효정 K푸드 알릴 때, 박서진 “눈만 3번, 올체인지, K성형” 억대 투자 홍보(살림남)",
+          "outlet": "뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uUVpCWUJnamdnSGdlWDF4MWZkb0lrY3FkZmRFUVd4ZkVNMDg1VmdScHozb0NCQkVocS1QU3BrbkRaQWJfVFZrdjE3V3lxbGEwQ3hxbmZaUElFaEp5UFROQUxjRnFydUhpX1VKZFBTRXViVzl2MFVGYURnaw?oc=5",
+          "published": "2026-12-12T21:13:44.000Z"
+        },
+        {
+          "title": "박현호, 박서진과 등산했는데 30분 만에 정상? “여기 아닌 거 같지만” 인증샷 폭소(살림남)",
+          "outlet": "뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVVd3OExXMm85d2c1MGpOdy1GUkcyOXdJazBUQXZYWTZPR2k1enZWcnNObU5jLUVxRUZaWjFkaUVncG5rQkNRa2ZfdWY1Sk9nVUZuR2RaazlLYlkxVjVEUzhacmtYd0w1MDN3?oc=5",
+          "published": "2026-12-12T15:37:37.000Z"
+        },
+        {
+          "title": "스리랑카에도 통한 한국음식...박서진 \"K 자부심 느껴\" (살림남)[종합]",
+          "outlet": "www.xportsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzdE5pUU9kQU40dThEUGFGLXdXRDBQRDNHVk9PQ3ljQWxoQ0pTcG11SUNTNmt0cFhoSXdCcHR4RG1ydFRNUGVOd0swRVY0b2w5NVJZZQ?oc=5",
+          "published": "2026-12-12T15:17:01.000Z"
+        },
+        {
+          "title": "박서진, 박현호와 등산에 '정신적 피로'...\"쉬지 않고 말해\" (살림남)",
+          "outlet": "www.xportsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdlJ6azRVby04ODhWWXRBbHBhQ2lFUnZZT3hDNzFTV2Y0WWJCSm9NQmNXNnRKVDVzSTFYUzNJVXRWaG1HZy1BT3RpX0dtNVJBR0VZcA?oc=5",
+          "published": "2026-12-12T13:47:36.000Z"
+        },
+        {
+          "title": "‘살림남’ 박서진, ‘ABU 송 페스티벌’ 장구 실종 위기",
+          "outlet": "비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RTUJ1ZDRDMEw0S2dITmJnU2hvQmFhWnRNRjNGNFlKV0pkdEVwM3N0VlMxdlBnQW9ONlRSZEJVZDJKSVprZklSLUxRVUlOU3NVOW9XRU13?oc=5",
+          "published": "2026-12-12T13:35:00.000Z"
+        },
+        {
+          "title": "‘살림남’ 박현호·은가은 육아 일상 공개…박서진은 스리랑카 무대 뒷이야기",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rRVpJbTV6ekw1VXhESGlDdzQ2MGZpel9jSUtoREYtak10YzVUby1ldElnQTljM1pyR3l5ZXNfd3BuYVR6QnJsRDc0VDhKS21IV0NnT29CTWdRbGlfYW9xN2NvdnBvdw?oc=5",
+          "published": "2026-12-12T10:44:42.000Z"
+        },
         {
           "title": "‘살림남’ 박서진, 명품 장구 사라지자 발끈…박효정 눈물의 사과",
           "outlet": "제민일보",
@@ -23,10 +59,22 @@
           "published": "2026-12-12T00:59:38.000Z"
         },
         {
+          "title": "박서진 '살림남' 스리랑카 공연 비화…ABU 송 페스티벌 다시보기",
+          "outlet": "톱스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5INUQzSHN5Ny1CR2NPd2NBejdYNHBTMnBpTFdReVdmYzhaZHZuOGhFcXY3X2pmTmxpUFFSSWJsakZGRTFKQms3N3ZRZUpseHFXZy1xZGF1UEg0NExaeC0ydVdsVTExWmR0ME95M01fZEdvZw?oc=5",
+          "published": "2026-12-12T00:14:31.000Z"
+        },
+        {
           "title": "박서진, 명장이 선물한 장구 사라졌다…초유 사태에 동생 효정 눈물",
           "outlet": "뉴스1",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RRjNvQ2NOSF9ocEZOTTN2OEJhV0RIbEJfYXFjM3dac3hacklyVUVKUmNDX2MzS0RSWXVuN1E4RVk0aVpPVnoxTnNfT0Jtajl2eURwTk5BYXdFbGJEdXBhNg?oc=5",
           "published": "2026-12-11T23:10:01.000Z"
+        },
+        {
+          "title": "박서진을 위해 스리랑카에서 셰프로 변신한 박효정🍳 | KBS 261212 방송",
+          "outlet": "대한민국 대표 공영미디어 KBS",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOTk5QN2FLYU04Q0pGcTBiT2lDRzlHc1FaNHdnOTM5TlQtbEJsMG45VmVSXzMxVzE4WDI5dWc3YVNmcmJxdjdVMk1BdHUyQTFNNm43RlI0X2VWdEs4MjV2WXA3ajFxaTRucHJNSzRYY0FCYmJSSWVDQk5nc3pPaHpfSjJpRmJrSjFTSTJOSFdmQUxCMlpxZk5xTWRlWlV4SWF0MHVleFB1UV9ld2ZDbXJvSWZCcm0tRmJYdG5IQmFYaElaTkcxMG8tREVPU3FRWmc1anh5N2R3QnNmTmhLT2I5czVObWZwZ3d4UEZIVVcycGt1V0l5VDFGWnNTandOeHdrMmNidTcyLVJhX3ZMaUlkUXFmTEtBTkhXOExtbFZhckJhT215SUxyQ1BodmlPUmdUa1pJS1lpUmZsQ24xVE9kSA?oc=5",
+          "published": "2026-12-11T15:00:00.000Z"
         },
         {
           "title": "이런 모습 처음..박서진, 사고 친 여동생에 극대노 \"미안해 죽겠네\" 눈물(살림남)",
@@ -177,24 +225,6 @@
           "outlet": "한국IT산업뉴스",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4RkFndDExYTlGc0RFU0dzRm1nT0RDam0yUFZ0MjhGQ0ptZ2c0djljVTQyYjVuWFJQdXpyckFOZGp6VFFBbno4MHQ0Z2o?oc=5",
           "published": "2026-12-12T00:24:38.000Z"
-        }
-      ]
-    },
-    {
-      "id": "박서진살림남스리랑카공연비화abu송페스티벌다시보기-2026-12-12",
-      "title": "박서진 '살림남' 스리랑카 공연 비화…ABU 송 페스티벌 다시보기",
-      "customTitle": false,
-      "outlet": "톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5INUQzSHN5Ny1CR2NPd2NBejdYNHBTMnBpTFdReVdmYzhaZHZuOGhFcXY3X2pmTmxpUFFSSWJsakZGRTFKQms3N3ZRZUpseHFXZy1xZGF1UEg0NExaeC0ydVdsVTExWmR0ME95M01fZEdvZw?oc=5",
-      "published": "2026-12-12T00:14:31.000Z",
-      "latest": "2026-12-12T00:14:31.000Z",
-      "needsReview": false,
-      "articles": [
-        {
-          "title": "박서진 '살림남' 스리랑카 공연 비화…ABU 송 페스티벌 다시보기",
-          "outlet": "톱스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5INUQzSHN5Ny1CR2NPd2NBejdYNHBTMnBpTFdReVdmYzhaZHZuOGhFcXY3X2pmTmxpUFFSSWJsakZGRTFKQms3N3ZRZUpseHFXZy1xZGF1UEg0NExaeC0ydVdsVTExWmR0ME95M01fZEdvZw?oc=5",
-          "published": "2026-12-12T00:14:31.000Z"
         }
       ]
     },
@@ -1319,6 +1349,12 @@
           "published": "2026-12-01T07:42:44.000Z"
         },
         {
+          "title": "박서진, 트로트 가수 최초 ABU 송 페스티벌 국가대표…통장구 제작 도전",
+          "outlet": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uemdsT3U0Tm1PZVJDRWVQZ0FtdlhleEZVS05CYU05bW41Y1NISGo1X3YyeVFfRzFZRm5ROGp1Rl9WS0RoMDNDa3RGWjlISUVLZ29xN213NlJrUXJCcHF4NjVGaXpOeExz?oc=5",
+          "published": "2026-11-29T08:00:00.000Z"
+        },
+        {
           "title": "박서진, 한국 대표로 아·태 방송연맹 송 페스티벌 출전 (살림남)",
           "outlet": "스포츠경향",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QTzZRZkdCZjlDaGc0ZVBYVXd5Vjc3MzVhV1gzbHdWaFRSNU5jYTZxZlJMZk5yZmZReFZrb0kzbldxaVp0MUZGc1VJYUdxeVI2anE1U0xORHN1aUItNmN0Y1kxSdIBY0FVX3lxTE9QTzZRZkdCZjlDaGc0ZVBYVXd5Vjc3MzVhV1gzbHdWaFRSNU5jYTZxZlJMZk5yZmZReFZrb0kzbldxaVp0MUZGc1VJYUdxeVI2anE1U0xORHN1aUItNmN0Y1kxSQ?oc=5",
@@ -1439,6 +1475,12 @@
           "published": "2026-11-27T20:50:00.000Z"
         },
         {
+          "title": "`살림남` 박서진, 트로트 가수 최초 ‘ABU 송 페스티벌’ 출격→동생 박효정과 동반 스리랑카행!",
+          "outlet": "국민뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BYmphaGxlWWNqRHhib20tZ2Fzc0tNOXNYelZ1b3NxZVVtWTZVMHUtbC1PbktpU01ZNXE5T3Ztb3RHSTVfVEd6VkpR?oc=5",
+          "published": "2026-11-27T15:01:00.000Z"
+        },
+        {
           "title": "트로트 가수 최초! ‘ABU 송 페스티벌’ 대표로 발탁된 박서진 | KBS 261128 방송",
           "outlet": "대한민국 대표 공영미디어 KBS",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPWmhienRXeFNTNVh1YVBiN2kxWVRHbEw2T0VlWENyWm13MFBwTlVXMm81SGNhYXZwU2U4NGtaWmFzLVA0czBxUjNDUTBtU3lKS3lEd3JnYk1EczFRUXBpdjBPWktSa05Xb2cyaWgwd1pFNFY5VEs3Z3E1Ny1JWE0teHhqVGxHQldUTUxYMk0zT3ktMG01bUNETFMwZ3hSLUNweEw5TGx4ZS1zSWxmX1dUbENYTDNiOHVVZ0ktczJla2VxLVZHb1Z0ckl4N1ZENmVMM3pLR25wM05iZ1Y3dkdvV0tFR0l2dEhnWElsTzh1RVZxTmNwczlSZEFpVzhGajZrVzZyb1NJczVEOWpHS1JxZjNKdTN5bWxUMl9tTGdYZDNQZjkwTjRtRE00THlmUmFHR2szZGpDbDMteWlnMnNrTw?oc=5",
@@ -1487,6 +1529,12 @@
           "published": "2026-11-27T00:49:39.000Z"
         },
         {
+          "title": "`살림남` 박서진, 트로트 가수 최초 ‘ABU 송 페스티벌’ 출격→동생 박효정과 동반 스리랑카행!",
+          "outlet": "뉴스팟",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HbmgtZFRnR3F4ekFXSnNfcWphV2RjNzFhakZJUjlQUjdFY3BhZ1FPdXdkMk1TVUxqQVFMeTh3c19TdjQ?oc=5",
+          "published": "2026-11-27T00:43:00.000Z"
+        },
+        {
           "title": "박서진이 치는 장구가 ‘5억 원’…소리부터 달라",
           "outlet": "앳스타일",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qdnpzR21VV01BbUZWWTRJdmtUcXRocDNIQldOSG80dkpYQms1RTA4UWJyYmtOa2w2eGpnNVhfUzlqMGdpNzk5cjVFRlI1Z2tuVVQxYVF3dzNiSmlVREhfZ1dwQ1RDY2E2QkHSAW5BVV95cUxNNmJMcENQUzhpT184M3VreUl4NGh1UlUwcHJ3TXo4TVV5R3NrWkpjZWFpZWJKNkhHa1FPYmZwYUlORnRaelRzaVBsc0NHRkxFSVpZeExsMDVqbDlObnRsVVozUEFSX2pUTzdQWnlEQQ?oc=5",
@@ -1527,6 +1575,12 @@
           "outlet": "CBC뉴스",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WVlNDZmpqSC1SVHBDVjdkVHBNdDgzTkVBcnJfcTZ1OWxDM1A2YzVRVFEwWDd3QUtXVERxQVozelNPbjlwWjlhR3dIWk1wa1FTVVVEREl5dkUwSXN3TTlveTFlZ0k2TUpL?oc=5",
           "published": "2026-11-26T22:52:35.000Z"
+        },
+        {
+          "title": "살림남 박서진 혼쭐",
+          "outlet": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WSHZwMFNNa3M2MWhVaUFFVERBbVg5LVRXZWZncVVDUVQ5MDJmY0hGc1RsV2ZUMFJENEZqVDdEQ3ZxMGh1ZzFnOTcySWt3Z1BVV2gzMlpVNnVUSkZPRHpWdGRvRS0?oc=5",
+          "published": "2026-11-26T22:47:16.000Z"
         },
         {
           "title": "'살림남' 박서진, 트로트 최초 한국 대표 발탁…5억원 고려청자 장구에 '깜짝'",
@@ -1603,12 +1657,12 @@
       ]
     },
     {
-      "id": "살림남박서진혼쭐-2026-11-26",
-      "title": "살림남 박서진 혼쭐",
+      "id": "살림남박서진국가대표로abu송페스티벌나서무형문화재장구선물받아-2026-11-29",
+      "title": "'살림남' 박서진, 국가 대표로 'ABU 송 페스티벌' 나서..무형문화재 장구 선물 받아",
       "customTitle": false,
-      "outlet": "bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WSHZwMFNNa3M2MWhVaUFFVERBbVg5LVRXZWZncVVDUVQ5MDJmY0hGc1RsV2ZUMFJENEZqVDdEQ3ZxMGh1ZzFnOTcySWt3Z1BVV2gzMlpVNnVUSkZPRHpWdGRvRS0?oc=5",
-      "published": "2026-11-26T22:47:16.000Z",
+      "outlet": "뉴스컬처",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSnZsYXp0V1Q1SjFpRENSU0RjWjVaZ096aTZfSjdTWWJCRzlVWllYRTdwRXdLS3Q3U21CTWdLNG43bWl5di1tQnpLLXpzRVhlbUZzSTFydWhDclVxa1BZNmtkanFnZw?oc=5",
+      "published": "2026-11-29T02:05:33.000Z",
       "latest": "2026-11-29T02:05:33.000Z",
       "needsReview": false,
       "articles": [
@@ -1617,12 +1671,6 @@
           "outlet": "뉴스컬처",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSnZsYXp0V1Q1SjFpRENSU0RjWjVaZ096aTZfSjdTWWJCRzlVWllYRTdwRXdLS3Q3U21CTWdLNG43bWl5di1tQnpLLXpzRVhlbUZzSTFydWhDclVxa1BZNmtkanFnZw?oc=5",
           "published": "2026-11-29T02:05:33.000Z"
-        },
-        {
-          "title": "살림남 박서진 혼쭐",
-          "outlet": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WSHZwMFNNa3M2MWhVaUFFVERBbVg5LVRXZWZncVVDUVQ5MDJmY0hGc1RsV2ZUMFJENEZqVDdEQ3ZxMGh1ZzFnOTcySWt3Z1BVV2gzMlpVNnVUSkZPRHpWdGRvRS0?oc=5",
-          "published": "2026-11-26T22:47:16.000Z"
         }
       ]
     },
@@ -1713,30 +1761,6 @@
           "outlet": "톱스타뉴스",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NUkNIUEl5SXhmMmxlbEIwOFAyOG5QbW9jeWxDbER3enh0N1F6THRhZ25XczAtSGhlZ1BLZEo0bXNHZzZSQklpWHhMOVFXS1NXNzJyQ1R1Z1FFcm5pcUpyQk56bTRybDRMTW01enRwUFdpQQ?oc=5",
           "published": "2026-11-28T07:13:56.000Z"
-        }
-      ]
-    },
-    {
-      "id": "살림남박서진트로트가수최초abu송페스티벌출격동생박효정과동반스리랑카행-2026-11-27",
-      "title": "`살림남` 박서진, 트로트 가수 최초 ‘ABU 송 페스티벌’ 출격→동생 박효정과 동반 스리랑카행!",
-      "customTitle": false,
-      "outlet": "뉴스팟",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HbmgtZFRnR3F4ekFXSnNfcWphV2RjNzFhakZJUjlQUjdFY3BhZ1FPdXdkMk1TVUxqQVFMeTh3c19TdjQ?oc=5",
-      "published": "2026-11-27T00:43:00.000Z",
-      "latest": "2026-11-27T15:01:00.000Z",
-      "needsReview": false,
-      "articles": [
-        {
-          "title": "`살림남` 박서진, 트로트 가수 최초 ‘ABU 송 페스티벌’ 출격→동생 박효정과 동반 스리랑카행!",
-          "outlet": "국민뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BYmphaGxlWWNqRHhib20tZ2Fzc0tNOXNYelZ1b3NxZVVtWTZVMHUtbC1PbktpU01ZNXE5T3Ztb3RHSTVfVEd6VkpR?oc=5",
-          "published": "2026-11-27T15:01:00.000Z"
-        },
-        {
-          "title": "`살림남` 박서진, 트로트 가수 최초 ‘ABU 송 페스티벌’ 출격→동생 박효정과 동반 스리랑카행!",
-          "outlet": "뉴스팟",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HbmgtZFRnR3F4ekFXSnNfcWphV2RjNzFhakZJUjlQUjdFY3BhZ1FPdXdkMk1TVUxqQVFMeTh3c19TdjQ?oc=5",
-          "published": "2026-11-27T00:43:00.000Z"
         }
       ]
     },
