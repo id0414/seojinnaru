@@ -297,3 +297,157 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
 .share-row { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
 .share-row .btn-share { width: 100%; }
 .toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); background: #1E2633; color: #fff; padding: 14px 18px; border-radius: 12px; font-size: 16px; line-height: 1.5; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+
+/* ==========================================================
+   달빛 테마 (3안 · 달빛 투어 포스터 분위기)
+   배치는 그대로, 색·글꼴·카드 모양만 바꾼다. 이 블록을 지우면 예전 노랑 테마로 돌아간다.
+   ========================================================== */
+:root {
+  --m-y: #FFD45E;          /* 달빛 노랑 */
+  --m-pink: #F59AC8;
+  --m-lav: #C9C3F2;        /* 보조 글자 */
+  --m-line: rgba(200, 190, 255, 0.28);
+  --m-card: rgba(70, 55, 170, 0.32);
+  --m-card-hover: rgba(90, 75, 200, 0.42);
+  --m-deep: #150E3F;
+  --m-pop: #221A5C;        /* 팝업 바탕 */
+  --ground: var(--m-deep);
+  --card: var(--m-card);
+  --line: var(--m-line);
+  --ink: #FFFFFF;
+  --muted: var(--m-lav);
+  --link: var(--m-y);
+  --navy: var(--m-y);
+  --navy-dark: #FFE08A;
+  color-scheme: dark;
+}
+body {
+  background-color: var(--m-deep);
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 9%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 44% 4%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 63% 21%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 28% 37%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 86% 46%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 8% 63%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 72% 78%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 36% 92%, #fff 99%, transparent),
+    linear-gradient(180deg, #3A2BA0 0, #2A1F86 600px, #1B1360 1200px, var(--m-deep) 1800px);
+  background-repeat: no-repeat;
+  position: relative;
+  overflow-x: clip;
+}
+html { overflow-x: hidden; }
+/* 달 */
+body::before {
+  content: ""; position: absolute; z-index: 0; pointer-events: none;
+  right: -60px; top: 150px; width: 190px; height: 190px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff 0, #E4E2FF 30%, #A8A2F0 75%, #8A80E6 100%);
+}
+/* 달무리 */
+body::after {
+  content: ""; position: absolute; z-index: 0; pointer-events: none;
+  right: -235px; top: -25px; width: 540px; height: 540px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(150, 140, 255, 0.4) 0, rgba(150, 140, 255, 0.14) 38%, rgba(150, 140, 255, 0) 68%);
+}
+.top, .updated, .main, .foot { position: relative; z-index: 1; }
+.top { z-index: 10; }
+a:hover { color: var(--navy-dark); }
+:focus-visible { outline-color: var(--m-y); }
+
+/* 머리글 */
+.top { background: rgba(42, 31, 134, 0.92); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: 0 1px 0 var(--m-line); }
+.brand, .brand:hover { color: #fff; }
+.brand svg { stroke: var(--m-y); }
+.brand-name { font-weight: 700; }
+.brand-sub { color: var(--m-lav); }
+.nav a { color: #fff; }
+.nav a:hover { color: var(--m-y); }
+.updated { background: transparent; border-bottom: 1px solid var(--m-line); color: var(--m-lav); }
+
+/* 제목: 고운바탕 */
+.sec-head h2, #links-h, .vote-head h2, .next-title, .con-city, #dlg-title, .guide-h, .vote-step-h {
+  font-family: 'Gowun Batang', serif; font-weight: 700;
+}
+.sec-head h2, #links-h { font-size: 30px; }
+.vote-head h2 { font-size: 26px; }
+
+/* 버튼: 둥근 알약 */
+.btn, .btn-line, .more, .chip, .kara-search { border-radius: 999px; }
+.btn { background: var(--m-y); color: #1B1360; }
+.btn:hover { background: #FFE08A; color: #1B1360; }
+.btn-line, .more { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.7); }
+.btn-line:hover, .more:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.btn-share { background: #FEE500; color: #191919; }
+.btn-share:hover { background: #F2D900; color: #191919; }
+.chip { background: transparent; border-color: var(--m-line); color: #fff; }
+.chip[aria-pressed="true"] { background: var(--m-y); border-color: var(--m-y); color: #1B1360; }
+
+/* 투표 카드 */
+.vote-card { background: var(--m-card); border: 1px solid var(--m-line); }
+.vote-left { color: var(--m-y); }
+.vote-host, .vote-meta, .vote-result { color: var(--m-lav); }
+.vote-card .btn-vote { background: var(--m-y); color: #1B1360; box-shadow: 0 0 18px rgba(255, 212, 94, 0.35); }
+.vote-card .btn-vote:hover { background: #FFE08A; color: #1B1360; }
+.vote-card .btn-vote-more { border-color: rgba(255, 255, 255, 0.6); }
+
+/* 다음 일정 카드 */
+.next-card { background: var(--m-card); border: 1px solid var(--m-line); }
+.next-head h2 { color: var(--m-pink); font-family: 'Cormorant Garamond', 'Gowun Batang', serif; letter-spacing: 0.08em; }
+.dday { background: var(--m-y); color: #1B1360; border-radius: 999px; }
+.muted-on-yellow { color: var(--m-lav); }
+.next-foot { border-top-color: var(--m-line); }
+.next-foot a { color: #fff; }
+
+/* 목록 카드 (일정·기사·콘서트·영상) */
+.row-btn, .con-card, .vid { background: var(--m-card); border-color: var(--m-line); color: #fff; }
+.row-btn:hover, .con-card:hover, .vid:hover { background: var(--m-card-hover); border-color: rgba(220, 210, 255, 0.6); color: #fff; }
+.sch-day { color: var(--m-y); font-family: 'Cormorant Garamond', 'Gowun Batang', serif; font-weight: 500; font-size: 26px; }
+.t-행사 { color: #9FD0FF; } .t-방송 { color: #E3B6FF; } .t-콘서트 { color: var(--m-pink); }
+.con-date { color: var(--m-y); }
+.pill { color: #1B1360; background: var(--m-lav); }
+.vid-thumb { background: #2A1F86; }
+.vid-kind { background: rgba(21, 14, 63, 0.88); }
+
+/* 상태 표시 */
+.s-예매-중 { background: var(--m-y); color: #1B1360; }
+.s-오픈-안내됨, .s-확인-중 { background: transparent; color: var(--m-pink); box-shadow: inset 0 0 0 1.5px var(--m-pink); }
+.s-오픈-예정, .s-종료 { background: transparent; color: var(--m-lav); padding-left: 0; padding-right: 0; }
+.s-변경 { background: #FFB38A; color: #3A1500; }
+.s-취소, .s-매진 { background: #FF8A9A; color: #3A0010; }
+.s-확정 { background: #9FE0B4; color: #0E3A1E; }
+
+/* 노래방 */
+.kara-table { background: transparent; border: 0; border-radius: 0; }
+.kara-table thead th { background: transparent; color: var(--m-lav); }
+.kara-table th, .kara-table td { border-bottom-color: var(--m-line); }
+.kara-table td { color: var(--m-y); font-family: 'Gowun Batang', serif; font-weight: 400; font-size: 22px; }
+.kara-search { background: #ECEBFF; color: #1B1360; border-color: transparent; padding: 0 22px; }
+.kara-search::placeholder { color: #8A86A8; }
+.kara-search:focus { outline-color: var(--m-y); }
+
+/* 바닥글 */
+.foot { background: #100A33; color: var(--m-lav); border-top: 1px solid var(--m-line); }
+
+/* 팝업 */
+dialog { background: var(--m-pop); color: #fff; border: 1px solid var(--m-line); }
+dialog::backdrop { background: rgba(8, 5, 30, 0.7); }
+.dlg-kicker { color: var(--m-pink); }
+.dlg-close { background: transparent; border-color: var(--m-line); color: #fff; }
+.dlg-close svg { stroke: #fff; }
+.art-link { color: #fff; }
+.art-link:hover { color: #fff; border-color: rgba(220, 210, 255, 0.6); }
+.art-go { background: var(--m-y); color: #1B1360; }
+.art-link:hover .art-go, .art-link:focus-visible .art-go { background: #FFE08A; }
+.guide-tip { background: rgba(255, 212, 94, 0.14); }
+.vote-app { background: var(--m-card); border: 1px solid var(--m-line); }
+.toast { background: #FFFFFF; color: #1B1360; }
+
+@media (max-width: 640px) {
+  body::before { width: 92px; height: 92px; right: -18px; top: 178px; }
+  body::after { width: 320px; height: 320px; right: -132px; top: 64px; }
+  .sec-head h2, #links-h { font-size: 26px; }
+  .vote-head h2 { font-size: 22px; }
+  .sch-day { font-size: 22px; }
+  .kara-table td { font-size: 20px; }
+}
