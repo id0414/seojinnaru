@@ -1,12 +1,8 @@
 {
-  "updatedAt": "2026-12-13T07:47:50.071Z",
+  "updatedAt": "2026-12-14T00:47:44.012Z",
   "lastRun": {
-    "videosFetched": 30,
+    "videosFetched": 75,
     "articlesFetched": 100,
-    "errors": [
-      "레드정 영상: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCvh2-hxYlMqNq2pg4pHqU8A",
-      "서진의순간들: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCruEAtB3BdWX9GGowF2mgpg",
-      "야치참채: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCDMwh_N-_GWBsQl1j17rc_g"
-    ]
+    "errors": []
   }
 }
