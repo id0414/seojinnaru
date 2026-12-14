@@ -1,20 +1,56 @@
 {
   "clusters": [
     {
-      "id": "박서진쉼없이달려온2026년닻별과함께피운따뜻한희망꽃-2026-12-13",
-      "title": "박서진, 쉼 없이 달려온 2026년…‘닻별’과 함께 피운 따뜻한 ‘희망꽃’",
-      "customTitle": false,
-      "outlet": "스포츠서울",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oYUpZZFl6RTJHbnFqZ211Rm1aZlVDLXY1YnJkNTIwd1hkaGltLTlraWphcTZ5WVg3NUNJSWZYR3NIN3VLOUsxcF9QV0pBWEk0T1hWLUJOSW4?oc=5",
-      "published": "2026-12-13T23:10:00.000Z",
-      "latest": "2026-12-13T23:10:00.000Z",
+      "id": "영탁김용빈성리결선권안착하나임영웅박서진kmva트로트상초박빙승부-2026-12-07",
+      "title": "KMVA 트로트상 투표, 박서진·임영웅·영탁·김용빈·성리 결선 경쟁",
+      "customTitle": true,
+      "outlet": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5",
+      "published": "2026-12-07T02:06:51.000Z",
+      "latest": "2026-12-14T02:52:19.000Z",
       "needsReview": false,
       "articles": [
         {
-          "title": "박서진, 쉼 없이 달려온 2026년…‘닻별’과 함께 피운 따뜻한 ‘희망꽃’",
-          "outlet": "스포츠서울",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oYUpZZFl6RTJHbnFqZ211Rm1aZlVDLXY1YnJkNTIwd1hkaGltLTlraWphcTZ5WVg3NUNJSWZYR3NIN3VLOUsxcF9QV0pBWEk0T1hWLUJOSW4?oc=5",
-          "published": "2026-12-13T23:10:00.000Z"
+          "title": "영탁, KMVA 트로트상 독주…김용빈·성리·박서진·임영웅 막판 추격",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HclVCTHVDdjlYS283REtTMlAyZ3kzdUgxTDBXcXZTX1BiN25wWi1LYU9Ja1lXNXllZDBOcXN2dkF6Qlp1SjlKRGlsby1wQy0zcjhQSGlOY2JDdkRXbjNzRWR2TkNNRm8?oc=5",
+          "published": "2026-12-14T02:52:19.000Z"
+        },
+        {
+          "title": "영탁, KMVA 트로트상 독주…김용빈과 1만 4,609표 차이, 성리·박서진·임영웅 추격",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81OVhYMFNha09aX3A2Wk9WX0daWU5hTmY0dzY2X0JramJzVmsxRVcxcHU0SWRZMzVrTmRPUkNjbWJ0Znc3WFN4SE5ZbnNHeEo3dkxKTzZBWndxZ0RzOG05VHFmMHlWY0E?oc=5",
+          "published": "2026-12-13T02:27:35.000Z"
+        },
+        {
+          "title": "KMVA 트로트상 영탁 ‘꺾어’ 압도적 선두…김용빈·성리·박서진·임영웅 추격",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52M3I4amh1NGFaQXpaRVpJWjFiWE10a1F3VkhzMmotNDFSZkd4enR3NWZUSjVMYkRGNFJxYkU1eVNmMDYxcV9qR3ZZV21nd1JGSmZVdTBva0NUb01RaWFRWS0zYzBqZw?oc=5",
+          "published": "2026-12-12T03:32:33.000Z"
+        },
+        {
+          "title": "영탁 ‘꺾어’ KMVA 트로트상 독주…김용빈·성리·박서진·임영웅 추격 속 결선 D-4",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnQ2Q5T3I0cEVva3g4eEdza3hNRy0wOXFkcmdwZE5qVy1rTnlHeVFGWDNTZ3Q2TFVSY05FT05vMmZIZ1plNXVrUkpXa1duOU8xUnV1bC1WLV9uVklOVFUxUWJOT2VPQQ?oc=5",
+          "published": "2026-12-11T05:04:24.000Z"
+        },
+        {
+          "title": "영탁, KMVA 트로트상 선두 독주…김용빈·성리·박서진·임영웅 추격",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xQUhzOU92bFl1b2Fhck83cGtKTlN0LVBubF9NMXJGb3liaVg1N044Y3lPd0tqT1BGd1d4TWMyWHlRVWdkOWtMQUdrRlo0ZjdhUzlVUU5GVm11WThIOXQxWWZmSndjZw?oc=5",
+          "published": "2026-12-10T08:50:08.000Z"
+        },
+        {
+          "title": "영탁·김용빈·임영웅·성리·박서진 격돌…KMVA 트로트상 최종 투표 돌입",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uQmE4VjdlaU1UdlM3RzNUSkFQLVlHX25sVV9YdjlZeEM5WkFOZWpwX1NKbVg2a0pQTnM5ZG9PNlBERkhacmthTWVfTFZFM25HOTJ3RG84ZHVhNDVva1dsX0lEUFJNZXc?oc=5",
+          "published": "2026-12-09T05:31:37.000Z"
+        },
+        {
+          "title": "영탁·김용빈·성리 결선권 안착하나…임영웅·박서진, KMVA 트로트상 초박빙 승부",
+          "outlet": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5",
+          "published": "2026-12-07T02:06:51.000Z"
         }
       ]
     },
@@ -25,14 +61,26 @@
       "outlet": "bnt뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16bEwyaWRFNklycGxzOGJjVlE3U2pMTlVGUUtDTDFxVWdveE1ERF9SUzVjcEtMUTJqYWljbU53cFRlaVU3TkhNOHQ2alZEc1VOYlktV3pYQzV6TEFuZjJUNENVanA?oc=5",
       "published": "2026-12-10T22:46:39.000Z",
-      "latest": "2026-12-13T06:56:22.000Z",
+      "latest": "2026-12-14T01:30:02.000Z",
       "needsReview": false,
       "articles": [
+        {
+          "title": "박서진, 스리랑카서 '올 체인지' 고백이라니...\"K-성형 홍보\" (살림남)[종합]",
+          "outlet": "www.xportsnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXcXlvT2V5UHpHazF6TU8xb1BwQjRQWldXc0o1R3pPSVBFcXV2Z09IYUcxLTVjcFdXV0lGYXNwc3p3ajdienFiS1hnd1RQWEU0WXd6Sw?oc=5",
+          "published": "2026-12-14T01:30:02.000Z"
+        },
         {
           "title": "박서진, 국제 무대 앞두고 비상…동생 결국 눈물 (살림남)",
           "outlet": "스포츠동아",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNeVFrSXZwVlkyOWJYcEZfY1dFaVRUMVR4OXJwdHJIYzl1ZmlBN2RCc3I4eG55Tl9kbnM0RGctQzNvU0dTTkxTaTQ0YlNISjR4enlVaDFuZTJvY2Z4aVhGeFVRVVdkZXVGMG1KeGRB?oc=5",
           "published": "2026-12-13T06:56:22.000Z"
+        },
+        {
+          "title": "\"장구가 어디 갔지?\" 박서진, 국제 무대 앞두고 벌어진 장구 분실… 동생 박효정 눈물까지 ('살림남')",
+          "outlet": "MHN스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TNEVCSlJrY0FEUDFUSlNOWVZ5ZkhTLTdtUHh2cDBVNWNGVngwMHNzTE85Qy1hYm9ydmJVcnBERmFjR2E2b3JqRU9QY2stZXZiclhNSUhCVk9GYjNHbF9yQi1TYw?oc=5",
+          "published": "2026-12-13T04:06:45.000Z"
         },
         {
           "title": "'살림남' 박서진, ABU 송 페스티벌 앞두고 장구 찾아 삼만리",
@@ -63,6 +111,12 @@
           "outlet": "스포츠동아",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16YmZSUGJiWTNSRk9mTWxHVWRvdEhfV3paQ2lCVmIzeElucWxHWGIyWjNZbHE3eGxSRGpfVWEwdm1CazhLME1Tdkphclc3dE9GUlEwZnhRT0hPZVJ2V2ZQVHZHODR1aWE4ZlVNa1J3?oc=5",
           "published": "2026-12-13T01:29:24.000Z"
+        },
+        {
+          "title": "박서진 극대노·박효정 '눈물 펑펑'…\"공연 1시간 전 장구 잘못 가져왔다\"",
+          "outlet": "뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yRVRzMEZmWkROWTd1T0JjeS1BaTNDdHBYeDZycjZ0R1BvUmk5c2ZMTmJ4bHRQeHpkYXdyUmNGMk1NcDlGOTF0VzJIYy1ibVhHTFFvSU1Za0Jua3hqZ0hKcEZ0S3FQaHBHZ09rNQ?oc=5",
+          "published": "2026-12-12T23:20:38.000Z"
         },
         {
           "title": "박효정 K푸드 알릴 때, 박서진 “눈만 3번, 올체인지, K성형” 억대 투자 홍보(살림남)",
@@ -235,50 +289,20 @@
       ]
     },
     {
-      "id": "영탁김용빈성리결선권안착하나임영웅박서진kmva트로트상초박빙승부-2026-12-07",
-      "title": "KMVA 트로트상 투표, 박서진·임영웅·영탁·김용빈·성리 결선 경쟁",
-      "customTitle": true,
-      "outlet": "제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5",
-      "published": "2026-12-07T02:06:51.000Z",
-      "latest": "2026-12-13T02:27:35.000Z",
+      "id": "박서진쉼없이달려온2026년닻별과함께피운따뜻한희망꽃-2026-12-13",
+      "title": "박서진, 쉼 없이 달려온 2026년…‘닻별’과 함께 피운 따뜻한 ‘희망꽃’",
+      "customTitle": false,
+      "outlet": "스포츠서울",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oYUpZZFl6RTJHbnFqZ211Rm1aZlVDLXY1YnJkNTIwd1hkaGltLTlraWphcTZ5WVg3NUNJSWZYR3NIN3VLOUsxcF9QV0pBWEk0T1hWLUJOSW4?oc=5",
+      "published": "2026-12-13T23:10:00.000Z",
+      "latest": "2026-12-13T23:10:00.000Z",
       "needsReview": false,
       "articles": [
         {
-          "title": "영탁, KMVA 트로트상 독주…김용빈과 1만 4,609표 차이, 성리·박서진·임영웅 추격",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81OVhYMFNha09aX3A2Wk9WX0daWU5hTmY0dzY2X0JramJzVmsxRVcxcHU0SWRZMzVrTmRPUkNjbWJ0Znc3WFN4SE5ZbnNHeEo3dkxKTzZBWndxZ0RzOG05VHFmMHlWY0E?oc=5",
-          "published": "2026-12-13T02:27:35.000Z"
-        },
-        {
-          "title": "KMVA 트로트상 영탁 ‘꺾어’ 압도적 선두…김용빈·성리·박서진·임영웅 추격",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52M3I4amh1NGFaQXpaRVpJWjFiWE10a1F3VkhzMmotNDFSZkd4enR3NWZUSjVMYkRGNFJxYkU1eVNmMDYxcV9qR3ZZV21nd1JGSmZVdTBva0NUb01RaWFRWS0zYzBqZw?oc=5",
-          "published": "2026-12-12T03:32:33.000Z"
-        },
-        {
-          "title": "영탁 ‘꺾어’ KMVA 트로트상 독주…김용빈·성리·박서진·임영웅 추격 속 결선 D-4",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnQ2Q5T3I0cEVva3g4eEdza3hNRy0wOXFkcmdwZE5qVy1rTnlHeVFGWDNTZ3Q2TFVSY05FT05vMmZIZ1plNXVrUkpXa1duOU8xUnV1bC1WLV9uVklOVFUxUWJOT2VPQQ?oc=5",
-          "published": "2026-12-11T05:04:24.000Z"
-        },
-        {
-          "title": "영탁, KMVA 트로트상 선두 독주…김용빈·성리·박서진·임영웅 추격",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xQUhzOU92bFl1b2Fhck83cGtKTlN0LVBubF9NMXJGb3liaVg1N044Y3lPd0tqT1BGd1d4TWMyWHlRVWdkOWtMQUdrRlo0ZjdhUzlVUU5GVm11WThIOXQxWWZmSndjZw?oc=5",
-          "published": "2026-12-10T08:50:08.000Z"
-        },
-        {
-          "title": "영탁·김용빈·임영웅·성리·박서진 격돌…KMVA 트로트상 최종 투표 돌입",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uQmE4VjdlaU1UdlM3RzNUSkFQLVlHX25sVV9YdjlZeEM5WkFOZWpwX1NKbVg2a0pQTnM5ZG9PNlBERkhacmthTWVfTFZFM25HOTJ3RG84ZHVhNDVva1dsX0lEUFJNZXc?oc=5",
-          "published": "2026-12-09T05:31:37.000Z"
-        },
-        {
-          "title": "영탁·김용빈·성리 결선권 안착하나…임영웅·박서진, KMVA 트로트상 초박빙 승부",
-          "outlet": "제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INmlZQzN2S2dmQmx0RnMwNTNya203Q2NyZHUzOWx5Y051ZkFoRzRsTW1DN282ZTR6Njc5d0Z4NUJBcmg1V3BWMGxsTUtXQVVfaEFZVDlyRmpOWGJaeUw5clFOVXVJSm8?oc=5",
-          "published": "2026-12-07T02:06:51.000Z"
+          "title": "박서진, 쉼 없이 달려온 2026년…‘닻별’과 함께 피운 따뜻한 ‘희망꽃’",
+          "outlet": "스포츠서울",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oYUpZZFl6RTJHbnFqZ211Rm1aZlVDLXY1YnJkNTIwd1hkaGltLTlraWphcTZ5WVg3NUNJSWZYR3NIN3VLOUsxcF9QV0pBWEk0T1hWLUJOSW4?oc=5",
+          "published": "2026-12-13T23:10:00.000Z"
         }
       ]
     },
