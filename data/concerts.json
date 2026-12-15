@@ -94,13 +94,18 @@
       "city": "대전",
       "start": "2027-02-20",
       "end": "2027-02-21",
-      "time": "",
-      "venue": "",
+      "time": "2/20 오후 5시 · 2/21 오후 3시",
+      "venue": "충남대학교 정심화홀",
       "status": "오픈 예정",
       "prices": [],
       "limit": "",
-      "links": [],
-      "checked": "2026-12-01"
+      "links": [
+        {
+          "label": "티켓링크 공연 공지",
+          "url": "https://www.ticketlink.co.kr/help/notice/66786"
+        }
+      ],
+      "checked": "2026-12-15"
     },
     {
       "id": "busan",

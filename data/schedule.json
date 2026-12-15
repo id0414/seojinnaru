@@ -45,13 +45,20 @@
       "time": "오후 7:00",
       "type": "행사",
       "title": "괴산군민과 함께하는 송년음악회",
-      "place": "괴산문화예술회관",
+      "place": "괴산문화체육센터",
       "note": "진성·성민 함께 출연",
       "status": "확정",
       "sources": [
-        { "label": "국제뉴스 보도", "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LZ1lSR0Z1Z3VXQUJOZW9rTGZXSG54aGV0NkUwb3FtUkFrQW1iOGNhSGl3b0ZCRmpyX1lxc3gyOV95UjV3aWdlMTFURlpYQnJwMTRzc0w4c05xaVh5Rk1JckVWeFhOdFFYOFlUUVJR?oc=5" }
+        {
+          "label": "괴산군청 공식 공지",
+          "url": "https://www.goesan.go.kr/www/selectBbsNttView.do?bbsNo=190&key=135&nttNo=140964"
+        },
+        {
+          "label": "국제뉴스 보도",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LZ1lSR0Z1Z3VXQUJOZW9rTGZXSG54aGV0NkUwb3FtUkFrQW1iOGNhSGl3b0ZCRmpyX1lxc3gyOV95UjV3aWdlMTFURlpYQnJwMTRzc0w4c05xaVh5Rk1JckVWeFhOdFFYOFlUUVJR?oc=5"
+        }
       ],
-      "checked": "2026-12-03"
+      "checked": "2026-12-15"
     },
     {
       "id": "2026-12-10-kkotminam-trot-travel",
@@ -66,6 +73,27 @@
         { "label": "유스연합 보도", "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Oeng5YkdjSnh1bnhMX1k1MDdDZ2lfellHZlVWSm9PaHg3eGNNbVIyb0tFYnJKQmNSeTNrRWNpdVd1eW5Yalg4bWNlRDg1MzRkNHUw?oc=5" }
       ],
       "checked": "2026-12-07"
+    },
+    {
+      "id": "2026-12-12-salimnam2-486",
+      "start": "2026-12-12",
+      "time": "밤 10:35",
+      "type": "방송",
+      "title": "KBS2 〈살림하는 남자들 시즌2〉 486회",
+      "place": "KBS2",
+      "note": "박서진·박효정 남매의 스리랑카 ABU 송 페스티벌 이야기",
+      "status": "확정",
+      "sources": [
+        {
+          "label": "KBS 편성표",
+          "url": "https://schedule.kbs.co.kr/?search_day=20261212"
+        },
+        {
+          "label": "방송 회차·시간 안내",
+          "url": "https://hugs.fnnews.com/article/202612120810462974"
+        }
+      ],
+      "checked": "2026-12-15"
     },
     {
       "id": "2026-12-25-seoul-concert",
@@ -113,15 +141,24 @@
       "id": "2027-02-20-daejeon-concert",
       "start": "2027-02-20",
       "end": "2027-02-21",
-      "time": "",
+      "time": "2/20 오후 5시 · 2/21 오후 3시",
       "type": "콘서트",
       "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 대전",
-      "place": "공연장 발표 전",
+      "place": "충남대학교 정심화홀",
       "note": "",
-      "status": "확인 중",
+      "status": "확정",
       "concertId": "daejeon",
-      "sources": [{ "label": "뉴스클레임 보도", "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082610" }],
-      "checked": "2026-12-01"
+      "sources": [
+        {
+          "label": "티켓링크 공연 공지",
+          "url": "https://www.ticketlink.co.kr/help/notice/66786"
+        },
+        {
+          "label": "뉴스클레임 보도",
+          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082610"
+        }
+      ],
+      "checked": "2026-12-15"
     },
     {
       "id": "2027-03-06-busan-concert",
