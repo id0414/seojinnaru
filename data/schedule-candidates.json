@@ -37,13 +37,13 @@
     },
     {
       "found": "2026-12-10",
-      "start": "",
+      "start": "2026-12-26",
       "end": "",
       "time": "",
       "type": "방송",
-      "title": "KBS2 〈2026 KBS 연예대상〉 축하 무대 (방송일 미정)",
-      "place": "",
-      "evidence": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다 (스타데일리뉴스 등 4건, 12월 9~10일)",
+      "title": "KBS2 〈2026 KBS 연예대상〉 축하 무대",
+      "place": "여의도 KBS홀",
+      "evidence": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다 (스타데일리뉴스 등 4건, 12월 9~10일) / 12월 15일 추가: 'KBS 연예대상, 방청 티켓 오픈…성리·박서진 등 축하 무대'(비즈엔터, 2026-12-15). 날짜·장소(12월 26일 KBS홀)는 스포츠경향 영문판 검색 결과에서 확인 — 원문 대조 필요",
       "sources": [
         {
           "label": "비즈엔터",
@@ -52,6 +52,14 @@
         {
           "label": "스타데일리뉴스",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5"
+        },
+        {
+          "label": "비즈엔터 (방청 티켓 오픈)",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84STR4RUlxWmhYQlc4Qnhzb05PNnNwSUtiMS1qSEFtTXo4dWprUVkwcVBiRDdJbU1TVXNvcHJrcGNXSExfTGc5RG1lRUtHTUlKQXFXQW9n?oc=5"
+        },
+        {
+          "label": "스포츠경향 (영문)",
+          "url": "https://sports.khan.co.kr/en/article/202612101143007"
         }
       ],
       "confidence": "보통"
@@ -69,6 +77,23 @@
         {
           "label": "구글 뉴스 기사",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQ1U0U25zampTMmpiNUFnbGFiUWNqNTktYTFvbTRFVWZyMmd4MUpSbmtpRC1wbEVZUDlucDN6MTF2Ujg4aHpha1Q1TUlCbXA4U3VKT1EtMXM4amxWVkHSAWNBVV95cUxNZmt3dEFRNWdrSnE1MzlNQXduSVVTN1YyUnhQWkVsbmE3STljQU5fTGxZSUNZUlNfaUdod19qZ2htZDNNNy0teGNFc1ltalRrQXd6c1pvS1BNOUt2c1MwRUtaVzQ?oc=5"
+        }
+      ],
+      "confidence": "낮음"
+    },
+    {
+      "found": "2026-12-15",
+      "start": "",
+      "end": "",
+      "time": "",
+      "type": "티켓 오픈",
+      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 대전 공연 티켓 오픈 (날짜 미확인)",
+      "place": "",
+      "evidence": "🎫대전티켓오픈안내 #박서진전국투어콘서트 #박서진 (유니큐YooniQ 쇼츠, 2026-12-14) — 오픈 날짜·예매처는 제목에 없음",
+      "sources": [
+        {
+          "label": "유니큐YooniQ",
+          "url": "https://www.youtube.com/shorts/b7FGOt8FUHg"
         }
       ],
       "confidence": "낮음"
