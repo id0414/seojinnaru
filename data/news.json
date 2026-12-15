@@ -1,86 +1,62 @@
 {
   "clusters": [
     {
-      "id": "kbs연예대상인순이성시경박서진축하무대-2026-12-09",
-      "title": "〈2026 KBS 연예대상〉 40주년 축하 무대에 박서진 출연… 방청 신청 시작",
-      "customTitle": true,
-      "outlet": "bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
-      "published": "2026-12-09T23:01:36.000Z",
-      "latest": "2026-12-14T23:12:41.000Z",
-      "needsReview": false,
-      "articles": [
-        {
-          "title": "KBS 연예대상, 방청 티켓 오픈…성리·박서진 등 축하 무대",
-          "outlet": "비즈엔터",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84STR4RUlxWmhYQlc4Qnhzb05PNnNwSUtiMS1qSEFtTXo4dWprUVkwcVBiRDdJbU1TVXNvcHJrcGNXSExfTGc5RG1lRUtHTUlKQXFXQW9n?oc=5",
-          "published": "2026-12-14T23:12:41.000Z"
-        },
-        {
-          "title": "'KBS연예대상' 40주년 축하무대... 인순이·성시경·박서진·딘딘·리센느",
-          "outlet": "KBS연예",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUkZmQnptc2JHS1d0SWdFRHYxU2hvaXBHU0R1QUlGSndmUjBuM3RNd3pydkpCNTBzNnQ3MVRWTC1YN09rZHlLamFuZ3o4NnM0YUNmc2p4RHl0cDZ6Q3c?oc=5",
-          "published": "2026-12-11T15:00:00.000Z"
-        },
-        {
-          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
-          "outlet": "브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
-          "published": "2026-12-10T07:07:00.000Z"
-        },
-        {
-          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
-          "outlet": "스포츠경향",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Y9IBY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Yw?oc=5",
-          "published": "2026-12-10T02:42:00.000Z"
-        },
-        {
-          "title": "‘2026 KBS 연예대상’ 인순이·성시경·박서진·딘딘·리센느, 40주년 축하 무대 오른다!",
-          "outlet": "시사투데이",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KX3g0ZklsTnVfcG52U1U2RE1VOVN6NnZISTZuaDctbU1zbzNpdkhMSFh3b3E2UFJYNGZlQlR2T19aMFBFQTRhSDJ5NzdlU0wzM0oxbldOV3VCLUE10gFXQVVfeXFMTVZvdUY4alJBV2luRnVNM1pNMXc3NUhqZW9YVTVPemRaVFh3TzJBSWNrX3J0bE8teTNKel96MS1EN0dJQnpRcS1iNDVJeUc0MVZ3cDJsNmtv?oc=5",
-          "published": "2026-12-10T00:36:51.000Z"
-        },
-        {
-          "title": "성리·박서진·성시경·리센느 ‘2026 KBS 연예대상’ 축하 무대",
-          "outlet": "비즈엔터",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fcmw0Nnd2N3c4OUYxQm1yNllOWFZiWHVNQ1VxV0k2NmdBdXRBSTR5RUFsX3ZmNVhwQ2V4WWFOOTRSckRIc2VMQVVrcG9RaThJSHBUUDF3?oc=5",
-          "published": "2026-12-10T00:10:42.000Z"
-        },
-        {
-          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
-          "outlet": "스타데일리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5",
-          "published": "2026-12-09T23:15:25.000Z"
-        },
-        {
-          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 축하 무대",
-          "outlet": "뉴스엔",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80bC1POUg4ak5SVktxSG44UzdwTHR1S0xWdkxnSnpxTS15MVpVOTlWdHJWaUN2eV9FQmhBS2JrOGVqOVpmM2hSdEtfd2VhS0QydUtBZmpwVWpZYmVCNVFLcDNuWERkbVh3?oc=5",
-          "published": "2026-12-09T23:14:42.000Z"
-        },
-        {
-          "title": "KBS연예대상, 인순이·성시경·박서진 축하 무대",
-          "outlet": "bnt뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
-          "published": "2026-12-09T23:01:36.000Z"
-        }
-      ]
-    },
-    {
       "id": "박서진장구내려놓고희망전도사로mbn희망꽃이핍니다통해따뜻한소통-2026-12-09",
       "title": "MBN 〈희망꽃이 핍니다〉 박서진, 이유리와 위기가정 아동 후원 특집 방송 진행",
       "customTitle": true,
       "outlet": "제민일보",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhdzl0UENWandpcnNqM2JrWDZUaG5hVjN2RkpVLXZjR3NoWjVCR3V1bTlIeWxwQmhoTWgyc3Z2YVVLMmp1dkRJQkNvVFVDT08yd1QtaXpQUVJDYldLWEh1WllfSE9ydw?oc=5",
       "published": "2026-12-09T09:13:17.000Z",
-      "latest": "2026-12-14T13:17:59.000Z",
+      "latest": "2026-12-15T05:30:00.000Z",
       "needsReview": false,
       "articles": [
+        {
+          "title": "박서진 “받은 도움 돌려드리고 파”…아픈 아이들 위한 따뜻한 손길 (‘희망꽃’)",
+          "outlet": "일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81R1V1NXFmM0xXRkxwLW9sTFN4Unlpb2x4OGZxLURibGt6RmlrNWkwUnA4azlmQnI5ZVdGamIzLWxrRmQyUEwzeUxZRkZBMHFvOVpmRk9PRlc5cWs?oc=5",
+          "published": "2026-12-15T05:30:00.000Z"
+        },
+        {
+          "title": "‘희망꽃이 핍니다’ 박서진, 아픈 아이들에 따뜻한 위로",
+          "outlet": "뉴스인사이드",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wY211UmpYVHpOcWh4V1pEbmdzSGJpVG1oZjJnOEJwVFV0WUYwdnZoVWtMLVJteHpMOXJyWDk5VmdXTDZ3UmNjV282ektIMnR3TUVZYVJxTlpNejZvRU1KV3VUZUhiTW9mRWFxcDRn?oc=5",
+          "published": "2026-12-15T04:49:53.000Z"
+        },
+        {
+          "title": "박서진, 어린 시절 받은 도움 나눔으로...팬클럽 닻별과 도움의 손길 ('희망꽃이 핍니다')",
+          "outlet": "뉴스컬처",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tYm9WUUdlM2k5N1JWZVBIa1ZoTm9hTGh0ZnNKUDVUc29vUUtrci1EQ0FaZlliWi1vbWZPSXRXdWpUVnBPdVE5SWp0Rmowa3oyQXNaQ0xibGZMX2Rid3hiSGM1NjlXZw?oc=5",
+          "published": "2026-12-15T02:07:29.000Z"
+        },
+        {
+          "title": "‘박서진의 희망꽃이 핍니다’ 박서진, 눈물의 공감",
+          "outlet": "비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jTlMtbXc5WjJWMTZaTTlKTFRBcUNNQVVrNGk2ME9GblBPV2JHWFBRaXR0LVV3S0N5RS1ZaVNuMzJ0THlUUmJoTl9JSV90U0lrVDM5Zkln?oc=5",
+          "published": "2026-12-15T01:45:56.000Z"
+        },
+        {
+          "title": "박서진, 아픈 아이 사연에 결국 눈물…母치료 당시 회상 (희망꽃)",
+          "outlet": "스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BbUp6TWtIZ3RrbGRVNkVuWnh3WGdtaThvVGZ4QmIyTXVCa0c2R1hBX2oxMmxfcGNXb3hIOXpBR19uUlBCTUlNalFST2ZRVWdGbUJnNjFmc1k5bTlydzlvS18wVGNiMkVKOGpSX3Rn?oc=5",
+          "published": "2026-12-15T01:41:55.000Z"
+        },
+        {
+          "title": "이러니 안반할 수가! 박서진, 나눔·노래로 안방 울렸다",
+          "outlet": "뉴스버즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Fdl83alQ5WVp5dGpGcmRfTGk2LUdtSTV1cWR6cFlTR2hMVDBGRmxvdzVncmN5NnhaNWFNQ29jOXpaTkNaSzdQM0x4TS1TeFBKZjdqWnJuS04zY2hrRHN0eWtaVkFPQ2hhZFUzZw?oc=5",
+          "published": "2026-12-15T01:38:09.000Z"
+        },
         {
           "title": "급식비 후원받던 박서진, 위기가정 아동 지원 나서",
           "outlet": "제주교통복지신문",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mYVdwLTFRb3h6Wmc1azFoRkpDTUdJb3JBbEZNUzluMGRnZEV2b1JOQ29jT3BKdjNkYlVRUldTazhqY0RYOEpHcDhPNGg1dkdUdl9hbzc3VEtIY0o5OTBXeQ?oc=5",
           "published": "2026-12-14T13:17:59.000Z"
+        },
+        {
+          "title": "박서진, 쉼 없이 달려온 2026년…‘닻별’과 함께 피운 따뜻한 ‘희망꽃’",
+          "outlet": "스포츠서울",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oYUpZZFl6RTJHbnFqZ211Rm1aZlVDLXY1YnJkNTIwd1hkaGltLTlraWphcTZ5WVg3NUNJSWZYR3NIN3VLOUsxcF9QV0pBWEk0T1hWLUJOSW4?oc=5",
+          "published": "2026-12-13T23:10:00.000Z"
         },
         {
           "title": "세밑 온정 나누는 박서진, “받은 사랑 돌려드릴 차례”…MBN 2부작 ‘희망꽃이 핍니다’",
@@ -153,6 +129,72 @@
           "outlet": "제민일보",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhdzl0UENWandpcnNqM2JrWDZUaG5hVjN2RkpVLXZjR3NoWjVCR3V1bTlIeWxwQmhoTWgyc3Z2YVVLMmp1dkRJQkNvVFVDT08yd1QtaXpQUVJDYldLWEh1WllfSE9ydw?oc=5",
           "published": "2026-12-09T09:13:17.000Z"
+        }
+      ]
+    },
+    {
+      "id": "kbs연예대상인순이성시경박서진축하무대-2026-12-09",
+      "title": "〈2026 KBS 연예대상〉 40주년 축하 무대에 박서진 출연… 방청 신청 시작",
+      "customTitle": true,
+      "outlet": "bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
+      "published": "2026-12-09T23:01:36.000Z",
+      "latest": "2026-12-14T23:12:41.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "KBS 연예대상, 방청 티켓 오픈…성리·박서진 등 축하 무대",
+          "outlet": "비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84STR4RUlxWmhYQlc4Qnhzb05PNnNwSUtiMS1qSEFtTXo4dWprUVkwcVBiRDdJbU1TVXNvcHJrcGNXSExfTGc5RG1lRUtHTUlKQXFXQW9n?oc=5",
+          "published": "2026-12-14T23:12:41.000Z"
+        },
+        {
+          "title": "'KBS연예대상' 40주년 축하무대... 인순이·성시경·박서진·딘딘·리센느",
+          "outlet": "KBS연예",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUkZmQnptc2JHS1d0SWdFRHYxU2hvaXBHU0R1QUlGSndmUjBuM3RNd3pydkpCNTBzNnQ3MVRWTC1YN09rZHlLamFuZ3o4NnM0YUNmc2p4RHl0cDZ6Q3c?oc=5",
+          "published": "2026-12-11T15:00:00.000Z"
+        },
+        {
+          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
+          "outlet": "브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
+          "published": "2026-12-10T07:07:00.000Z"
+        },
+        {
+          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
+          "outlet": "스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Y9IBY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Yw?oc=5",
+          "published": "2026-12-10T02:42:00.000Z"
+        },
+        {
+          "title": "‘2026 KBS 연예대상’ 인순이·성시경·박서진·딘딘·리센느, 40주년 축하 무대 오른다!",
+          "outlet": "시사투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KX3g0ZklsTnVfcG52U1U2RE1VOVN6NnZISTZuaDctbU1zbzNpdkhMSFh3b3E2UFJYNGZlQlR2T19aMFBFQTRhSDJ5NzdlU0wzM0oxbldOV3VCLUE10gFXQVVfeXFMTVZvdUY4alJBV2luRnVNM1pNMXc3NUhqZW9YVTVPemRaVFh3TzJBSWNrX3J0bE8teTNKel96MS1EN0dJQnpRcS1iNDVJeUc0MVZ3cDJsNmtv?oc=5",
+          "published": "2026-12-10T00:36:51.000Z"
+        },
+        {
+          "title": "성리·박서진·성시경·리센느 ‘2026 KBS 연예대상’ 축하 무대",
+          "outlet": "비즈엔터",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fcmw0Nnd2N3c4OUYxQm1yNllOWFZiWHVNQ1VxV0k2NmdBdXRBSTR5RUFsX3ZmNVhwQ2V4WWFOOTRSckRIc2VMQVVrcG9RaThJSHBUUDF3?oc=5",
+          "published": "2026-12-10T00:10:42.000Z"
+        },
+        {
+          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
+          "outlet": "스타데일리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5",
+          "published": "2026-12-09T23:15:25.000Z"
+        },
+        {
+          "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 축하 무대",
+          "outlet": "뉴스엔",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80bC1POUg4ak5SVktxSG44UzdwTHR1S0xWdkxnSnpxTS15MVpVOTlWdHJWaUN2eV9FQmhBS2JrOGVqOVpmM2hSdEtfd2VhS0QydUtBZmpwVWpZYmVCNVFLcDNuWERkbVh3?oc=5",
+          "published": "2026-12-09T23:14:42.000Z"
+        },
+        {
+          "title": "KBS연예대상, 인순이·성시경·박서진 축하 무대",
+          "outlet": "bnt뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
+          "published": "2026-12-09T23:01:36.000Z"
         }
       ]
     },
@@ -441,24 +483,6 @@
           "outlet": "bnt뉴스",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16bEwyaWRFNklycGxzOGJjVlE3U2pMTlVGUUtDTDFxVWdveE1ERF9SUzVjcEtMUTJqYWljbU53cFRlaVU3TkhNOHQ2alZEc1VOYlktV3pYQzV6TEFuZjJUNENVanA?oc=5",
           "published": "2026-12-10T22:46:39.000Z"
-        }
-      ]
-    },
-    {
-      "id": "박서진쉼없이달려온2026년닻별과함께피운따뜻한희망꽃-2026-12-13",
-      "title": "박서진, 쉼 없이 달려온 2026년…‘닻별’과 함께 피운 따뜻한 ‘희망꽃’",
-      "customTitle": false,
-      "outlet": "스포츠서울",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oYUpZZFl6RTJHbnFqZ211Rm1aZlVDLXY1YnJkNTIwd1hkaGltLTlraWphcTZ5WVg3NUNJSWZYR3NIN3VLOUsxcF9QV0pBWEk0T1hWLUJOSW4?oc=5",
-      "published": "2026-12-13T23:10:00.000Z",
-      "latest": "2026-12-13T23:10:00.000Z",
-      "needsReview": false,
-      "articles": [
-        {
-          "title": "박서진, 쉼 없이 달려온 2026년…‘닻별’과 함께 피운 따뜻한 ‘희망꽃’",
-          "outlet": "스포츠서울",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oYUpZZFl6RTJHbnFqZ211Rm1aZlVDLXY1YnJkNTIwd1hkaGltLTlraWphcTZ5WVg3NUNJSWZYR3NIN3VLOUsxcF9QV0pBWEk0T1hWLUJOSW4?oc=5",
-          "published": "2026-12-13T23:10:00.000Z"
         }
       ]
     },
