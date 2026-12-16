@@ -20,30 +20,38 @@
     },
     {
       "found": "2026-12-09",
-      "start": "",
+      "start": "2026-12-21",
       "end": "",
-      "time": "",
+      "time": "밤 10:20",
       "type": "방송",
-      "title": "MBN 〈더 펀치〉 ‘희망꽃이 핍니다’ 출연 (방송일 미정)",
+      "title": "MBN 〈박서진의 희망꽃이 핍니다〉 2부",
       "place": "MBN",
-      "evidence": "박서진💛올겨울 희망 배달부로 변신! ✨닻별과 함께 피우는 희망꽃🌸 #박서진 #더펀치 #희망꽃이핍니다 #본방사수 #mbn (유니큐YooniQ, 2026-12-08) 외 1건 — 본방사수 언급, 방송일·시간은 영상 제목에 없음",
+      "evidence": "박서진💛올겨울 희망 배달부로 변신! ✨닻별과 함께 피우는 희망꽃🌸 #박서진 #더펀치 #희망꽃이핍니다 #본방사수 #mbn (유니큐YooniQ, 2026-12-08) 외 1건 — 본방사수 언급, 방송일·시간은 영상 제목에 없음 / 12월 15일 bnt뉴스·뉴스엔 보도: 1부는 12월 14일 방송됐고 2부는 12월 21일 밤 10시 20분 방송 예정.",
       "sources": [
         {
           "label": "유니큐YooniQ",
           "url": "https://www.youtube.com/shorts/daYaE9GVe3M"
+        },
+        {
+          "label": "bnt뉴스",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612150163"
+        },
+        {
+          "label": "뉴스엔",
+          "url": "https://rss.newsen.com/news_view.php?code=999999&uid=202612151545352410"
         }
       ],
-      "confidence": "낮음"
+      "confidence": "높음"
     },
     {
       "found": "2026-12-10",
       "start": "2026-12-26",
       "end": "",
-      "time": "",
+      "time": "밤 9:20 (생방송 시작)",
       "type": "방송",
       "title": "KBS2 〈2026 KBS 연예대상〉 축하 무대",
       "place": "여의도 KBS홀",
-      "evidence": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다 (스타데일리뉴스 등 4건, 12월 9~10일) / 12월 15일 추가: 'KBS 연예대상, 방청 티켓 오픈…성리·박서진 등 축하 무대'(비즈엔터, 2026-12-15). 날짜·장소(12월 26일 KBS홀)는 스포츠경향 영문판 검색 결과에서 확인 — 원문 대조 필요",
+      "evidence": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다 (스타데일리뉴스 등 4건, 12월 9~10일) / 12월 15일 추가: 'KBS 연예대상, 방청 티켓 오픈…성리·박서진 등 축하 무대'(비즈엔터, 2026-12-15). 날짜·장소(12월 26일 KBS홀)는 스포츠경향 영문판 검색 결과에서 확인 — 원문 대조 필요 / 12월 14일 한국가요예술방송원·싱글리스트·뉴스1 보도에서 26일 여의도 KBS홀, 밤 9시 20분 생중계 및 축하공연 참여 확인. 개별 무대 시간은 미정.",
       "sources": [
         {
           "label": "비즈엔터",
@@ -60,43 +68,50 @@
         {
           "label": "스포츠경향 (영문)",
           "url": "https://sports.khan.co.kr/en/article/202612101143007"
-        }
-      ],
-      "confidence": "보통"
-    },
-    {
-      "found": "2026-12-11",
-      "start": "",
-      "end": "",
-      "time": "",
-      "type": "방송",
-      "title": "KBS2 〈살림하는 남자들 시즌2〉 박서진 ABU 송 페스티벌 장구 분실 편 (방송일 미정)",
-      "place": "KBS2",
-      "evidence": "'살림남' 박서진, 스리랑카 공연 앞 명품 장구 실종사건 외 기사 6건 (12월 10~11일) — 다음 회 예고로 보이나 방송일·회차는 제목에 없음",
-      "sources": [
+        },
         {
-          "label": "구글 뉴스 기사",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQ1U0U25zampTMmpiNUFnbGFiUWNqNTktYTFvbTRFVWZyMmd4MUpSbmtpRC1wbEVZUDlucDN6MTF2Ujg4aHpha1Q1TUlCbXA4U3VKT1EtMXM4amxWVkHSAWNBVV95cUxNZmt3dEFRNWdrSnE1MzlNQXduSVVTN1YyUnhQWkVsbmE3STljQU5fTGxZSUNZUlNfaUdod19qZ2htZDNNNy0teGNFc1ltalRrQXd6c1pvS1BNOUt2c1MwRUtaVzQ?oc=5"
+          "label": "한국가요예술방송원",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Pa2xiVmc1R0tGYmVoT2FjeDgwVDlnMzJSZVZXUi1WX2ZWUzQ0N1Exb1FtQldRUUdWZG9rbHhkRmlQc3REZ1B1NWZITFBFZHJrNXRjNmhFMVRmckcwNEIxUHNHcw?oc=5"
+        },
+        {
+          "label": "싱글리스트",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=789631"
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://www.fnnews.com/news/202612141119596594"
         }
       ],
-      "confidence": "낮음"
+      "confidence": "높음"
     },
     {
       "found": "2026-12-15",
-      "start": "",
+      "start": "2026-12-17",
       "end": "",
-      "time": "",
+      "time": "오후 7:00",
       "type": "티켓 오픈",
-      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 대전 공연 티켓 오픈 (날짜 미확인)",
-      "place": "",
-      "evidence": "🎫대전티켓오픈안내 #박서진전국투어콘서트 #박서진 (유니큐YooniQ 쇼츠, 2026-12-14) — 오픈 날짜·예매처는 제목에 없음",
+      "title": "전국투어 〈MY NAME IS SEOJIN:갓〉 대전 공연 티켓 오픈",
+      "place": "티켓링크",
+      "evidence": "🎫대전티켓오픈안내 #박서진전국투어콘서트 #박서진 (유니큐YooniQ 쇼츠, 2026-12-14) — 오픈 날짜·예매처는 제목에 없음 / 티켓링크 공식 공연 공지 확인, 예매 일정 안내 사이트 비즈당·티켓타임에서 12월 17일 오후 7시로 일치. 공식 공지의 오픈 일시 표시를 운영자 재확인 필요.",
       "sources": [
         {
           "label": "유니큐YooniQ",
           "url": "https://www.youtube.com/shorts/b7FGOt8FUHg"
+        },
+        {
+          "label": "티켓링크 공식 공지",
+          "url": "https://www.ticketlink.co.kr/help/notice/66786"
+        },
+        {
+          "label": "비즈당",
+          "url": "https://bizdang.com/%ED%8B%B0%EC%BC%93%ED%8C%85/4dde1e59f8"
+        },
+        {
+          "label": "티켓타임",
+          "url": "https://www.tickettime.co.kr/calendar"
         }
       ],
-      "confidence": "낮음"
+      "confidence": "보통"
     }
   ]
 }
