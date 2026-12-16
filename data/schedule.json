@@ -96,6 +96,23 @@
       "checked": "2026-12-15"
     },
     {
+      "id": "2026-12-21-mbn-hope-flowers-2",
+      "start": "2026-12-21",
+      "time": "밤 10:20",
+      "type": "방송",
+      "title": "MBN 〈박서진의 희망꽃이 핍니다〉 2부",
+      "place": "MBN",
+      "note": "박서진·이유리 공동 진행",
+      "status": "확정",
+      "sources": [
+        {
+          "label": "MBN 방송 안내",
+          "url": "https://star.mbn.co.kr/all/12230593"
+        }
+      ],
+      "checked": "2026-12-16"
+    },
+    {
       "id": "2026-12-25-seoul-concert",
       "start": "2026-12-25",
       "end": "2026-12-26",
@@ -108,6 +125,27 @@
       "concertId": "seoul",
       "sources": [{ "label": "티켓링크", "url": "https://www.ticketlink.co.kr/product/66697" }],
       "checked": "2026-12-01"
+    },
+    {
+      "id": "2026-12-26-kbs-entertainment-awards",
+      "start": "2026-12-26",
+      "time": "밤 9:20",
+      "type": "방송",
+      "title": "KBS2 〈2026 KBS 연예대상〉",
+      "place": "여의도 KBS홀",
+      "note": "박서진 축하 무대 · 밤 9:20은 방송 시작 시각(개별 무대 시각 미공개) · 방청 신청 12/20 밤 11:59 마감",
+      "status": "확정",
+      "sources": [
+        {
+          "label": "KBS 연예대상 공식 페이지",
+          "url": "https://program.kbs.co.kr/2tv/enter/2026kbsentawards/pc/index.html"
+        },
+        {
+          "label": "방송·방청 일정 안내",
+          "url": "https://www.nocutnews.co.kr/news/6621686"
+        }
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "2027-01-09-jeonju-concert",
