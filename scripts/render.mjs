@@ -8,6 +8,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { FDocument, FNode } from './ssr-dom.mjs';
+import { renderRss } from './rss.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const p = (f) => ROOT + f;
@@ -123,6 +124,7 @@ export async function renderIndex() {
   const count = (id, re) => (filled[id].match(re) || []).length;
   const summary = `일정 ${count('sch-list', /class="row-btn sch-row/g)}, 기사 ${count('news-list', /class="row-btn news-btn/g)}, `
     + `영상 ${count('vid-list', /class="vid"/g)}, 투표 ${count('vote-list', /class="vote-card"/g)}`;
+  await renderRss();
   if (after === before) return { changed: false, summary };
   await writeFile(p('index.html'), after);
   return { changed: true, summary };

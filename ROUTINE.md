@@ -106,8 +106,10 @@ node scripts/update.mjs --rebuild
 ```
 node scripts/render.mjs
 node --test
+
 ```
 
+- `render.mjs`는 RSS 파일(`rss.xml`)도 갱신한다.
 - `render.mjs`는 바뀐 자료로 `index.html`의 첫 화면을 미리 채운다. 방문자가 처음부터 채워진 화면을 보고(화면 흔들림 없음), 네이버·구글도 내용을 읽는다.
 - `index.html`에서 이 스크립트가 채우는 칸 말고 다른 곳은 손으로 고치지 않는다.
 - 실패하면 `index.html`을 그대로 두고 보고에 적는다. 자료 커밋은 그대로 한다(브라우저가 자료를 받아 다시 그리므로 사이트는 정상).
@@ -119,7 +121,7 @@ node --test
 바뀐 파일이 있으면 커밋해서 `main`에 올린다.
 
 ```
-git add data/ config/news-overrides.json index.html
+git add data/ config/news-overrides.json index.html rss.xml
 git commit -m "매일 업데이트 YYYY-MM-DD"
 git push origin HEAD:main
 ```
