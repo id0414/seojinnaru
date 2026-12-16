@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박서진 공연 직캠 모아보기 · 서진나루</title>
+<meta name="description" content="박서진의 지난 행사와 공연 영상을 날짜와 행사별로 모아보세요. 일반 영상과 쇼츠를 함께 확인할 수 있습니다.">
+<link rel="canonical" href="https://jinnaru.com/performances/">
+<meta property="og:title" content="박서진 공연 직캠 · 서진나루">
+<meta property="og:url" content="https://jinnaru.com/performances/">
+<meta property="og:image" content="https://jinnaru.com/assets/og.png">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700;900&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/performances.css">
+<script src="/assets/performances.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap top-in archive-top">
+  <a class="brand" href="/" aria-label="서진나루 홈">
+    <img src="/assets/icon.svg" width="40" height="40" alt="">
+    <span><span class="brand-name">서진나루</span><span class="brand-sub">박서진 소식을 한곳에 · 비공식 팬 사이트</span></span>
+  </a>
+  <div class="archive-nav"><a class="btn" href="/">⌂ 홈으로</a><span>공연 직캠</span></div>
+</div></header>
+<main class="wrap archive-main" id="main">
+  <section id="event-list">
+    <h1>공연 직캠</h1>
+    <div class="archive-filters">
+      <label><span>연도</span><select id="year" aria-label="연도"></select></label>
+      <label><span>월</span><select id="month" aria-label="월"><option value="">전체 월</option></select></label>
+    </div>
+    <div id="events" aria-live="polite"><p class="empty">공연 목록을 불러오는 중입니다.</p></div>
+  </section>
+  <section id="event-detail" hidden>
+    <button class="btn-line back-btn" id="back" type="button">‹ 공연 목록으로</button>
+    <div class="archive-event-head"><p id="date"></p><h1 id="event-title" tabindex="-1"></h1><p id="event-info"></p></div>
+    <div class="chips" id="filters" role="group" aria-label="영상 유형">
+      <button class="chip" data-type="all" aria-pressed="true">전체</button>
+      <button class="chip" data-type="normal" aria-pressed="false">일반 영상</button>
+      <button class="chip" data-type="short" aria-pressed="false">쇼츠</button>
+    </div>
+    <div class="video-grid" id="clips" aria-live="polite"></div>
+    <button class="btn-line archive-more" id="more" hidden>영상 더 보기</button>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">서진나루는 팬이 운영하는 비공식 사이트입니다. 영상은 유튜브 원본으로 재생합니다.</div></footer>
+<dialog id="dlg" class="is-video" aria-labelledby="dlg-title"><div class="dlg-head"><div><p id="dlg-kicker" class="dlg-kicker"></p><h2 id="dlg-title"></h2></div><button class="dlg-close" id="close" type="button" aria-label="닫기">×</button></div><div id="dlg-body"></div></dialog>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"e676f53b8b644bc4986461c24255f372"}'></script>
+</body>
+</html>

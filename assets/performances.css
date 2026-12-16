@@ -1,0 +1,35 @@
+/* 공연 직캠: 기존 노랑·남색 테마를 그대로 쓴다. */
+[hidden] { display: none !important; }
+.archive-top { max-width: 880px; }
+.archive-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex: 1 1 100%; padding: 6px 0; border-top: 1px solid var(--yellow-line); }
+.archive-nav span { font-size: 19px; font-weight: 900; color: var(--navy); }
+.archive-nav .btn { min-height: 44px; padding: 0 16px; }
+.archive-main { max-width: 880px; padding-top: 22px; padding-bottom: 48px; min-height: 60vh; }
+.archive-main h1 { margin: 0 0 14px; font-size: 27px; line-height: 1.3; color: var(--navy); }
+.archive-filters { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+.archive-filters label { display: flex; flex-direction: column; gap: 3px; min-width: 0; font-size: 15px; color: var(--muted); }
+.archive-filters select { min-height: 46px; padding: 7px 11px; background: white; border: 1px solid var(--line); border-radius: 10px; color: var(--navy); font: inherit; font-size: 18px; font-weight: 700; width: 100%; }
+.archive-month { margin-top: 18px; margin-bottom: 8px; }
+.archive-row { grid-template-columns: 63px minmax(0,1fr) auto; padding: 13px; gap: 10px; min-height: 100px; }
+.archive-row .sch-title { overflow-wrap: anywhere; }
+.archive-count { font-size: 15px; font-weight: 700; color: var(--navy); }
+.archive-arrow { color: var(--navy); font-size: 25px; }
+.back-btn { margin-bottom: 14px; padding: 0 15px; min-height: 44px; }
+.archive-event-head { padding: 16px; border-radius: 14px; background: var(--navy); color: white; margin-bottom: 14px; }
+.archive-event-head h1 { margin: 6px 0; color: white; font-size: 24px; overflow-wrap: anywhere; }
+.archive-event-head #date { color: var(--yellow); font-weight: 700; }
+.archive-event-head #event-info { font-size: 16px; }
+#filters { margin-bottom: 14px; }
+.archive-main .vid { padding: 0; text-align: left; cursor: pointer; min-width: 0; width: 100%; }
+.archive-main .vid-title { overflow-wrap: anywhere; font-size: 17px; }
+.archive-main .vid-thumb { display: block; width: 100%; }
+.archive-main .vid-thumb::after { content: '▶'; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); color: white; background: #14335cdd; border-radius: 50%; width: 46px; height: 46px; display: grid; place-items: center; pointer-events: none; }
+.archive-more { display: flex; margin: 16px auto 0; }
+#dlg .dlg-close { font-size: 26px; }
+@media (max-width: 640px) {
+  .archive-top { padding-bottom: 5px; }
+  .archive-main { padding-top: 18px; }
+  .archive-main .video-grid { grid-template-columns: 1fr; }
+  .archive-main .vid-title { font-size: 18px; }
+  .archive-main .vid-body { padding: 11px 13px; }
+}
