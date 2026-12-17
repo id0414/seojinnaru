@@ -137,6 +137,31 @@
         }
       ],
       "confidence": "높음"
+    },
+    {
+      "found": "2026-12-17",
+      "start": "2026-12-19",
+      "end": "",
+      "time": "밤 10:35",
+      "type": "방송",
+      "title": "KBS2 〈살림하는 남자들 시즌2〉 487회",
+      "place": "KBS2",
+      "evidence": "12월 17일 bnt뉴스·조선비즈 보도에서 12월 19일 487회 박서진 스튜디오 출연 확인. 같은 날 소셜밸류·메가경제 보도에서 밤 10시 35분 편성 및 박서진 출연 확인.",
+      "sources": [
+        {
+          "label": "bnt뉴스",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612170048"
+        },
+        {
+          "label": "소셜밸류",
+          "url": "https://socialvalue.kr/news/view/1065569354506236"
+        },
+        {
+          "label": "메가경제",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065568514384348"
+        }
+      ],
+      "confidence": "높음"
     }
   ]
 }
