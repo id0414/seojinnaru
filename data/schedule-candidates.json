@@ -112,6 +112,31 @@
         }
       ],
       "confidence": "보통"
+    },
+    {
+      "found": "2026-12-17",
+      "start": "2026-12-17",
+      "end": "",
+      "time": "오후 8:00",
+      "type": "방송",
+      "title": "MBC ON 〈2026 트롯챔피언 어워즈〉 (99회)",
+      "place": "MBC ON",
+      "evidence": "싱글리스트 12월 17일 방송 안내에 박서진 출연 및 오후 8시 편성이 명시됨. MBC플러스 트롯869 공식 예고와 유니큐YooniQ 영상 제목에서도 같은 방송일과 시간 확인.",
+      "sources": [
+        {
+          "label": "싱글리스트",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=790461"
+        },
+        {
+          "label": "트롯869 공식 예고",
+          "url": "https://www.youtube.com/watch?v=jU7Y3uzcVp0"
+        },
+        {
+          "label": "유니큐YooniQ",
+          "url": "https://www.youtube.com/shorts/8HAGEpMTSYg"
+        }
+      ],
+      "confidence": "높음"
     }
   ]
 }
