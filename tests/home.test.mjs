@@ -35,3 +35,10 @@ test('요약 홈: 브라우저에서 없는 전체 목록을 만지지 않고 �
   assert.equal(doc.getElementById('vid-list').children.length,2);
   assert.equal(doc.getElementById('performance-preview').children.length,2);
 });
+
+test('요약 홈: 진행 중인 투표가 다음 일정보다 먼저 표시된다', async () => {
+  const html = await read('index.html');
+  const vote = locate(html, 'vote');
+  const schedule = locate(html, 'schedule');
+  assert.ok(vote.openStart < schedule.openStart);
+});
