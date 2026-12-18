@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
-import { SECTION_PAGES, makeSectionPage, makeSitemap } from '../scripts/sections.mjs';
+import { SECTION_PAGES, makeSectionPage, makeSitemap, makeSectionHeader } from '../scripts/sections.mjs';
 import { locate, renderPage, fillHtml } from '../scripts/render.mjs';
 import { FDocument, FNode } from '../scripts/ssr-dom.mjs';
 
@@ -53,5 +53,14 @@ test('주제별 페이지: 해당 자료를 읽고 누락된 다른 섹션 없�
     await vm.runInContext('startSection()',context);
     assert.ok(requested.every(path=>path.startsWith('/data/')));
     assert.ok(requested.length <= (p.id==='schedule'?2:1));
+  }
+});
+
+test('공연 직캠과 모든 주제별 페이지: 메뉴 구성과 현재 페이지 표시를 통일한다', async () => {
+  for (const path of [...SECTION_PAGES.map(p => p.path), 'performances']) {
+    const html = await read(path + '/index.html');
+    assert.equal(html.match(/<header class="top">[\s\S]*?<\/header>/)?.[0], makeSectionHeader(path));
+    assert.ok(html.includes('class="section-page"'));
+    assert.match(html, new RegExp('href="/' + path + '/" aria-current="page"'));
   }
 });

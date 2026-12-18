@@ -14,6 +14,12 @@ export const SECTION_PAGES = [
 const SITE = 'https://jinnaru.com/';
 const navItems = [...SECTION_PAGES, { path: 'performances', name: '공연 직캠' }];
 
+// 모든 개별 페이지에서 동일한 상단 메뉴를 쓴다.
+export function makeSectionHeader(currentPath) {
+  return '<header class="top"><div class="wrap top-in"><a class="brand" href="/" aria-label="서진나루 홈"><img src="/assets/icon.svg" width="40" height="40" alt=""><span class="brand-name">서진나루</span></a><nav class="nav" aria-label="주제별 바로가기"><a href="/">홈으로</a>' +
+    navItems.map((p) => '<a href="/' + p.path + '/"' + (p.path === currentPath ? ' aria-current="page"' : '') + '>' + p.name + '</a>').join('') + '</nav></div></header>';
+}
+
 export function makeSectionPage(home, page, locate, fullKaraoke, sectionSource = home) {
   const at = locate(sectionSource, page.id);
   let section = sectionSource.slice(at.openStart, at.closeStart + '</section>'.length);
@@ -26,8 +32,7 @@ export function makeSectionPage(home, page, locate, fullKaraoke, sectionSource =
   }
   const title = page.title + ' · 서진나루';
   const url = SITE + page.path + '/';
-  const header = '<header class="top"><div class="wrap top-in"><a class="brand" href="/" aria-label="서진나루 홈"><img src="/assets/icon.svg" width="40" height="40" alt=""><span class="brand-name">서진나루</span></a><nav class="nav" aria-label="주제별 바로가기"><a href="/">홈으로</a>' +
-    navItems.map((p) => '<a href="/' + p.path + '/"' + (p.path === page.path ? ' aria-current="page"' : '') + '>' + p.name + '</a>').join('') + '</nav></div></header>';
+  const header = makeSectionHeader(page.path);
   // 푸터와 팝업도 메인과 공유하여 통계 거부 기능과 기존 안내를 유지한다.
   const footer = home.slice(home.indexOf('<footer class="foot">')).replace(/<noscript>[\s\S]*?<\/noscript>/, '');
   return '<!doctype html>\n<html lang="ko">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
@@ -48,6 +53,13 @@ export function makeSitemap() {
 export async function renderSections(root, home, locate, fullKaraoke, sectionSource) {
   let changed = false;
   const files = SECTION_PAGES.map((page) => [join(root, page.path, 'index.html'), makeSectionPage(home, page, locate, fullKaraoke, sectionSource)]);
+  const archivePath = join(root, 'performances', 'index.html');
+  const archive = await readFile(archivePath, 'utf8');
+  const sharedStyle = home.match(/href="\/?(assets\/style\.css(?:\?v=[a-f0-9]+)?)"/)?.[1];
+  const archivePage = archive
+    .replace(/<header class="top">[\s\S]*?<\/header>/, makeSectionHeader('performances'))
+    .replace(/<body(?: class="section-page")?>/, '<body class="section-page">');
+  files.push([archivePath, sharedStyle ? archivePage.replace(/href="\/assets\/style\.css(?:\?v=[a-f0-9]+)?"/, 'href="/' + sharedStyle + '"') : archivePage]);
   files.push([join(root, 'sitemap.xml'), makeSitemap()]);
   for (const [path, content] of files) {
     if (await readFile(path, 'utf8').catch(() => '') === content) continue;
