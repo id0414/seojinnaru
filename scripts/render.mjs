@@ -6,6 +6,7 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { FDocument, FNode } from './ssr-dom.mjs';
 import { renderRss } from './rss.mjs';
@@ -127,7 +128,14 @@ export async function renderPage({ now } = {}) {
 export async function renderIndex() {
   const { filled, hidden, fullKaraoke, homeFilled } = await renderPage();
   const before = await readFile(p('index.html'), 'utf8');
-  const after = fillHtml(before, homeFilled, {});
+  // 브라우저와 CDN의 오래된 CSS/JS 캐시가 새 HTML에 섞이지 않게 파일 내용으로 버전을 만든다.
+  let after = fillHtml(before, homeFilled, {});
+  for (const asset of ['style.css', 'app.js', 'votes.js']) {
+    const version = createHash('sha256').update(await readFile(p('assets/' + asset))).digest('hex').slice(0, 12);
+    const path = 'assets/' + asset;
+    const re = new RegExp('(["])(/?' + path.replace('.', '\\.') + ')(?:\\?v=[a-f0-9]+)?(["])', 'g');
+    after = after.replace(re, (_, open, url, close) => open + url + '?v=' + version + close);
+  }
   const template = await readFile(p('scripts/section-template.html'), 'utf8');
   const inTemplate = entries => Object.fromEntries(Object.entries(entries).filter(([id]) => template.includes('id="'+id+'"')));
   const sectionSource = fillHtml(template, inTemplate(filled), inTemplate(hidden));
