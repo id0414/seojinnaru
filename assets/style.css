@@ -311,3 +311,26 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
 .section-page .nav a[aria-current="page"] { text-decoration: underline; color: var(--navy); }
 .section-page .schedule, .section-page .half { flex: auto; }
 .section-page .vote-list { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+
+/* 홈: 8개 메뉴와 핵심 소식만 표시한다. */
+.home-dashboard .main { gap: 28px; padding-top: 20px; }
+.home-menu { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.home-menu a { display: flex; justify-content: center; align-items: center; text-align: center; min-height: 56px; padding: 8px 6px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; color: var(--navy); font-weight: 800; text-decoration: none; line-height: 1.3; }
+.home-menu a:hover { border-color: var(--navy); background: var(--yellow-soft); }
+.home-block { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.home-heading { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.home-heading h2 { color: var(--navy); font-size: 25px; line-height: 1.3; font-weight: 900; }
+.home-all { display: inline-flex; min-height: 44px; align-items: center; color: var(--navy); font-size: 16px; font-weight: 700; white-space: nowrap; }
+.home-block > .home-all { align-self: flex-end; }
+.home-dashboard .concert-grid { grid-template-columns: minmax(0, 1fr); }
+.home-dashboard .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.home-performance { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.home-performance .sch-main { flex: 1; min-width: 0; }
+.home-dashboard .vote-list { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+@media (max-width: 600px) {
+  .home-dashboard .main { gap: 22px; padding-top: 14px; }
+  .home-menu { gap: 7px; }
+  .home-menu a { font-size: 16px; }
+  .home-heading h2 { font-size: 23px; }
+}
+@media (max-width: 360px) { .home-menu { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

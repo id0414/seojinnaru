@@ -9,7 +9,7 @@ const sectionPage = document.body?.dataset?.sectionPage || '';
 const OWNER_PIN = 3; // 맨 앞에 고정할 운영자 채널 영상 수
 
 const state = {
-  schedule: [], concerts: [], tour: '', news: [], videos: [], meta: {}, votes: [],
+  schedule: [], concerts: [], tour: '', news: [], videos: [], meta: {}, votes: [], performances: [],
   schFilter: 'all', vidFilter: 'all', newsShown: NEWS_STEP, vidShown: VIDEO_STEP,
 };
 
@@ -152,7 +152,7 @@ function upcoming(items, today) {
   return items.filter((s) => (s.end || s.start) >= today).sort((a, b) => a.start.localeCompare(b.start));
 }
 
-function renderNext() {
+function renderNext(summary = false) {
   const today = todayKST();
   const next = upcoming(state.schedule, today).find((s) => s.status !== '취소');
   const box = document.getElementById('next');
@@ -175,7 +175,7 @@ function renderNext() {
   children.push(el('div', { class: 'btns' }, el('button', { type: 'button', class: 'btn', onclick: () => openSchedule(next) }, '자세히 보기')));
 
   const concert = upcoming(state.concerts, today).find((c) => c.status === '예매 중' && c.id !== next.concertId);
-  if (concert) {
+  if (concert && !summary) {
     const d = daysBetween(today, concert.start);
     children.push(el('div', { class: 'next-foot' }, el('a', { href: '#concert' }, `${concert.city} 콘서트 ${d > 0 ? 'D-' + d : 'D-DAY'} · 예매 정보 보기`)));
   }
@@ -297,11 +297,11 @@ function venueGuide(c) {
     el('p', { class: 'note' }, `공연장 공식 안내 기준${g.checked ? ` · 마지막 확인 ${md(g.checked)}` : ''}. 공연 당일 운영은 바뀔 수 있습니다.`));
 }
 
-function renderConcerts() {
+function renderConcerts(summary = false) {
   const today = todayKST();
   if (state.tour) document.getElementById('con-tour').textContent = `${state.tour} · 예매는 반드시 공식 예매처에서 하세요.`;
   const box = document.getElementById('con-list');
-  const items = [...state.concerts].sort((a, b) => a.start.localeCompare(b.start));
+  const items = summary ? upcoming(state.concerts, today).slice(0, 1) : [...state.concerts].sort((a, b) => a.start.localeCompare(b.start));
   if (!items.length) { box.replaceChildren(el('p', { class: 'empty' }, '예매 중인 콘서트가 아직 없습니다.')); return; }
   box.replaceChildren(...items.map((c) => {
     const st = concertStatus(c, today);
@@ -348,7 +348,7 @@ function renderNews() {
           : `${c.outlet || '언론사'} · ${shortDate(c.latest || c.published)}`),
         c.articles.length > 1 ? el('span', { class: 'pill' }, `같은 소식 ${c.articles.length}건`) : null))));
   const more = document.getElementById('news-more');
-  more.hidden = list.length <= state.newsShown;
+  if (more) more.hidden = list.length <= state.newsShown;
 }
 document.getElementById('news-more')?.addEventListener('click', () => { state.newsShown += NEWS_STEP; renderNews(); });
 
@@ -386,7 +386,8 @@ function renderVideos() {
     });
     return card;
   }));
-  document.getElementById('vid-more').hidden = list.length <= state.vidShown;
+  const more = document.getElementById('vid-more');
+  if (more) more.hidden = list.length <= state.vidShown;
 }
 function openVideo(v) {
   dlg.classList.add('is-video');
@@ -452,7 +453,7 @@ function openVote(v, dl) {
   openDialog({ kicker: `투표 · ${v.host || ''}`, title: v.title, body });
 }
 
-function renderVotes() {
+function renderVotes(summary = false) {
   const sec = document.getElementById('vote');
   const nav = document.getElementById('nav-vote');
   if (!sec) return;
@@ -462,7 +463,7 @@ function renderVotes() {
     .map((v) => ({ v, dl: SJVote.nextDeadline(v, now) }))
     .filter((x) => x.dl && (x.v.url || (x.v.apps && x.v.apps.length)))
     .sort((a, b) => a.dl - b.dl);
-  sec.hidden = !list.length && sectionPage !== 'vote';
+  sec.hidden = !list.length && sectionPage !== 'vote' && !summary && !document.body?.classList?.contains('home-dashboard');
   if (nav) nav.hidden = !list.length;
   if (!list.length) {
     document.getElementById('vote-list').replaceChildren(el('p', { class: 'empty' }, '현재 진행 중인 투표가 없습니다. 새 투표가 확인되면 안내하겠습니다.'));
@@ -533,13 +534,14 @@ function renderKaraoke(data, full = sectionPage === 'karaoke') {
 // 1) 방문자 브라우저: data/*.json을 받아 그린다(아래 start).
 // 2) 업데이트 작업(scripts/render.mjs): 같은 코드로 미리 그려 index.html에 넣는다.
 //    그래서 첫 화면이 처음부터 채워져 있고, 브라우저가 다시 그려도 화면이 밀리지 않는다.
-function applyData({ schedule, concerts, news, videos, meta }) {
+function applyData({ schedule, concerts, news, videos, meta, performances }) {
   state.schedule = ((schedule && schedule.items) || []).filter((s) => s.start);
   state.concerts = ((concerts && concerts.items) || []).filter((c) => c.start);
   state.tour = (concerts && concerts.tour) || '';
   state.news = (news && news.clusters) || [];
   state.videos = (videos && videos.videos) || [];
   state.meta = meta || {};
+  state.performances = (performances && performances.items) || [];
 }
 
 function renderUpdated() {
@@ -563,6 +565,29 @@ function renderAll() {
   renderVideos();
 }
 
+// 홈은 기능별 요약만 보여 주며, 전체 목록은 주제별 페이지에서 확인한다.
+function renderHome() {
+  state.newsShown = 3;
+  state.vidShown = 2;
+  renderUpdated();
+  renderNext(true);
+  renderConcerts(true);
+  renderNews();
+  renderVideos();
+  renderVotes(true);
+  renderPerformancePreview();
+}
+function renderPerformancePreview() {
+  const box = document.getElementById('performance-preview');
+  const items = [...state.performances].filter(e => e.date && e.id && e.title && e.videos?.length)
+    .sort((a,b) => b.date.localeCompare(a.date)).slice(0,2);
+  box.replaceChildren(...(items.length ? items.map(e => el('a', {
+    class: 'row-btn home-performance', href: '/performances/#' + encodeURIComponent(e.id)
+  }, el('span', {class:'sch-date'}, el('span', {class:'sch-day'}, e.date.slice(5).replace('-', '.')), el('span', {class:'sch-wd'}, wd(e.date)+'요일')),
+     el('span', {class:'sch-main'}, el('span', {class:'sch-title'},e.title), el('span',{class:'sch-place'},[e.place,'영상 '+e.videos.length+'개'].filter(Boolean).join(' · '))), el('span', {'aria-hidden':'true'}, '›'))) :
+    [el('p',{class:'empty'},'공연 직캠을 모으는 중입니다.')]));
+}
+
 // 검색으로 바로 들어온 페이지는 해당 자료만 읽고, 실패 시 미리 그린 내용을 유지한다.
 async function startSection() {
   const source = { schedule: 'schedule', concert: 'concerts', news: 'news', video: 'videos', vote: 'votes', karaoke: 'karaoke' }[sectionPage];
@@ -580,23 +605,28 @@ async function startSection() {
 }
 async function start() {
   if (sectionPage) return startSection();
-  const [schedule, concerts, news, videos, meta] = await Promise.all([
-    load('data/schedule.json', { items: [] }),
-    load('data/concerts.json', { items: [] }),
-    load('data/news.json', { clusters: [] }),
-    load('data/videos.json', { videos: [] }),
-    load('data/meta.json', {}),
+  const [schedule, concerts, news, videos, meta, votes, performances] = await Promise.all([
+    load('/data/schedule.json', null), load('/data/concerts.json', null),
+    load('/data/news.json', null), load('/data/videos.json', null),
+    load('/data/meta.json', null), load('/data/votes.json', null), load('/data/performances.json', null),
   ]);
-  load('data/karaoke.json', { songs: [] }).then(renderKaraoke);
-  const votes = load('data/votes.json', { items: [] }).then((d) => { state.votes = d.items || []; renderVotes(); });
-  applyData({ schedule, concerts, news, videos, meta });
-  renderAll();
-  await votes;
+  // 이전 공유 링크의 팝업도 계속 열 수 있도록 전체 일정·콘서트·투표 자료를 보유한다.
+  applyData({ schedule, concerts, news, videos, meta, performances });
+  if (votes) state.votes = votes.items || [];
+  // 자료 일부가 실패하면 서버에서 미리 그린 정상 목록을 보존한다.
+  if (meta) renderUpdated();
+  if (schedule) renderNext(true);
+  if (concerts) renderConcerts(true);
+  if (news) { state.newsShown = 3; renderNews(); }
+  if (videos) { state.vidShown = 2; renderVideos(); }
+  if (votes) renderVotes(true);
+  if (performances) renderPerformancePreview();
+  if (location.hash === '#karaoke') { location.replace('/karaoke/'); return; }
   openFromHash();
 }
 
 const shareSite = document.getElementById('share-site');
 if (shareSite) shareSite.addEventListener('click', () => shareText(`박서진 일정·투표·콘서트·노래방 번호를 한곳에 모은 팬 사이트 '서진나루'\n${SITE}`));
 
-if (globalThis.SJ_SSR) globalThis.SJ_SSR.app = { state, applyData, renderAll, renderKaraoke, renderVotes };
+if (globalThis.SJ_SSR) globalThis.SJ_SSR.app = { state, applyData, renderAll, renderHome, renderKaraoke, renderVotes };
 else start();

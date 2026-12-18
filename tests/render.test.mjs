@@ -39,7 +39,7 @@ test('renderPage: 실제 자료로 각 칸을 채운다', async () => {
 
 test('index.html: 미리 그린 칸이 들어 있다 (render.mjs를 돌린 뒤 커밋했는지)', async () => {
   const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
-  for (const id of ['sch-list', 'news-list', 'vid-list', 'kara-list']) {
+  for (const id of ['next', 'news-list', 'vid-list', 'performance-preview']) {
     const at = locate(html, id);
     assert.ok(at.closeStart - at.openEnd > 100, `${id} 칸이 비어 있음`);
   }

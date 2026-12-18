@@ -18,6 +18,7 @@ const p = (f) => ROOT + f;
 const FILL = ['updated', 'vote-list', 'next', 'sch-filter', 'sch-list', 'con-tour', 'con-list',
   'news-list', 'vid-filter', 'vid-list', 'kara-desc', 'kara-list'];
 const HIDE = ['vote', 'nav-vote', 'news-more', 'vid-more', 'karaoke', 'nav-karaoke'];
+const HOME_FILL = ['updated', 'next', 'con-tour', 'con-list', 'vote-list', 'news-list', 'vid-list', 'performance-preview'];
 
 async function readJson(f, fallback) {
   try { return JSON.parse(await readFile(p(f), 'utf8')); } catch { return fallback; }
@@ -60,7 +61,7 @@ export async function renderPage({ now } = {}) {
   const [appSrc, voteSrc] = await Promise.all([
     readFile(p('assets/app.js'), 'utf8'), readFile(p('assets/votes.js'), 'utf8'),
   ]);
-  const [schedule, concerts, news, videos, meta, karaoke, votes] = await Promise.all([
+  const [schedule, concerts, news, videos, meta, karaoke, votes, performances] = await Promise.all([
     readJson('data/schedule.json', { items: [] }),
     readJson('data/concerts.json', { items: [] }),
     readJson('data/news.json', { clusters: [] }),
@@ -68,6 +69,7 @@ export async function renderPage({ now } = {}) {
     readJson('data/meta.json', {}),
     readJson('data/karaoke.json', { songs: [] }),
     readJson('data/votes.json', { items: [] }),
+    readJson('data/performances.json', { items: [] }),
   ]);
 
   const document = new FDocument();
@@ -104,7 +106,7 @@ export async function renderPage({ now } = {}) {
   const app = ctx.SJ_SSR.app;
   if (!app) throw new Error('app.js가 미리 그리기용 함수를 내보내지 않음');
 
-  app.applyData({ schedule, concerts, news, videos, meta });
+  app.applyData({ schedule, concerts, news, videos, meta, performances });
   app.renderAll();
   app.renderKaraoke(karaoke);
   app.state.votes = votes.items || [];
@@ -116,19 +118,24 @@ export async function renderPage({ now } = {}) {
   for (const id of HIDE) hidden[id] = document.getElementById(id).hidden;
   app.renderKaraoke(karaoke, true);
   const fullKaraoke = document.getElementById('kara-list').innerHTML;
-  return { filled, hidden, fullKaraoke };
+  app.renderHome();
+  const homeFilled = Object.fromEntries(HOME_FILL.map(id => [id, document.getElementById(id).innerHTML]));
+  return { filled, hidden, fullKaraoke, homeFilled };
 }
 
 // index.html을 다시 채운다. 바뀌었으면 true.
 export async function renderIndex() {
-  const { filled, hidden, fullKaraoke } = await renderPage();
+  const { filled, hidden, fullKaraoke, homeFilled } = await renderPage();
   const before = await readFile(p('index.html'), 'utf8');
-  const after = fillHtml(before, filled, hidden);
+  const after = fillHtml(before, homeFilled, {});
+  const template = await readFile(p('scripts/section-template.html'), 'utf8');
+  const inTemplate = entries => Object.fromEntries(Object.entries(entries).filter(([id]) => template.includes('id="'+id+'"')));
+  const sectionSource = fillHtml(template, inTemplate(filled), inTemplate(hidden));
   const count = (id, re) => (filled[id].match(re) || []).length;
   const summary = `일정 ${count('sch-list', /class="row-btn sch-row/g)}, 기사 ${count('news-list', /class="row-btn news-btn/g)}, `
     + `영상 ${count('vid-list', /class="vid"/g)}, 투표 ${count('vote-list', /class="vote-card"/g)}`;
   await renderRss();
-  const pagesChanged = await renderSections(ROOT, after, locate, fullKaraoke);
+  const pagesChanged = await renderSections(ROOT, after, locate, fullKaraoke, sectionSource);
   if (after === before) return { changed: pagesChanged, summary };
   await writeFile(p('index.html'), after);
   return { changed: true, summary };

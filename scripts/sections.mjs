@@ -14,9 +14,9 @@ export const SECTION_PAGES = [
 const SITE = 'https://jinnaru.com/';
 const navItems = [...SECTION_PAGES, { path: 'performances', name: '공연 직캠' }];
 
-export function makeSectionPage(home, page, locate, fullKaraoke) {
-  const at = locate(home, page.id);
-  let section = home.slice(at.openStart, at.closeStart + '</section>'.length);
+export function makeSectionPage(home, page, locate, fullKaraoke, sectionSource = home) {
+  const at = locate(sectionSource, page.id);
+  let section = sectionSource.slice(at.openStart, at.closeStart + '</section>'.length);
   section = section.replace(/^<section[^>]+>/, (tag) => tag.replace(/\s+hidden(?=[\s>])/, ''));
   section = section.replace(/<h2 id="([^"]+)">[^<]*<\/h2>/, (_,id) => '<h1 id="' + id + '">' + page.title + '</h1>');
   section = section.replace(/<a class="section-link"[^>]*>[^<]*<\/a>/g, '');
@@ -45,9 +45,9 @@ export function makeSitemap() {
     paths.map((path) => '  <url>\n    <loc>' + SITE + path + '</loc>\n    <changefreq>daily</changefreq>\n  </url>').join('\n') + '\n</urlset>\n';
 }
 
-export async function renderSections(root, home, locate, fullKaraoke) {
+export async function renderSections(root, home, locate, fullKaraoke, sectionSource) {
   let changed = false;
-  const files = SECTION_PAGES.map((page) => [join(root, page.path, 'index.html'), makeSectionPage(home, page, locate, fullKaraoke)]);
+  const files = SECTION_PAGES.map((page) => [join(root, page.path, 'index.html'), makeSectionPage(home, page, locate, fullKaraoke, sectionSource)]);
   files.push([join(root, 'sitemap.xml'), makeSitemap()]);
   for (const [path, content] of files) {
     if (await readFile(path, 'utf8').catch(() => '') === content) continue;

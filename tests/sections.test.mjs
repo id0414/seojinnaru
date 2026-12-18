@@ -10,7 +10,9 @@ const read = (path) => readFile(new URL('../' + path, import.meta.url), 'utf8');
 test('주제별 페이지: 메인 자료, 자기 주소, 제목, 홈 링크, GA4, 사이트맵', async () => {
   const home = await read('index.html');
   const { filled, hidden, fullKaraoke } = await renderPage({ now: '2026-12-18T12:00:00Z' });
-  const rendered = fillHtml(home, filled, hidden);
+  const template = await read('scripts/section-template.html');
+  const inTemplate = entries => Object.fromEntries(Object.entries(entries).filter(([id]) => template.includes('id="'+id+'"')));
+  const rendered = fillHtml(template, inTemplate(filled), inTemplate(hidden));
   const sitemap = await read('sitemap.xml');
   assert.equal(sitemap, makeSitemap());
   for (const p of SECTION_PAGES) {
@@ -22,7 +24,7 @@ test('주제별 페이지: 메인 자료, 자기 주소, 제목, 홈 링크, GA4
     assert.ok(html.includes('src="/assets/analytics.js"'));
     assert.ok(html.includes('data-analytics-toggle'));
     assert.ok(sitemap.includes('<loc>https://jinnaru.com/' + p.path + '/</loc>'));
-    const out = makeSectionPage(rendered, p, locate, fullKaraoke);
+    const out = makeSectionPage(home, p, locate, fullKaraoke, rendered);
     assert.match(out, /<h1 /);
     const at = locate(out, p.id);
     assert.ok(at.closeStart - at.openEnd > 100);

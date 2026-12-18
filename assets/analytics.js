@@ -25,6 +25,7 @@
   const rules = [
     ['#share-site', 'site_share_click'],
     ['.archive-row', 'performance_open'],
+    ['.home-performance', 'performance_open'],
     ['#clips .vid', 'performance_video_click'],
     ['#vid-list .vid', 'video_click'],
     ['.con-card', 'concert_open'],
