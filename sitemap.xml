@@ -8,4 +8,28 @@
     <loc>https://jinnaru.com/performances/</loc>
     <changefreq>daily</changefreq>
   </url>
+  <url>
+    <loc>https://jinnaru.com/schedule/</loc>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://jinnaru.com/concerts/</loc>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://jinnaru.com/vote/</loc>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://jinnaru.com/karaoke/</loc>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://jinnaru.com/news/</loc>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://jinnaru.com/videos/</loc>
+    <changefreq>daily</changefreq>
+  </url>
 </urlset>

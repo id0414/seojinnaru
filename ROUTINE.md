@@ -1,6 +1,6 @@
 # 서진나루 매일 작업 절차 (Claude 클라우드 예약 작업용)
 
-매일 한 번, 이 저장소에서 아래 순서대로 작업한다. 목표는 **기사와 영상을 최신으로 만들고, 기사 묶음을 바로잡고, 일정 후보를 찾아 두는 것**이다.
+매일 두 번, 이 저장소에서 아래 순서대로 작업한다. 목표는 **기사와 영상을 최신으로 만들고, 기사 묶음을 바로잡고, 일정 후보를 찾아 두는 것**이다.
 
 ## 꼭 지킬 것
 
@@ -8,7 +8,7 @@
 - **`data/schedule.json`, `data/concerts.json`, `data/votes.json`은 고치지 않는다.** 일정·투표는 운영자가 승인한 것만 올라간다. 찾은 일정·투표는 후보 파일에만 적는다.
 - 다음 카페 등 로그인이 필요한 곳에는 접속하지 않는다.
 - 기사 본문을 저장하거나 옮겨 적지 않는다. 화면에는 제목과 원문 링크만 쓴다.
-- 아래에 적힌 파일 말고는 고치지 않는다. (`index.html`은 4단계의 `render.mjs`만 고친다.)
+- 아래에 적힌 파일 말고는 고치지 않는다. (`index.html`과 아래 주제별 생성 페이지는 4단계의 `render.mjs`만 고친다.)
 
 ## 1. 수집
 
@@ -20,7 +20,7 @@ NODE_USE_ENV_PROXY=1 node scripts/update.mjs
 - `www.youtube.com`, `news.google.com` 접속이 프록시에서 거절(403)되면 환경의 접속 허용 목록에 두 주소가 없는 것이다. 이때는 고치려 하지 말고 그대로 보고한다.
 
 - 끝에 나오는 줄에서 영상·기사 개수와 "확인 필요" 목록을 본다.
-- 영상과 기사를 **둘 다** 하나도 못 받았다면(접속 차단 등) 여기서 멈추고, 커밋하지 않은 채 실패 내용을 보고한다.
+- 유튜브·기사·일정/투표 후보·노래방은 독립 처리한다. 접속 실패한 항목의 마지막 정상 데이터를 보존하고, 다른 항목의 정상 변경은 계속 반영한다. 수집 스크립트의 오류 종료만으로 나머지 작업을 중단하지 않는다.
 
 ### 1-2. 노래방 번호
 
@@ -109,7 +109,7 @@ node --test
 
 ```
 
-- `render.mjs`는 RSS 파일(`rss.xml`)도 갱신한다.
+- `render.mjs`는 RSS 파일(`rss.xml`), 사이트맵, 주제별 검색 페이지(schedule, concerts, vote, karaoke, news, videos 각 index.html)도 갱신한다. 생성된 파일을 손으로 고치지 않고 변경 시 함께 커밋한다.
 - `render.mjs`는 바뀐 자료로 `index.html`의 첫 화면을 미리 채운다. 방문자가 처음부터 채워진 화면을 보고(화면 흔들림 없음), 네이버·구글도 내용을 읽는다.
 - `index.html`에서 이 스크립트가 채우는 칸 말고 다른 곳은 손으로 고치지 않는다.
 - 실패하면 `index.html`을 그대로 두고 보고에 적는다. 자료 커밋은 그대로 한다(브라우저가 자료를 받아 다시 그리므로 사이트는 정상).
@@ -121,7 +121,7 @@ node --test
 바뀐 파일이 있으면 커밋해서 `main`에 올린다.
 
 ```
-git add data/ config/news-overrides.json index.html rss.xml
+git add data/ config/news-overrides.json index.html rss.xml sitemap.xml schedule/index.html concerts/index.html vote/index.html karaoke/index.html news/index.html videos/index.html
 git commit -m "매일 업데이트 YYYY-MM-DD"
 git push origin HEAD:main
 ```

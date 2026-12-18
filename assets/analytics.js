@@ -38,7 +38,7 @@
     if (disabled || !event.target || typeof event.target.closest !== 'function') return;
     const rule = rules.find(([selector]) => event.target.closest(selector));
     if (rule) window.gtag('event', rule[1], {
-      page_type: location.pathname.startsWith('/performances') ? 'performances' : 'home'
+      page_type: ['performances', 'schedule', 'concerts', 'vote', 'karaoke', 'news', 'videos'].includes(location.pathname.split('/')[1]) ? location.pathname.split('/')[1] : 'home'
     });
   }, true);
 

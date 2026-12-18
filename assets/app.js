@@ -5,6 +5,7 @@
 const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
 const NEWS_STEP = 8;
 const VIDEO_STEP = 8;
+const sectionPage = document.body?.dataset?.sectionPage || '';
 const OWNER_PIN = 3; // 맨 앞에 고정할 운영자 채널 영상 수
 
 const state = {
@@ -349,7 +350,7 @@ function renderNews() {
   const more = document.getElementById('news-more');
   more.hidden = list.length <= state.newsShown;
 }
-document.getElementById('news-more').addEventListener('click', () => { state.newsShown += NEWS_STEP; renderNews(); });
+document.getElementById('news-more')?.addEventListener('click', () => { state.newsShown += NEWS_STEP; renderNews(); });
 
 // ---------- 영상 ----------
 function renderVideoFilter() {
@@ -409,7 +410,7 @@ dlg.addEventListener('close', () => {
   document.querySelectorAll('#dlg-body iframe').forEach((f) => f.remove());
   dlg.classList.remove('is-video');
 });
-document.getElementById('vid-more').addEventListener('click', () => { state.vidShown += VIDEO_STEP; renderVideos(); });
+document.getElementById('vid-more')?.addEventListener('click', () => { state.vidShown += VIDEO_STEP; renderVideos(); });
 
 // ---------- 투표 ----------
 // 앱에서 하는 투표: 휴대폰 종류에 맞는 앱 설치·열기 링크
@@ -454,15 +455,19 @@ function openVote(v, dl) {
 function renderVotes() {
   const sec = document.getElementById('vote');
   const nav = document.getElementById('nav-vote');
+  if (!sec) return;
   if (typeof SJVote === 'undefined') { sec.hidden = true; return; }
   const now = new Date();
   const list = state.votes
     .map((v) => ({ v, dl: SJVote.nextDeadline(v, now) }))
     .filter((x) => x.dl && (x.v.url || (x.v.apps && x.v.apps.length)))
     .sort((a, b) => a.dl - b.dl);
-  sec.hidden = !list.length;
+  sec.hidden = !list.length && sectionPage !== 'vote';
   if (nav) nav.hidden = !list.length;
-  if (!list.length) return;
+  if (!list.length) {
+    document.getElementById('vote-list').replaceChildren(el('p', { class: 'empty' }, '현재 진행 중인 투표가 없습니다. 새 투표가 확인되면 안내하겠습니다.'));
+    return;
+  }
   document.getElementById('vote-list').replaceChildren(...list.map(({ v, dl }) => {
     const r = SJVote.remaining(dl, now);
     return el('div', { class: 'vote-card' },
@@ -484,16 +489,22 @@ function renderVotes() {
 setInterval(() => { if (state.votes.length) renderVotes(); }, 60000);
 
 // ---------- 노래방 번호 ----------
-function renderKaraoke(data) {
+function renderKaraoke(data, full = sectionPage === 'karaoke') {
   const songs = (data.songs || []).filter((s) => s.title && (s.tj || s.ky));
   const sec = document.getElementById('karaoke');
   const nav = document.getElementById('nav-karaoke');
-  if (!songs.length) { sec.hidden = true; if (nav) nav.hidden = true; return; }
+  if (!songs.length) {
+    sec.hidden = sectionPage !== 'karaoke';
+    if (nav) nav.hidden = true;
+    document.getElementById('kara-desc').textContent = '현재 확인된 노래방 번호가 없습니다.';
+    document.getElementById('kara-list').replaceChildren(el('p', { class: 'empty' }, '곡 정보를 확인 중입니다.'));
+    return;
+  }
   sec.hidden = false; if (nav) nav.hidden = false;
   document.getElementById('kara-desc').textContent =
     `${songs.length}곡 · 태진(TJ)·금영(KY) 공식 검색 기준${data.checked ? ` · ${md(data.checked)} 확인` : ''}`;
   const STEP = 15;
-  let shown = STEP;
+  let shown = full ? songs.length : STEP;
   const input = el('input', { type: 'search', class: 'kara-search', placeholder: '곡 이름으로 찾기 (예: 꿀팁)', 'aria-label': '노래방 곡 찾기' });
   const table = el('div', {});
   const more = el('button', { type: 'button', class: 'more' }, '곡 더 보기');
@@ -552,7 +563,23 @@ function renderAll() {
   renderVideos();
 }
 
+// 검색으로 바로 들어온 페이지는 해당 자료만 읽고, 실패 시 미리 그린 내용을 유지한다.
+async function startSection() {
+  const source = { schedule: 'schedule', concert: 'concerts', news: 'news', video: 'videos', vote: 'votes', karaoke: 'karaoke' }[sectionPage];
+  if (!source) return;
+  const data = await load('/data/' + source + '.json', null);
+  if (!data) return;
+  if (sectionPage === 'karaoke') { renderKaraoke(data); return; }
+  if (sectionPage === 'vote') { state.votes = data.items || []; renderVotes(); openFromHash(); return; }
+  applyData({ [source]: data, ...(sectionPage === 'schedule' ? { concerts: await load('/data/concerts.json', null) } : {}) });
+  if (sectionPage === 'schedule') { renderScheduleFilter(); renderSchedule(); }
+  if (sectionPage === 'concert') renderConcerts();
+  if (sectionPage === 'news') renderNews();
+  if (sectionPage === 'video') { renderVideoFilter(); renderVideos(); }
+  openFromHash();
+}
 async function start() {
+  if (sectionPage) return startSection();
   const [schedule, concerts, news, videos, meta] = await Promise.all([
     load('data/schedule.json', { items: [] }),
     load('data/concerts.json', { items: [] }),

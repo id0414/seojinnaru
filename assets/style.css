@@ -302,3 +302,12 @@ dialog::backdrop { background: rgba(20, 32, 43, 0.55); }
 .foot .analytics-policy, .foot .analytics-toggle { color: inherit; text-decoration: underline; }
 .foot .analytics-toggle { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
 .foot .analytics-toggle[hidden] { display: none; }
+
+/* 주제별 검색 페이지: 기존 화면과 같은 카드·팝업을 사용한다. */
+.section-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 700; }
+.section-page .main { gap: 24px; }
+.section-page .sec-head h1, .section-page .vote-head h1 { margin: 0; font-size: clamp(26px, 4vw, 32px); line-height: 1.3; font-weight: 900; }
+.section-page .page-intro { color: var(--muted); font-size: 17px; }
+.section-page .nav a[aria-current="page"] { text-decoration: underline; color: var(--navy); }
+.section-page .schedule, .section-page .half { flex: auto; }
+.section-page .vote-list { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }

@@ -9,6 +9,7 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { FDocument, FNode } from './ssr-dom.mjs';
 import { renderRss } from './rss.mjs';
+import { renderSections } from './sections.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const p = (f) => ROOT + f;
@@ -113,19 +114,22 @@ export async function renderPage({ now } = {}) {
   for (const id of FILL) filled[id] = document.getElementById(id).innerHTML;
   const hidden = {};
   for (const id of HIDE) hidden[id] = document.getElementById(id).hidden;
-  return { filled, hidden };
+  app.renderKaraoke(karaoke, true);
+  const fullKaraoke = document.getElementById('kara-list').innerHTML;
+  return { filled, hidden, fullKaraoke };
 }
 
 // index.html을 다시 채운다. 바뀌었으면 true.
 export async function renderIndex() {
-  const { filled, hidden } = await renderPage();
+  const { filled, hidden, fullKaraoke } = await renderPage();
   const before = await readFile(p('index.html'), 'utf8');
   const after = fillHtml(before, filled, hidden);
   const count = (id, re) => (filled[id].match(re) || []).length;
   const summary = `일정 ${count('sch-list', /class="row-btn sch-row/g)}, 기사 ${count('news-list', /class="row-btn news-btn/g)}, `
     + `영상 ${count('vid-list', /class="vid"/g)}, 투표 ${count('vote-list', /class="vote-card"/g)}`;
   await renderRss();
-  if (after === before) return { changed: false, summary };
+  const pagesChanged = await renderSections(ROOT, after, locate, fullKaraoke);
+  if (after === before) return { changed: pagesChanged, summary };
   await writeFile(p('index.html'), after);
   return { changed: true, summary };
 }
