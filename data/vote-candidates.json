@@ -72,6 +72,44 @@
         }
       ],
       "confidence": "높음"
+    },
+    {
+      "found": "2026-12-19",
+      "title": "2026 iMGC 어워즈 트로트 대상 본선 (iMBC연예·엠그라운드)",
+      "end": "2026-12-22",
+      "where": "엠그라운드(M Ground)·마이원픽(MY1PICK)",
+      "evidence": "iMBC연예 공동 주최 측 12월 9일 본선 안내에서 박서진이 트로트 대상 본선 후보 10인에 포함된 것을 확인. 12월 11일 박서진 관련 중간 집계와 12월 18일 본선 진행 보도에서도 12월 22일 자정 마감 및 양 플랫폼 득표율 50%씩 합산 안내 확인.",
+      "check": "운영자가 각 앱의 실제 마감 시각(기사 표현은 22일 자정)과 투표 절차 및 게시 여부 확인.",
+      "sources": [
+        {
+          "label": "iMBC연예 본선 후보 안내",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527516"
+        },
+        {
+          "label": "iMBC연예 박서진 중간 집계",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527844"
+        },
+        {
+          "label": "iMBC연예 12월 18일 본선 진행 안내",
+          "url": "https://enews.imbc.com/News/ViewAmp/528531"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-19",
+      "title": "12월 트롯챔피언 베스트 포토제닉 (iMBC연예·셀럽챔프)",
+      "end": "",
+      "where": "셀럽챔프(CELEB CHAMP)",
+      "evidence": "iMBC연예 12월 18일 공식 투표 개시 안내에서 박서진이 20명의 후보에 포함되었으며 당일 오전 10시부터 투표가 시작됐음을 확인. 기사에는 마감 날짜와 시각이 명시되지 않음.",
+      "check": "운영자가 셀럽챔프 앱에서 종료 일시·투표 방법과 진행 여부를 확인.",
+      "sources": [
+        {
+          "label": "iMBC연예 공식 투표 개시 안내",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528530"
+        }
+      ],
+      "confidence": "보통"
     }
   ]
 }
