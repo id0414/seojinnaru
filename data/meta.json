@@ -1,10 +1,8 @@
 {
-  "updatedAt": "2026-12-18T07:46:12.194Z",
+  "updatedAt": "2026-12-19T00:49:14.277Z",
   "lastRun": {
-    "videosFetched": 60,
+    "videosFetched": 75,
     "articlesFetched": 100,
-    "errors": [
-      "야치참채: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCDMwh_N-_GWBsQl1j17rc_g"
-    ]
+    "errors": []
   }
 }
