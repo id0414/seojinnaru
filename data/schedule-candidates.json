@@ -166,6 +166,31 @@
         }
       ],
       "confidence": "높음"
+    },
+    {
+      "found": "2026-12-23",
+      "start": "2026-12-23",
+      "end": "2027-01-14",
+      "time": "",
+      "type": "행사",
+      "title": "〈레드실크로드: 제주 민화·불화전〉 박서진 민화 작품 출품 (개별 전시 회차·현장 참석 미확인)",
+      "place": "제주 서귀포시 중문 갤러리 Conte Rosso Korea 제주",
+      "evidence": "12월 22일 BBS 불교방송·제주투데이 보도에서 주최 측 기자회견 내용과 박서진 민화 작품 출품, 전체 전시 기간 12월 23일~2027년 1월 14일 확인. 제주도민일보에 따르면 민화전 I(12월 23~30일)·II(12월 31일~1월 6일)로 구성되며 박서진 작품의 정확한 회차와 관람 시간, 본인 현장 참석 여부는 미공개. 전체 전시 기간을 기록하며 작품이 전 기간 전시된다는 뜻은 아님.",
+      "sources": [
+        {
+          "label": "BBS 불교방송",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126448"
+        },
+        {
+          "label": "제주투데이",
+          "url": "https://www.ijejutoday.com/news/articleView.html?idxno=404085"
+        },
+        {
+          "label": "제주도민일보",
+          "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403633"
+        }
+      ],
+      "confidence": "보통"
     }
   ]
 }

@@ -60,29 +60,6 @@
     },
     {
       "found": "2026-12-19",
-      "title": "2026 iMGC 어워즈 트로트 대상 본선 (iMBC연예·엠그라운드)",
-      "end": "2026-12-22",
-      "where": "엠그라운드(M Ground)·마이원픽(MY1PICK)",
-      "evidence": "iMBC연예 공동 주최 측 12월 9일 본선 안내에서 박서진이 트로트 대상 본선 후보 10인에 포함된 것을 확인. 12월 11일 박서진 관련 중간 집계와 12월 18일 본선 진행 보도에서도 12월 22일 자정 마감 및 양 플랫폼 득표율 50%씩 합산 안내 확인.",
-      "check": "운영자가 각 앱의 실제 마감 시각(기사 표현은 22일 자정)과 투표 절차 및 게시 여부 확인.",
-      "sources": [
-        {
-          "label": "iMBC연예 본선 후보 안내",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527516"
-        },
-        {
-          "label": "iMBC연예 박서진 중간 집계",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527844"
-        },
-        {
-          "label": "iMBC연예 12월 18일 본선 진행 안내",
-          "url": "https://enews.imbc.com/News/ViewAmp/528531"
-        }
-      ],
-      "confidence": "높음"
-    },
-    {
-      "found": "2026-12-19",
       "title": "12월 트롯챔피언 베스트 포토제닉 (iMBC연예·셀럽챔프)",
       "end": "",
       "where": "셀럽챔프(CELEB CHAMP)",
@@ -168,6 +145,25 @@
         {
           "label": "트롯일보 공식 팬초이스 진행 페이지",
           "url": "https://trotilbo.com/rank"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "12월 월간 종합 슈퍼스타 브랜드파워 투표 (톱스타뉴스)",
+      "end": "2027-01-01T00:00",
+      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
+      "evidence": "톱스타뉴스 최신 홈페이지의 진행 중 12월 월간 슈퍼스타 브랜드파워 목록 및 주최자 공식 투표 페이지에서 박서진 후보 등록과 2026년 12월 1일 0시~2027년 1월 1일 0시 투표 기간 확인. 기존 주간 트로트 가왕전·예능셀럽·CF킹과 별개 투표.",
+      "check": "운영자가 실제 투표 방식, 마감 시각과 게시 여부 확인.",
+      "sources": [
+        {
+          "label": "톱스타뉴스 공식 홈페이지",
+          "url": "https://www.topstarnews.net/"
+        },
+        {
+          "label": "주최자 공식 투표 페이지",
+          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4157"
         }
       ],
       "confidence": "높음"
