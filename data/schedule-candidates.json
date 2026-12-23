@@ -191,6 +191,27 @@
         }
       ],
       "confidence": "보통"
+    },
+    {
+      "found": "2026-12-23",
+      "start": "2027-02-19",
+      "end": "2027-02-25",
+      "time": "",
+      "type": "행사",
+      "title": "〈레드실크로드〉 이탈리아 밀라노 전시 박서진 민화 작품 출품 (본인 참석 미확인)",
+      "place": "이탈리아 밀라노 Conte Rosso Italia",
+      "evidence": "12월 22일 뉴스제주 보도에서 박서진이 민화 홍보대사로 참여해 직접 그린 까치호랑이 작품을 제주와 밀라노에서 선보인다고 명시. 12월 23일 제주신문은 밀라노 본행사가 2027년 2월 19~25일 Conte Rosso Italia에서 열린다고 보도. 2월 20~21일 이미 확정된 대전 콘서트와 날짜가 겹치므로 작품 전시만 후보로 기록하며 가수 본인 현장 참석이나 공연을 뜻하지 않음. 개별 전시 시간 미공개.",
+      "sources": [
+        {
+          "label": "뉴스제주",
+          "url": "https://www.newsjeju.net/news/articleView.html?idxno=430189"
+        },
+        {
+          "label": "제주신문",
+          "url": "https://m.jejunews.com/news/articleView.html?idxno=2229652"
+        }
+      ],
+      "confidence": "보통"
     }
   ]
 }

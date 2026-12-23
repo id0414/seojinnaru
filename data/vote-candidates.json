@@ -2,63 +2,6 @@
   "_설명": "매일 작업에서 Claude가 기사 제목에서 찾은 투표 후보. 사이트에는 보이지 않는다. 운영자가 확인하고 승인하면 votes.json으로 옮긴다.",
   "candidates": [
     {
-      "found": "2026-12-17",
-      "title": "제118회 트로트 가왕전 (톱스타뉴스 슈퍼스타 브랜드파워)",
-      "end": "2026-12-23T14:00",
-      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
-      "evidence": "톱스타뉴스 12월 16일 「안성훈·박서진 트로트가왕 4만9860표차…진해성 보컬 1위」 기사에서 지난 회차 트로트가왕 및 예능셀럽 경쟁 확인. 공식 다음 회차 투표 페이지에서 박서진 후보 등록과 12월 16일 14시~23일 14시 진행 확인. 종전 주간 종합 랭킹 후보는 개별 투표에 해당하지 않아 구체화함.",
-      "check": "운영자가 실제 투표 방식과 사이트 게시 여부 확인.",
-      "sources": [
-        {
-          "label": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302217"
-        },
-        {
-          "label": "주최자 공식 투표 페이지",
-          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4212"
-        }
-      ],
-      "confidence": "높음"
-    },
-    {
-      "found": "2026-12-17",
-      "title": "제155회 예능셀럽 부문 (톱스타뉴스 슈퍼스타 브랜드파워)",
-      "end": "2026-12-23T14:00",
-      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
-      "evidence": "톱스타뉴스 12월 16일 「안성훈·박서진 트로트가왕 4만9860표차…진해성 보컬 1위」 기사에서 지난 회차 트로트가왕 및 예능셀럽 경쟁 확인. 공식 다음 회차 투표 페이지에서 박서진 후보 등록과 12월 16일 14시~23일 14시 진행 확인. 종전 주간 종합 랭킹 후보는 개별 투표에 해당하지 않아 구체화함.",
-      "check": "운영자가 실제 투표 방식과 사이트 게시 여부 확인.",
-      "sources": [
-        {
-          "label": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302217"
-        },
-        {
-          "label": "주최자 공식 투표 페이지",
-          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4203"
-        }
-      ],
-      "confidence": "높음"
-    },
-    {
-      "found": "2026-12-18",
-      "title": "제77회 CF킹 부문 (톱스타뉴스 슈퍼스타 브랜드파워)",
-      "end": "2026-12-23T14:00",
-      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
-      "evidence": "톱스타뉴스 12월 16일 주간 슈퍼스타브랜드파워 집계 기사에서 박서진의 주간 투표 참여를 확인. 주최자 공식 제77회 CF킹 투표 페이지에 박서진 후보가 등록되어 있고 12월 16일 14시~23일 14시 진행됨.",
-      "check": "운영자가 실제 투표 방식과 사이트 게시 여부 확인.",
-      "sources": [
-        {
-          "label": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302205"
-        },
-        {
-          "label": "주최자 공식 투표 페이지",
-          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4213"
-        }
-      ],
-      "confidence": "높음"
-    },
-    {
       "found": "2026-12-19",
       "title": "12월 트롯챔피언 베스트 포토제닉 (iMBC연예·셀럽챔프)",
       "end": "",
@@ -164,6 +107,120 @@
         {
           "label": "주최자 공식 투표 페이지",
           "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4157"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "제119회 트로트 가왕전 (톱스타뉴스 슈퍼스타 브랜드파워)",
+      "end": "2026-12-30T14:00",
+      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
+      "evidence": "12월 23일 톱스타뉴스 주간 슈퍼스타브랜드파워 직전 회차 결과 보도와 주최 측 새 회차 진행 목록 확인. 해당 부문 공식 투표 페이지에서 박서진 후보 등록 및 12월 23일 14시~30일 14시 기간을 직접 확인.",
+      "check": "운영자가 실제 투표 방식 및 사이트 게시 여부 확인.",
+      "sources": [
+        {
+          "label": "톱스타뉴스 주최자 공식 진행 목록",
+          "url": "https://topsinger.topstarnews.net/poll/pollList.html"
+        },
+        {
+          "label": "주최자 공식 투표 페이지",
+          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4217"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "제156회 예능셀럽 부문 (톱스타뉴스 슈퍼스타 브랜드파워)",
+      "end": "2026-12-30T14:00",
+      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
+      "evidence": "12월 23일 톱스타뉴스 주간 슈퍼스타브랜드파워 직전 회차 결과 보도와 주최 측 새 회차 진행 목록 확인. 해당 부문 공식 투표 페이지에서 박서진 후보 등록 및 12월 23일 14시~30일 14시 기간을 직접 확인.",
+      "check": "운영자가 실제 투표 방식 및 사이트 게시 여부 확인.",
+      "sources": [
+        {
+          "label": "톱스타뉴스 주최자 공식 진행 목록",
+          "url": "https://topsinger.topstarnews.net/poll/pollList.html"
+        },
+        {
+          "label": "주최자 공식 투표 페이지",
+          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4226"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "제78회 CF킹 부문 (톱스타뉴스 슈퍼스타 브랜드파워)",
+      "end": "2026-12-30T14:00",
+      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
+      "evidence": "12월 23일 톱스타뉴스 주간 슈퍼스타브랜드파워 직전 회차 결과 보도와 주최 측 새 회차 진행 목록 확인. 해당 부문 공식 투표 페이지에서 박서진 후보 등록 및 12월 23일 14시~30일 14시 기간을 직접 확인.",
+      "check": "운영자가 실제 투표 방식 및 사이트 게시 여부 확인.",
+      "sources": [
+        {
+          "label": "톱스타뉴스 주최자 공식 진행 목록",
+          "url": "https://topsinger.topstarnews.net/poll/pollList.html"
+        },
+        {
+          "label": "주최자 공식 투표 페이지",
+          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4216"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "제156회 남자가수 부문 (톱스타뉴스 슈퍼스타 브랜드파워)",
+      "end": "2026-12-30T14:00",
+      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
+      "evidence": "12월 23일 톱스타뉴스 주간 슈퍼스타브랜드파워 직전 회차 결과 보도와 주최 측 새 회차 진행 목록 확인. 해당 부문 공식 투표 페이지에서 박서진 후보 등록 및 12월 23일 14시~30일 14시 기간을 직접 확인.",
+      "check": "운영자가 실제 투표 방식 및 사이트 게시 여부 확인.",
+      "sources": [
+        {
+          "label": "톱스타뉴스 주최자 공식 진행 목록",
+          "url": "https://topsinger.topstarnews.net/poll/pollList.html"
+        },
+        {
+          "label": "주최자 공식 투표 페이지",
+          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4222"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "제156회 K-POP KING 부문 (톱스타뉴스 슈퍼스타 브랜드파워)",
+      "end": "2026-12-30T14:00",
+      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
+      "evidence": "12월 23일 톱스타뉴스 주간 슈퍼스타브랜드파워 직전 회차 결과 보도와 주최 측 새 회차 진행 목록 확인. 해당 부문 공식 투표 페이지에서 박서진 후보 등록 및 12월 23일 14시~30일 14시 기간을 직접 확인.",
+      "check": "운영자가 실제 투표 방식 및 사이트 게시 여부 확인.",
+      "sources": [
+        {
+          "label": "톱스타뉴스 주최자 공식 진행 목록",
+          "url": "https://topsinger.topstarnews.net/poll/pollList.html"
+        },
+        {
+          "label": "주최자 공식 투표 페이지",
+          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4229"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "제156회 최고 미남 스타 부문 (톱스타뉴스 슈퍼스타 브랜드파워)",
+      "end": "2026-12-30T14:00",
+      "where": "슈퍼스타 브랜드파워 투표(탑싱어 웹사이트)",
+      "evidence": "12월 23일 톱스타뉴스 주간 슈퍼스타브랜드파워 직전 회차 결과 보도와 주최 측 새 회차 진행 목록 확인. 해당 부문 공식 투표 페이지에서 박서진 후보 등록 및 12월 23일 14시~30일 14시 기간을 직접 확인.",
+      "check": "운영자가 실제 투표 방식 및 사이트 게시 여부 확인.",
+      "sources": [
+        {
+          "label": "톱스타뉴스 주최자 공식 진행 목록",
+          "url": "https://topsinger.topstarnews.net/poll/pollList.html"
+        },
+        {
+          "label": "주최자 공식 투표 페이지",
+          "url": "https://topsinger.topstarnews.net/poll/pollVoteForm.html?idxno=4231"
         }
       ],
       "confidence": "높음"
