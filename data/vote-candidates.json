@@ -224,6 +224,29 @@
         }
       ],
       "confidence": "높음"
+    },
+    {
+      "found": "2026-12-24",
+      "title": "12월 네티즌 어워즈 연말결선 남자가수상 (CBC뉴스)",
+      "end": "2026-12-31",
+      "where": "CBC뉴스 네티즌어워즈 웹사이트·앱",
+      "evidence": "12월 23일 CBC뉴스의 연말결선 진행 보도에서 12월 투표가 진행 중임을 확인. 12월 1일 주최사 후보 발표에 박서진 명시. 12월 24일 공식 남자가수상 투표 페이지(202612)에서 현재 박서진 후보와 진행 중 상태 및 말일까지의 투표 기간 직접 확인.",
+      "check": "운영자가 실제 마감 시각과 투표 방법, 게시 여부 확인. 공식 안내는 12월 말일까지이며 정확한 종료 시각을 별도 확정하지 않음.",
+      "sources": [
+        {
+          "label": "CBC뉴스 12월 23일 진행 보도",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638622"
+        },
+        {
+          "label": "CBC뉴스 12월 1일 공식 후보 발표",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632010"
+        },
+        {
+          "label": "주최사 공식 남자가수상 투표 페이지",
+          "url": "https://www.cbci.co.kr/survey/index.html?sc_ym=202612&sc_category=SV24"
+        }
+      ],
+      "confidence": "높음"
     }
   ]
 }
