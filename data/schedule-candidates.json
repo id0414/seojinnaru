@@ -3,20 +3,32 @@
   "candidates": [
     {
       "found": "2026-12-06",
-      "start": "",
+      "start": "2026-12-27",
       "end": "",
-      "time": "",
+      "time": "낮 12:10",
       "type": "방송",
-      "title": "KBS1 〈전국노래자랑〉 연말결선 출연 (방송일 미정)",
+      "title": "KBS1 〈전국노래자랑〉 2026 연말결선 특집 (박서진 축하 무대)",
       "place": "KBS1",
-      "evidence": "[스타 영상] 영탁-이찬원-박서진, 트롯 3대장의 특급 팬사랑! (KBS 전국노래자랑 - 연말결선 퇴근길) (뉴스인스타) 외 영상 다수 — 녹화 완료, 방송일은 기사에 없음",
+      "evidence": "[스타 영상] 영탁-이찬원-박서진, 트롯 3대장의 특급 팬사랑! (KBS 전국노래자랑 - 연말결선 퇴근길) (뉴스인스타) 외 영상 다수 — 녹화 완료, 방송일은 기사에 없음 / 12월 24일 조이뉴스24 보도에서 12월 27일 낮 12시 10분 KBS1 130분 특집 및 박서진 축하 공연 예정 확인. 천지일보의 같은 날 초대가수 안내와 12월 23일 유니큐YooniQ 영상 제목도 일치. 개별 무대 시각 미공개.",
       "sources": [
         {
           "label": "뉴스인스타",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5STWRXN2xkMVVKMjV2Wk5sMnB3SV9YOVNFalNZR2JTY1ZLNVItNXNfXzBBR0FaU2VVNTRpcjlhV0ZOMzdyeTBIekMxYVBUMXNmalRPUUZUdG9STU1hZEVQNHpONA?oc=5"
+        },
+        {
+          "label": "조이뉴스24 방송 안내",
+          "url": "https://m.joynews24.com/v/9991649"
+        },
+        {
+          "label": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNTA5YzlUOXZlNl9Qb1lXcC13TDY2MlN3TXVhSTlrUFN3c2xlbFZLUmtUUk1ncGZfSndocmNJdmREU2tzT3NVYUxpWHJROENXRUFDTHZhMVh1TjQ5TlZmVGpKNEFfN1lHWmc?oc=5"
+        },
+        {
+          "label": "유니큐YooniQ",
+          "url": "https://www.youtube.com/shorts/NfdySeyA_eE"
         }
       ],
-      "confidence": "낮음"
+      "confidence": "높음"
     },
     {
       "found": "2026-12-09",
