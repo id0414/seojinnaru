@@ -247,6 +247,33 @@
         }
       ],
       "confidence": "높음"
+    },
+    {
+      "found": "2026-12-25",
+      "title": "2026 THE FAN FINALE 트로트 부문 예선 (더팬)",
+      "end": "2027-01-04T23:59",
+      "where": "더팬(THE FAN) 앱",
+      "evidence": "더팬 공식 SNS 12월 21일 후보 및 기간 안내, 12월 24일 중간 집계 공지에서 박서진 후보 확인. 12월 25일 더팬 공식 피날레 페이지의 공개 순위 데이터에도 박서진 등록을 직접 확인. 예선 12월 21일 15시~2027년 1월 4일 23시 59분(KST), 부문별 상위 5명 결선 진출.",
+      "check": "운영자가 더팬 앱에서 투표 방법과 마감 표시를 재확인하고 게시 여부 결정. 예선 기준이며 결선 진출 여부는 아직 미정.",
+      "sources": [
+        {
+          "label": "더팬 공식 피날레 순위 페이지",
+          "url": "https://finale.the-fan.kr/"
+        },
+        {
+          "label": "더팬 공식 SNS 예선 안내",
+          "url": "https://x.com/thefan_kr/status/2134900191606272067"
+        },
+        {
+          "label": "공식 SNS 예선 안내 공개 미러",
+          "url": "https://www.teapawt.net/thefan_kr/status/2134900191606272067"
+        },
+        {
+          "label": "더팬 공식 SNS 12월 24일 중간 집계(공개 미러)",
+          "url": "https://www.xitter.cf/thefan_kr"
+        }
+      ],
+      "confidence": "높음"
     }
   ]
 }
