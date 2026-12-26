@@ -228,6 +228,31 @@
         }
       ],
       "confidence": "보통"
+    },
+    {
+      "found": "2026-12-26",
+      "start": "2027-01-03",
+      "end": "",
+      "time": "낮 12:10",
+      "type": "방송",
+      "title": "KBS1 〈전국노래자랑〉 포항시편 (박서진 축하 무대)",
+      "place": "KBS1",
+      "evidence": "12월 24일 서진의순간들 영상 제목에서 포항시편 박서진 출연 확인. 10월 27일 국제뉴스·세계일보의 포항시편 녹화 보도에서 박서진 축하공연 및 2027년 1월 3일 낮 12시 10분 방영 예정임을 교차 확인. 개별 무대 시간 및 최종 편성은 미확인.",
+      "sources": [
+        {
+          "label": "서진의순간들",
+          "url": "https://www.youtube.com/shorts/LMjJAJ-jUM8"
+        },
+        {
+          "label": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3734230"
+        },
+        {
+          "label": "세계일보",
+          "url": "https://www.segye.com/newsView/20261027520265"
+        }
+      ],
+      "confidence": "높음"
     }
   ]
 }
