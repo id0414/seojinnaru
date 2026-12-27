@@ -78,7 +78,13 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VOGhoTl8tY2E1UV9QbUFZdTJIbUZ5V1h6T2RRWjhaTHJSZ1NsUE40Vk55UHFycUJVUDlKdHkyeVJheFZGVURmQV92QVptMU5HNW1FbTExdEhMWmZfVENyNkNMc21ocTFvd0VBQWdjUkgyQ3c?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HVjB6SVdWdVFCUk9sQUpvN25VOEVKYURFQXFYR20wTmhuMWpSSFhaVGg2UGxYeEIzdzM0MGZLR0s5NVJMbHktblZ4VjAtTkVybzdTaW5pTlBmdHM?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xd1ZxcnotQUdDWFJsY1phZnY4RjA5YVpMOG9UQVMxZGZQT1VzaVhnc2YyTzY4S2RkVWtxZ0h2SGQ3NkRFWTdnZFRmMlNxZXltbDRRNDR3?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XT2FWOFIwTXZZY2IxeERtY2ZNVGJWMzlmVElJa19OQTlsY1AyN0t3UXNLSDF1bTFHbGJYeU94dWxRc29NZERnTDdaTHY4b0wzQmt1LXZtMHctMW9DMTEwbjZJTmZtaEppdFdn?oc=5"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XT2FWOFIwTXZZY2IxeERtY2ZNVGJWMzlmVElJa19OQTlsY1AyN0t3UXNLSDF1bTFHbGJYeU94dWxRc29NZERnTDdaTHY4b0wzQmt1LXZtMHctMW9DMTEwbjZJTmZtaEppdFdn?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wNHVLVlBwM0U2X3pmazlwekRvVTcyeS1HTUVhbW81cm5ON3J0U3psd0RTN3NqX0tBV0hCZG5UUlFOaUxoeTZaNU9fOS1GeV9neFZZbGZDMlgxekpHa2fSAWNBVV95cUxNLWJHcjR6Q0Y2TVJub2NKOEpuS21qelhabTJmaVk5RFRkbjJ3eUZReWhNUk43ZUZ2WjRIVEhkX3BnbkRWZ2o1N1N4ekRfRlY1aHBTelZ2S3ZILW8yMjBOM2U0ZGs?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5MRWFUc0hXTXVGVm4wNzRUd1E1RGlfMWdiVzFRQ05fY1JoZTVCbGZlNVhYVU1BTVNJOWRndmZ5cEptYjFlNWdyX3JUcE1VTTNzRjhhckEzU0VQY3M1ZDR1WEgyMmZRTVJxZWV6bjA1QnVBdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43djd1aEFxRnFTZWZPR0ttY0daMFFtQklrNzJOcVRDei1FNzV4MGdyY0U3eldhU0lDbUwzdDNuTlFHcDNTMmFnWFFjOFduTE1ZZEdUd2FWTk8ySVBYN0xIYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02MWwyVlA4eElkcjF4aFhoSktjdUp2WFR0WGhFQ2E2LVp1TkNLeEFUTWhWNk9WNW9IandaMFRPM3hGbmZMakRTRjM4QkJwaFBvS3ExcVdLVzBaMVkwSTZYNW1wT0wyUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GdkRHWHNBWG1pTi1NR0hPNHJrSE1sZ1hJWkhJbU43VlR3TFVnQzFRTjNNbUVXaHdRb3dibkVrNjNEakxDTGZ2VUFuSENEZXE5cy1OSFI3bG9PYnlhSVJzTA?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxONDEzVVR1ckRvdS1RamtYUlNJd2d5WkxEWnBkT0FqeVBwUm1BUVBFaVJwaXlEeUMwNXNuUzRMLVZNcDdNdE9Na0lCdjhjQnBfQmRhNjRnenJlRlZ3dW1raTd1UzlyUjNCaWdIc3M5MnBBVURGVTVodURVV2d5MlNkbzNnSHlPZ2JhZkpDMWM1bw?oc=5"
   ],
   "groups": [
     {
@@ -246,7 +252,8 @@
         "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SM0E4b3BrRWZhYjBZOV9IZWdsQ1dXX041VXpOV05OSEpGSDk5VFc0cmRPT1pZV3J5Ymkxc2F2UWZJcHBoNk0xNTMyYXNiYzZlUFU2SlM0NGhlanVaVGRQNA?oc=5",
         "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91OXdVWkxTdXpRQnRKNGtXN1h5Uk1WNWNaM3hKU0gwTkZqN2lZZGVQekNkcXM0NXFIT3FZN2Y5ZUxuS1hmekFKaWdKRkpRN015S0JjX3JZb3VIN052M1EzYk5IbUdPQQ?oc=5",
         "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uTEljdGJ6ZDFtcEJUa1dzOENHMHlMZ0JQbVdVZEhrNU5kV3U2SFB1VHN5VUVBZ3lsM25sVUlDOG9TRkhOUDJPRGVkQTNJZGVHbWRJX3RPU1dPNUJXNi1ZZnZ1YURHUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JLU94cGlWeEx4WW14UTdsT1hJOFptYnRKZDY5cGIwVjBfdkpyWWhMc1FyR2hvODl0UXdvOXZ4T1hYdEk4YjVoNEpTS2xJcDRlMEo2ctIBWEFVX3lxTE5BaWxUYzlKZGdubm5ESFJrQ0wzejZfWTdzX3pkeFA1YjdYMFRwQU1remY1d1B3WS1NbUIxZkpyaHNGdlNNbTFJYnNLLU5pcGp2c1BjU0VpVTk?oc=5"
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JLU94cGlWeEx4WW14UTdsT1hJOFptYnRKZDY5cGIwVjBfdkpyWWhMc1FyR2hvODl0UXdvOXZ4T1hYdEk4YjVoNEpTS2xJcDRlMEo2ctIBWEFVX3lxTE5BaWxUYzlKZGdubm5ESFJrQ0wzejZfWTdzX3pkeFA1YjdYMFRwQU1remY1d1B3WS1NbUIxZkpyaHNGdlNNbTFJYnNLLU5pcGp2c1BjU0VpVTk?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aM0tSVVlmaE1lOTRwdGtDaFpvMnZGdWtlWHNQeS1abmJZR19BZlN1M2ZEcHZyQzZtRmdEbUl3WWVzQ0hnSVFlTGtqTHhlX3RvTEdSU3Bic0Y?oc=5"
       ]
     },
     {
@@ -352,7 +359,7 @@
       ]
     },
     {
-      "title": "〈2026 KBS 연예대상〉 40주년 축하 무대에 박서진 출연… 방청 신청 시작",
+      "title": "〈2026 KBS 연예대상〉 40주년 축하 무대: 박서진·성리 등 트로트 가수 5인 협업",
       "urls": [
         "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84STR4RUlxWmhYQlc4Qnhzb05PNnNwSUtiMS1qSEFtTXo4dWprUVkwcVBiRDdJbU1TVXNvcHJrcGNXSExfTGc5RG1lRUtHTUlKQXFXQW9n?oc=5",
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUkZmQnptc2JHS1d0SWdFRHYxU2hvaXBHU0R1QUlGSndmUjBuM3RNd3pydkpCNTBzNnQ3MVRWTC1YN09rZHlLamFuZ3o4NnM0YUNmc2p4RHl0cDZ6Q3c?oc=5",
@@ -364,7 +371,8 @@
         "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80bC1POUg4ak5SVktxSG44UzdwTHR1S0xWdkxnSnpxTS15MVpVOTlWdHJWaUN2eV9FQmhBS2JrOGVqOVpmM2hSdEtfd2VhS0QydUtBZmpwVWpZYmVCNVFLcDNuWERkbVh3?oc=5",
         "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5",
         "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Pa2xiVmc1R0tGYmVoT2FjeDgwVDlnMzJSZVZXUi1WX2ZWUzQ0N1Exb1FtQldRUUdWZG9rbHhkRmlQc3REZ1B1NWZITFBFZHJrNXRjNmhFMVRmckcwNEIxUHNHcw?oc=5",
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rZ1FlWE9sa0piSGdzU0pkUFdJcTVXcXktblVwby1PclVROHFTVWFtczVZOG55Q19LeXN0c2t3SDJuRk54UmpWX0hudy0wVW9VMDJLUFVnMVBHdS0tWXZ0SDNhLUNGZVNuWm8w?oc=5"
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rZ1FlWE9sa0piSGdzU0pkUFdJcTVXcXktblVwby1PclVROHFTVWFtczVZOG55Q19LeXN0c2t3SDJuRk54UmpWX0hudy0wVW9VMDJLUFVnMVBHdS0tWXZ0SDNhLUNGZVNuWm8w?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wNHVLVlBwM0U2X3pmazlwekRvVTcyeS1HTUVhbW81cm5ON3J0U3psd0RTN3NqX0tBV0hCZG5UUlFOaUxoeTZaNU9fOS1GeV9neFZZbGZDMlgxekpHa2fSAWNBVV95cUxNLWJHcjR6Q0Y2TVJub2NKOEpuS21qelhabTJmaVk5RFRkbjJ3eUZReWhNUk43ZUZ2WjRIVEhkX3BnbkRWZ2o1N1N4ekRfRlY1aHBTelZ2S3ZILW8yMjBOM2U0ZGs?oc=5"
       ]
     },
     {
@@ -417,7 +425,9 @@
         "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VOGhoTl8tY2E1UV9QbUFZdTJIbUZ5V1h6T2RRWjhaTHJSZ1NsUE40Vk55UHFycUJVUDlKdHkyeVJheFZGVURmQV92QVptMU5HNW1FbTExdEhMWmZfVENyNkNMc21ocTFvd0VBQWdjUkgyQ3c?oc=5",
         "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HVjB6SVdWdVFCUk9sQUpvN25VOEVKYURFQXFYR20wTmhuMWpSSFhaVGg2UGxYeEIzdzM0MGZLR0s5NVJMbHktblZ4VjAtTkVybzdTaW5pTlBmdHM?oc=5",
         "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xd1ZxcnotQUdDWFJsY1phZnY4RjA5YVpMOG9UQVMxZGZQT1VzaVhnc2YyTzY4S2RkVWtxZ0h2SGQ3NkRFWTdnZFRmMlNxZXltbDRRNDR3?oc=5",
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XT2FWOFIwTXZZY2IxeERtY2ZNVGJWMzlmVElJa19OQTlsY1AyN0t3UXNLSDF1bTFHbGJYeU94dWxRc29NZERnTDdaTHY4b0wzQmt1LXZtMHctMW9DMTEwbjZJTmZtaEppdFdn?oc=5"
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XT2FWOFIwTXZZY2IxeERtY2ZNVGJWMzlmVElJa19OQTlsY1AyN0t3UXNLSDF1bTFHbGJYeU94dWxRc29NZERnTDdaTHY4b0wzQmt1LXZtMHctMW9DMTEwbjZJTmZtaEppdFdn?oc=5",
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GdkRHWHNBWG1pTi1NR0hPNHJrSE1sZ1hJWkhJbU43VlR3TFVnQzFRTjNNbUVXaHdRb3dibkVrNjNEakxDTGZ2VUFuSENEZXE5cy1OSFI3bG9PYnlhSVJzTA?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxONDEzVVR1ckRvdS1RamtYUlNJd2d5WkxEWnBkT0FqeVBwUm1BUVBFaVJwaXlEeUMwNXNuUzRMLVZNcDdNdE9Na0lCdjhjQnBfQmRhNjRnenJlRlZ3dW1raTd1UzlyUjNCaWdIc3M5MnBBVURGVTVodURVV2d5MlNkbzNnSHlPZ2JhZkpDMWM1bw?oc=5"
       ]
     },
     {
@@ -461,7 +471,8 @@
         "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1IxSzdPM2x3UXA0aWgxRVg0aGpCdGpNR2JCbERUaUVEc0xuVHVucEVlamJWOTljZzI4Y0NtRGZUYzk0c2pzckhzOTYza255VlZOaWpkOW9rMjlmQzVTa0h2a2Y3aEJ3VFBIQWc4a1BKWU5KQXV6aFYtX1AzdXpTME5DVmdKUzZUSFNpZGVpTW9DcmPSAacBQVVfeXFMUFFlM0VIRDBKWVJEWk9SNFowVlhxaERFRElmZHhDVGU3czB3Tk9KU3AzT0lqVlZJejJCVVV5Zk0wenZzOEd0YTlyMFlna0xGWDdFc1hjaTJXdzlhUjBuODhKeU5FQl9FVEhZMG5zSGpiMms3RkJGVUNrVWl0dzctN1k0dHRybDFGMk00UE5FSG9WR2tzeG5td2Z6NktYUTZZT3RNSlptZ00?oc=5",
         "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zYVREUm56Q2o5MHZhLTNVU1RZV1czajE0T2RUS3ROVWZlMW9FWVdiclRmTVF6YU9oTlRWckVKWjhPTEZRcHZfcUUyZWE4aTNDRURzLVFFVkJCSlFmeXBjOVZrczg1WHRPSDBCOUtJQndzYW5KUFE2TXlB?oc=5",
         "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JaDlzZXB5Y1NjNDRDeFZPN05pdXNkNUw5T1FmUERYWDZwaW56ekotV0lXU2tBQUktcU1LWUpCVzllbkVweTB2RjJKQXFGdUs0SFJEZUM5WEgyeG1pUGNXU25ibkRqWm80?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrMVRDZUtMc19JbUkzN0M3UHpsVzJYME9qR3RINjJzMU1RYWRIOHFCM3FWaGwydjVOLVdBM0kxTkhZSzlWSzlSZ3Y3Z2t5Z3JsV1laSlBILWRvRTJwNXlTNldKRllGRUZi?oc=5"
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrMVRDZUtMc19JbUkzN0M3UHpsVzJYME9qR3RINjJzMU1RYWRIOHFCM3FWaGwydjVOLVdBM0kxTkhZSzlWSzlSZ3Y3Z2t5Z3JsV1laSlBILWRvRTJwNXlTNldKRllGRUZi?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVQ1czJpa1FLNUt5MTM5LXUxY0h0NDFDeVJjU1ZQd0tHZ0drcHFRT24wMG1GQ09OSmNBbklWelRISG9iWFQ5WW1qbHByTTBKTmVySkdsSTJEendIQTl3VzlVN0hMeHg4Z19BMDhLOVZ3TWRUd3pPSDVidXUtUXpGTjRpdkhKdHdhTXNNVUF5bw?oc=5"
       ]
     },
     {
@@ -496,6 +507,24 @@
         "https://news.google.com/rss/articles/CBMickFVX3lxTFA3Z2pscHptUjlQQkVIOEVJM0ljSG9xUjRIMDlaYlNrQVZXekpWMDZxT0hkU3dlSjRLakJZX3FHZjNsSEY2aDVJZ3lFQS0yeW5fdjB3Nm90N282eXJ0ZGpVVXh4TjJZZWNsQXVoNXRRQ3RTdw?oc=5",
         "https://news.google.com/rss/articles/CBMickFVX3lxTE1sbTFWU0xuaVhWUGFxeHR1T2h0MUFqWnBUZFRla2lieU0wZjZoM3JGZklVeGY5OG0zWU1ZLUJUM3FVLUJKQkg0a0ZfYkhjNDNhSmVoN0xlUThhR1RkSDd2VmZwZ2E1X0lvbWxqRlIzbTJUZw?oc=5",
         "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHUUR3V1NQTDZZSWJJQ1h6YXBKLUpMOEE0RmhrU09qZGNjTHBPbjRTUjh1emgzTFhYV3RqUk5sckd0djB3eFFqR1EzLVhxR2xPYzJYUmdlc1oweVREVDV2UnhtZ013Njhhd0xrZTFqQQ?oc=5"
+      ]
+    },
+    {
+      "title": "〈2026 KBS 연예대상〉 박서진, 올해의 예능인상 수상…3년 연속 수상",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE5MRWFUc0hXTXVGVm4wNzRUd1E1RGlfMWdiVzFRQ05fY1JoZTVCbGZlNVhYVU1BTVNJOWRndmZ5cEptYjFlNWdyX3JUcE1VTTNzRjhhckEzU0VQY3M1ZDR1WEgyMmZRTVJxZWV6bjA1QnVBdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43djd1aEFxRnFTZWZPR0ttY0daMFFtQklrNzJOcVRDei1FNzV4MGdyY0U3eldhU0lDbUwzdDNuTlFHcDNTMmFnWFFjOFduTE1ZZEdUd2FWTk8ySVBYN0xIYQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kTXRrYmFiakxkQjV6N253Nm1WN0g0Q1lsOW1sbmphemRLdEZZSnB4bEFlX2RvODl2VjJXLXQtb3JxeWlmMC03WmZSOTR3OFk?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PZnNlTF9uZlM3QjBkRDZhWjNfckV5TUMxYWtfWmU2STF2eXVEZ1RublhCMk5mdVhIRWhmanJfcjlEcjVGdy03VGNNeXlCUy0xTFFyR3hKOU1ZbTFJMUN6WWxVUVl1dll2RjhzQ1dGRW41c2M?oc=5",
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02MWwyVlA4eElkcjF4aFhoSktjdUp2WFR0WGhFQ2E2LVp1TkNLeEFUTWhWNk9WNW9IandaMFRPM3hGbmZMakRTRjM4QkJwaFBvS3ExcVdLVzBaMVkwSTZYNW1wT0wyUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOckZJY3BIWFZveHZ4UWx1S3ZUWGxPdXp1c0QzZm5NeTE4VDgyY3lPYUFtZlViczA1X01VeHBDMzFveU1kVV9VMGtyTm5IWDFERHdQTUtqdVJMbjFJMjA4MHlmZ0ZrTG82X08xalkwYkNLRmFyQmc0VGM1akZ6OTFWd2t6Vi1pUjZBNm84OGFWc1lrOFAtVjZzUmpkUllFY2VkYk1oUVN1Y1J5RUVOVHdGdExKc2cxQlZNaTNLVGltMUhWR3RWYnBGSDlZUzJSUW1iLVZ2Tmh4V3hGWFBaemlYMlZsZy1iMG9LTThVeW5YTF9pMTdEczNyTVoxb1JLVXlJUlZ4S25xRnVGeDgxaHhibTdCUTBWTlhXbEFsTHNNXzFHMFJRY19rRGNUVGZrTjFlcllPTXlDYW9kU1pxRVRUZkhR?oc=5"
+      ]
+    },
+    {
+      "title": "박서진, 〈살림남2〉 KBS 연예대상 최고 프로그램상 투표 참여 독려",
+      "urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SS2FEcllFVzc1V092b1pQTkc5azVLcTgzcFpSWm1sMVRWblYxMk9iYmZTLVZtNHdUSXVHbnEzR1pDWDZrNjZYT0Y3a3RVaFJCTVRTT0JQWkttSjVRcURCQkxzdXlMX2JmUGhuOEVYcw?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1Tb3dtMkg3Nm1xTFBoYWhmakJDOEZicXUwS3ZRMDQ2SXlKVWdGYlJGZEdmTmtMZTNYSFRiSENzX0ZjbU1NZFRlLVd3YlBSY1dwcjhzRktGcmFXUU84RXBFbjNrdmFhYks0SFQyUkJCM2g1dw?oc=5"
       ]
     }
   ],
