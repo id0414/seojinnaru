@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T07:51:31.516Z",
+  "updatedAt": "2026-12-30T00:51:50.555Z",
   "lastRun": {
     "videosFetched": 60,
     "articlesFetched": 100,
     "errors": [
-      "레드정 영상: HTTP 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCvh2-hxYlMqNq2pg4pHqU8A"
+      "레드정 영상: HTTP 404 https://www.youtube.com/feeds/videos.xml?channel_id=UCvh2-hxYlMqNq2pg4pHqU8A"
     ]
   }
 }

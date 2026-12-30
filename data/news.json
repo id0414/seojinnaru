@@ -569,6 +569,12 @@
           "published": "2026-12-18T08:00:00.000Z"
         },
         {
+          "title": "신동엽·김숙→박서진…‘2026 KBS 연예대상’ 대상 후보 7인 공개",
+          "outlet": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1hqN2hrVV9LM1VPcnptS3ZlVGVLRTBrem04elpMdENXREJwcVZ5SUZudUdHUWdqT09jdVY4VFdvdmt2a0hUMGs3RnFMSHphNlo1V3ZjMXVwNUs4UWs0VG1qVkVpY055Rkdjc2dDVjd4aUxTd0xCcERQZVZrUHNKb2NuNVjSAZgBQVVfeXFMTWktVnZyRWJ5Wm5qUzVhdG1sandGRVgwQ3NRR3ZWbXc3aHYwNGpMU21rVDBQNC1vMVN0b2tNTHI4bUhELTdRbi1sc3pxd2xPRGVtTjNWWmtyT0hFSFdpb3RnUnl5SW1GbjVta1pXU3FqNjNiMEV1VjdqZjlWcFctU3l0Q3p6T3hmUGxRb3JoVkZXUGpyODhTU2g?oc=5",
+          "published": "2026-12-18T08:00:00.000Z"
+        },
+        {
           "title": "박서진, ‘2026 KBS 연예대상’ 초대장 들고 환한 미소…대상 후보에 쏟아진 닻별의 뜨거운 응원",
           "outlet": "톱스타뉴스",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4RkJqdmN2YjdjajUxZXNsSXBuc3ViUlB5VGpuMU1KLWNHeGZDcEZuSDh1eklLbFhSdGE5ODR3dE1JTFh0MjNPUUNoWlV4dlJhX1o3WlNOZ3NWLXdXVXotSGF3VkdDMmdrSkdOYjF6dHk1QQ?oc=5",
@@ -829,6 +835,36 @@
       ]
     },
     {
+      "id": "박서진온기나눔사천시에고향사랑기부금100만원추가기탁누적기부금230만원-2026-12-22",
+      "title": "‘박서진 온기나눔’ 사천시에 고향사랑기부금 100만원 추가 기탁, 누적 기부금 230만원",
+      "customTitle": false,
+      "outlet": "도민연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQWI3MGF2WmpiREZiODBkcklLd2xfMTA0bmFNMkJhSVE2a1ctRkZLaTI2UVF0b1poaHFySVM5ZDZzdFNHaEw4UXVVTm10YlZuVWRERjVkdnphZHdqMzdYMGZJRXJGdlFOMXc?oc=5",
+      "published": "2026-12-22T08:11:53.000Z",
+      "latest": "2026-12-23T01:24:45.000Z",
+      "needsReview": false,
+      "articles": [
+        {
+          "title": "‘박서진 온기나눔’ 사천시에 고향사랑기부금 100만 원 추가 기탁, 누적 기부금 230만 원",
+          "outlet": "영남신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JdkNBdnNRcHJGLV82ZllnektSeGwwcFd5NEIwWFZFa1J2bVF1VWRrM0tnNFZPTHZYV1NtUU8tdVgySUJwd0loSjZ2cDY3WGROSGR2Y0t1SnY1SWI5RkFVR0haRHVVd2FlMUM0OUNB?oc=5",
+          "published": "2026-12-23T01:24:45.000Z"
+        },
+        {
+          "title": "‘박서진 온기나눔’, 22일 사천시에 고향사랑기부금 100만 원 추가 기탁",
+          "outlet": "KNS뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwV2NtekpEOFB5NTlPY0dRX1ZRSUN3MXRnb242VUtxNjlQcjYzTkFoTjZtMHZRcUFTZWNSNEFqakZ5NHB5MmN0Tk43TnBwNUFTYUJIZkcxSUM4cEdGWElxRnhJV0M?oc=5",
+          "published": "2026-12-22T12:17:09.000Z"
+        },
+        {
+          "title": "‘박서진 온기나눔’ 사천시에 고향사랑기부금 100만원 추가 기탁, 누적 기부금 230만원",
+          "outlet": "도민연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQWI3MGF2WmpiREZiODBkcklLd2xfMTA0bmFNMkJhSVE2a1ctRkZLaTI2UVF0b1poaHFySVM5ZDZzdFNHaEw4UXVVTm10YlZuVWRERjVkdnphZHdqMzdYMGZJRXJGdlFOMXc?oc=5",
+          "published": "2026-12-22T08:11:53.000Z"
+        }
+      ]
+    },
+    {
       "id": "박서진장구내려놓고희망전도사로mbn희망꽃이핍니다통해따뜻한소통-2026-12-09",
       "title": "MBN 〈희망꽃이 핍니다〉 박서진, 이유리와 위기가정 아동 후원 특집 방송 진행",
       "customTitle": true,
@@ -1047,30 +1083,6 @@
           "outlet": "경상일보",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qZXNaQVV4RzAxZml1dW1jd3pLX0RWQlhVY01MX2F4bEVCaEtPblZVT1JVLTNEeTVsNXN1M1oxQVhhNDM4elZNcThwc253UHRkenAxNmZYNkRpZGtvbi1OS0plMFJBOTc1Z2VhSw?oc=5",
           "published": "2026-12-22T14:59:29.000Z"
-        }
-      ]
-    },
-    {
-      "id": "박서진온기나눔사천시에고향사랑기부금100만원추가기탁누적기부금230만원-2026-12-22",
-      "title": "‘박서진 온기나눔’ 사천시에 고향사랑기부금 100만원 추가 기탁, 누적 기부금 230만원",
-      "customTitle": false,
-      "outlet": "도민연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQWI3MGF2WmpiREZiODBkcklLd2xfMTA0bmFNMkJhSVE2a1ctRkZLaTI2UVF0b1poaHFySVM5ZDZzdFNHaEw4UXVVTm10YlZuVWRERjVkdnphZHdqMzdYMGZJRXJGdlFOMXc?oc=5",
-      "published": "2026-12-22T08:11:53.000Z",
-      "latest": "2026-12-22T12:17:09.000Z",
-      "needsReview": false,
-      "articles": [
-        {
-          "title": "‘박서진 온기나눔’, 22일 사천시에 고향사랑기부금 100만 원 추가 기탁",
-          "outlet": "KNS뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwV2NtekpEOFB5NTlPY0dRX1ZRSUN3MXRnb242VUtxNjlQcjYzTkFoTjZtMHZRcUFTZWNSNEFqakZ5NHB5MmN0Tk43TnBwNUFTYUJIZkcxSUM4cEdGWElxRnhJV0M?oc=5",
-          "published": "2026-12-22T12:17:09.000Z"
-        },
-        {
-          "title": "‘박서진 온기나눔’ 사천시에 고향사랑기부금 100만원 추가 기탁, 누적 기부금 230만원",
-          "outlet": "도민연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQWI3MGF2WmpiREZiODBkcklLd2xfMTA0bmFNMkJhSVE2a1ctRkZLaTI2UVF0b1poaHFySVM5ZDZzdFNHaEw4UXVVTm10YlZuVWRERjVkdnphZHdqMzdYMGZJRXJGdlFOMXc?oc=5",
-          "published": "2026-12-22T08:11:53.000Z"
         }
       ]
     },
