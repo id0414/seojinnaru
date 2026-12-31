@@ -33,25 +33,6 @@
     },
     {
       "found": "2026-12-21",
-      "title": "JK Fandom CHART 12월 프리시즌 트로트 남자 부문",
-      "end": "2026-12-31T15:00",
-      "where": "JK Fandom 앱",
-      "evidence": "12월 17일 주최사 보도자료에서 트로트 남자 부문과 12월 17일 12시~31일 15시 투표 기간 확인. 같은 날 JK Fandom 공식 SNS의 후보 라인업에는 박서진이 포함돼 있음(공개 미러로 확인).",
-      "check": "운영자가 JK Fandom 앱에서 실제 후보 및 투표 절차, 게시 여부 확인.",
-      "sources": [
-        {
-          "label": "운영사 공식 보도자료",
-          "url": "https://prtimes.jp/main/html/rd/p/000000056.000066703.html"
-        },
-        {
-          "label": "JK Fandom 공식 SNS 후보 안내(공개 미러)",
-          "url": "https://teapawt.org/JK_Fandom_/status/2133399247592751473"
-        }
-      ],
-      "confidence": "보통"
-    },
-    {
-      "found": "2026-12-21",
       "title": "2027 MBN K-MUSIC AWARDS TROT 레전드 인기 가수상 2차 사전투표",
       "end": "2027-01-05T23:59",
       "where": "뮤빗(Mubeat)·셀럽챔프(CELEB CHAMP)",
