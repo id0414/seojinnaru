@@ -216,7 +216,7 @@
       "type": "행사",
       "title": "〈레드실크로드〉 이탈리아 밀라노 전시 박서진 민화 작품 출품 (본인 참석 미확인)",
       "place": "이탈리아 밀라노 Conte Rosso Italia",
-      "evidence": "12월 22일 뉴스제주 보도에서 박서진이 민화 홍보대사로 참여해 직접 그린 까치호랑이 작품을 제주와 밀라노에서 선보인다고 명시. 12월 23일 제주신문은 밀라노 본행사가 2027년 2월 19~25일 Conte Rosso Italia에서 열린다고 보도. 2월 20~21일 이미 확정된 대전 콘서트와 날짜가 겹치므로 작품 전시만 후보로 기록하며 가수 본인 현장 참석이나 공연을 뜻하지 않음. 개별 전시 시간 미공개.",
+      "evidence": "12월 22일 뉴스제주 보도에서 박서진이 민화 홍보대사로 참여해 직접 그린 까치호랑이 작품을 제주와 밀라노에서 선보인다고 명시. 12월 23일 제주신문은 밀라노 본행사가 2027년 2월 19~25일 Conte Rosso Italia에서 열린다고 보도. 2월 20~21일 이미 확정된 대전 콘서트와 날짜가 겹치므로 작품 전시만 후보로 기록하며 가수 본인 현장 참석이나 공연을 뜻하지 않음. 개별 전시 시간 미공개. / 12월 31일 메가경제·뉴스엔 488회 방송 예고에서 밀라노 전시 확정이라는 박서진의 발언을 추가 확인. 중국 전시는 논의 단계이며 일정·본인 참석 여부는 미확인.",
       "sources": [
         {
           "label": "뉴스제주",
@@ -225,6 +225,14 @@
         {
           "label": "제주신문",
           "url": "https://m.jejunews.com/news/articleView.html?idxno=2229652"
+        },
+        {
+          "label": "메가경제 488회 방송 예고 (밀라노 전시 확정 발언)",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569671472303"
+        },
+        {
+          "label": "뉴스엔 488회 방송 예고",
+          "url": "https://www6.newsen.com/news_view.php?code=999999&uid=202612310800591910"
         }
       ],
       "confidence": "보통"
@@ -250,6 +258,35 @@
         {
           "label": "세계일보",
           "url": "https://www.segye.com/newsView/20261027520265"
+        }
+      ],
+      "confidence": "높음"
+    },
+    {
+      "found": "2026-12-31",
+      "start": "2027-01-02",
+      "end": "",
+      "time": "밤 10:35",
+      "type": "방송",
+      "title": "KBS2 〈살림하는 남자들 시즌2〉 488회",
+      "place": "KBS2",
+      "evidence": "12월 31일 메가경제·뉴스엔·bnt뉴스 방송 예고에서 박서진의 1월 2일 488회 출연, 삼천포 가족의 새해 이야기 및 민화 해외 전시 소식 공개 확인. 12월 20일 조선비즈 보도에서 1월 2일 밤 10시 35분 편성 명시. 개별 장면 시간 미공개.",
+      "sources": [
+        {
+          "label": "메가경제 488회 방송 예고",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569671472303"
+        },
+        {
+          "label": "뉴스엔 488회 방송 예고",
+          "url": "https://www6.newsen.com/news_view.php?code=999999&uid=202612310800591910"
+        },
+        {
+          "label": "bnt뉴스 방송 예고",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612310044"
+        },
+        {
+          "label": "조선비즈 다음 회차 편성 안내",
+          "url": "https://biz.chosun.com/entertainment/tv/2026/12/20/HAZDGNZYMVTDIMJWGI4GKZBTME/?outputType=amp"
         }
       ],
       "confidence": "높음"
